@@ -1,0 +1,26 @@
+{
+  "kaynak_kimlikleri":["tr~items/gear/bow/","tr~items/gear/crossbow/","tr~items/gear/axe/"],
+  "nadirlik_sayilari":{"Sıradan":20,"Nadir olmayan":38,"Nadir":38,"Efsanevi":38,"Ölümsüz":38,"Arkane":32,"Ötesi":28,"Göksel":24,"İlahi":20,"Kozmik":16},
+  "kategoriler":{
+    "bow":{"ad":"Yay","toplam_kayit":292,"adlandirilmis_seviyeler":[
+      ["Kısa Yay",1,310001],["Av Yayı",5,310002],["Uzun Yay",10,310003],["Bileşik Yay",15,310004],["Savaş Yayı",20,310005],
+      ["Kızıl Yay",25,310006],["Alacakaranlık Yayı",30,310007],["Yeşim Yayı",35,310008],["Seçkin Yay",40,310009],["Rün Yayı",45,310010],
+      ["Mistik Yay",50,310011],["Hızlı Yay",55,310012],["Antik Yay",60,310013],["Sınırsız Yay",65,310014],["Kaos Yayı",70,310015],
+      ["Fırtına Yayı",75,310016],["Gölge Yayı",80,310017],["Fırtına Yayı",85,310018],["Ebedi Yay",90,310019],["Işıltılı Yay",100,310020]
+    ]},
+    "crossbow":{"ad":"Arbalet","toplam_kayit":292,"adlandirilmis_seviyeler":[
+      ["Kısa Tatar Yayı",1,340001],["Deri Arbalet",5,340002],["Uzun Tatar Yayı",10,340003],["Tam Arbalest",15,340004],["Üstün Tatar Yayı",20,340005],
+      ["Güçlendirilmiş Tatar Yayı",25,340006],["Demir Arbalet",30,340007],["Kanatlı Arbalest",35,340008],["Seçkin Arbalet",40,340009],["Büyük Tatar Yayı",45,340010],
+      ["Mistik Tatar Yayı",50,340011],["Hızlı Arbalet",55,340012],["Antik Tatar Yayı",60,340013],["Sınırsız Arbalest",65,340014],["Kaos Tatar Yayı",70,340015],
+      ["Güç Tatar Yayı",75,340016],["Boyutsal Arbalet",80,340017],["Gölge Arbалesti",85,340018],["Ebedi Arbalet",90,340019],["Işıltılı Tatar Yayı",100,340020]
+    ]},
+    "axe":{"ad":"Balta","toplam_kayit":292,"adlandirilmis_seviyeler":[
+      ["Ahşap Balta",1,350001],["Demir Balta",5,350002],["Savaş Baltası",10,350003],["Çelik Balta",15,350004],["Savaş Baltası",20,350005],
+      ["Şövalye Baltası",25,350006],["Büyük Balta",30,350007],["Ağır Balta",35,350008],["Rün Baltası",40,350009],["Efsanevi Balta",45,350010],
+      ["Kader Baltası",50,350011],["Kahraman Baltası",55,350012],["Fırtına Baltası",60,350013],["Sınırsız Balta",65,350014],["Kaos Baltası",70,350015],
+      ["Güç Baltası",75,350016],["Boyutsal Balta",80,350017],["Gölge Baltası",85,350018],["Ebedi Balta",90,350019],["Işıltılı Balta",100,350020]
+    ]}
+  },
+  "yorumlar":{"bow":"Fırtına Yayı adı Lv75 ve Lv85'te iki farklı ID ile gösterilir.","crossbow":"Gölge Arbалesti kaynak adında Kiril harfleri bulunur. Özgün karakterler korunmuştur.","axe":"Savaş Baltası adı Lv10 ve Lv20 için iki farklı ID ile gösterilir."},
+  "bilinmeyen":"Temel statlar, sınıf uygunluğu, ayrı nadirlik ID'leri ve düşme oranları kategori listesinde yoktur."
+}

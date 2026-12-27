@@ -1,0 +1,9 @@
+{
+  "inceleme_tarihi": "2026-12-27",
+  "yetenekler": [
+    {"id":10301,"ad":"Karşılık Darbesi","kahraman":"Şövalye","aktivasyon":"Saldırı sayısı","hasar":"Fiziksel","vurus":"Yakın dövüş","menzil":150,"sira_gosterimi":600,"agac_acilma":10,"agac_azami":5,"duzey_degerleri":[1500,1700,1900,2100,2300,2500,2700,2900,3100,3300],"aciklama":"Can düştükçe vuruş sayısı artar. Formül ve eşik bilinmiyor.","kaynak_kimligi":"tr~skills/active/10301-retribution-strike/"},
+    {"id":10501,"ad":"Kutsal Kılıç","kahraman":"Şövalye","aktivasyon":"Bekleme süresi","hasar_etiketi":"Fiziksel","vurus":null,"menzil":150,"sira_gosterimi":600,"agac_acilma":30,"agac_azami":5,"duzey_degerleri":[20,40,60,80,100,120,140,160,180,200],"aciklama":"Buff süresince hasar +%50 ve saldırılar can yeniler. Süre ve kademe tablosu değeri arasındaki bağ açıklanmıyor.","kaynak_kimligi":"tr~skills/active/10501-sacred-blade/"},
+    {"id":20101,"ad":"Hızlı Ateş","kahraman":"Korucu","aktivasyon":"Saldırı sayısı","hasar":"Fiziksel","vurus":"Mermi","menzil":1150,"sira_gosterimi":400,"agac_acilma":0,"agac_azami":5,"duzey_degerleri":[1320,1440,1560,1680,1800,1920,2040,2160,2280,2400],"aciklama":"Ok başına hasar gösterilir. Tetiklenme ve ok adedi bilinmiyor.","kaynak_kimligi":"tr~skills/active/20101-rapid-fire/"}
+  ],
+  "ortak_belirsizlik": ["Detay tablosu 10 düzey gösterirken ağaç azami 5 gösteriyor", "Sıra değeri bekleme süresi değildir", "Maliyet ve sayısal tetikleme eşiği belirtilmiyor", "Vuruşların gerçek hedef dağılımı oyunda doğrulanmadı"]
+}

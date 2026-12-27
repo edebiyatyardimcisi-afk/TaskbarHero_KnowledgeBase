@@ -1,0 +1,32 @@
+{
+  "inceleme_tarihi": "2026-12-27",
+  "basarim_kaynak_kimligi": "tr~achievements/",
+  "bildirilen_toplam_steam_basarimi": 56,
+  "basarim_ornekleri": [
+    {"ad": "Hero Out of the Taskbar", "kosul": "1-1 bölümünü ilk kez temizle", "kuresel_acilma_yuzde": 96},
+    {"ad": "First Paycheck", "kosul": "1.000 altın kazan", "kuresel_acilma_yuzde": 88.9},
+    {"ad": "Package Delivered~", "kosul": "10 normal sandık aç", "kuresel_acilma_yuzde": 85.6},
+    {"ad": "Gone Without a Trace", "kosul": "1.000 canavar yen", "kuresel_acilma_yuzde": 84.7},
+    {"ad": "Tasted the Power of Synthesis", "kosul": "İlk Nadir olmayan eşya sentezini başarıyla yap", "kuresel_acilma_yuzde": 83.2},
+    {"ad": "A Gift from the Boss", "kosul": "10 bölüm bossu sandığı aç", "kuresel_acilma_yuzde": 75.7},
+    {"ad": "Horroric Cube", "kosul": "Küp seviyesini 10'a getir", "kuresel_acilma_yuzde": 61.2},
+    {"ad": "Alchemy 101", "kosul": "Simyadan 1.000 altın kazan", "kuresel_acilma_yuzde": 43.4},
+    {"ad": "The Big Boss's Treasure", "kosul": "10 Act bossu sandığı aç", "kuresel_acilma_yuzde": 14.6},
+    {"ad": "Normal? That's Boring.", "kosul": "Normal modu ilk kez bitir", "kuresel_acilma_yuzde": 7.2},
+    {"ad": "Decoration is an Art", "kosul": "Kademe 5 veya üzeri süslemeyi ilk kez başarıyla uygula", "kuresel_acilma_yuzde": 1.3}
+  ],
+  "bolum_odulleri": [
+    {"bolum": "1-1", "zorluk": "Normal", "altin": 140, "deneyim": 155, "kaynak_kimligi": "tr~stages/1101-pasture/"},
+    {"bolum": "1-10", "zorluk": "Normal", "altin": 3250, "deneyim": 1332, "kaynak_kimligi": "tr~stages/1110-throne-of-darkness/"},
+    {"bolum": "2-10", "zorluk": "Normal", "altin": 8500, "deneyim": 2808, "kaynak_kimligi": "tr~stages/1210-pharaoh-s-underchannel/"},
+    {"bolum": "3-10", "zorluk": "Normal", "altin": 18750, "deneyim": 644, "kaynak_kimligi": "tr~stages/1310-hell-command-chamber/"}
+  ],
+  "sandik_icerik_ornekleri": [
+    {"bolum": "1-1", "sandik": "Stage Boss Box 1", "esya": "Ruh Taşı - Normal", "sandik_ici_yuzde": 0.1, "kaynak_kimligi": "tr~stages/1101-pasture/"},
+    {"bolum": "1-10", "sandik": "Act Boss Box 1", "esya": "Long Crossbow", "sandik_ici_yuzde": 5.9, "kaynak_kimligi": "tr~stages/1110-throne-of-darkness/"}
+  ],
+  "sandik_kaynak_araci": "tr~tools/drops/",
+  "basarim_ek_odulu": null,
+  "gunluk_haftalik_odul": null,
+  "sandik_dusme_yuzdesi": null
+}

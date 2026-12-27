@@ -1,0 +1,18 @@
+{
+  "kaynak_kimligi": "tr~monsters/10051-skeleton/",
+  "id": 10051,
+  "ad": "İskelet",
+  "kaynak_turu": "Canavar",
+  "statlar": {"hp": 50, "atk": 20, "saldiri_hizi_gosterimi": 0.8, "hareket_gosterimi": 220, "hasar_turu": "Fiziksel", "menzil": 150, "altin": 10, "deneyim": 11, "altin_hp": 0.2, "deneyim_hp": 0.22},
+  "bolum_gorunumleri": [
+    {"kod":1106,"ad":"Rumstreet Meydanı","zorluk":"Normal","seviye":7,"sayi":1,"rol":"Boss"}, {"kod":1107,"ad":"Şehir Kenarı","zorluk":"Normal","seviye":8,"sayi":27,"rol":"Canavar"},
+    {"kod":1108,"ad":"Mezarlık","zorluk":"Normal","seviye":10,"sayi":24,"rol":"Canavar"}, {"kod":1109,"ad":"Lanetli toprak","zorluk":"Normal","seviye":11,"sayi":19,"rol":"Canavar"},
+    {"kod":2107,"ad":"Şehir Kenarı","zorluk":"Kabus","seviye":38,"sayi":101,"rol":"Canavar"}, {"kod":2108,"ad":"Mezarlık","zorluk":"Kabus","seviye":39,"sayi":85,"rol":"Canavar"},
+    {"kod":2109,"ad":"Lanetli toprak","zorluk":"Kabus","seviye":40,"sayi":60,"rol":"Canavar"}, {"kod":3107,"ad":"Şehir Kenarı","zorluk":"Cehennem","seviye":59,"sayi":148,"rol":"Canavar"},
+    {"kod":3108,"ad":"Mezarlık","zorluk":"Cehennem","seviye":59,"sayi":125,"rol":"Canavar"}, {"kod":3109,"ad":"Lanetli toprak","zorluk":"Cehennem","seviye":60,"sayi":83,"rol":"Canavar"},
+    {"kod":4107,"ad":"Şehir Kenarı","zorluk":"Azap","seviye":84,"sayi":204,"rol":"Canavar","vurgulu":true}, {"kod":4108,"ad":"Mezarlık","zorluk":"Azap","seviye":84,"sayi":172,"rol":"Canavar"},
+    {"kod":4109,"ad":"Lanetli toprak","zorluk":"Azap","seviye":85,"sayi":115,"rol":"Canavar"}
+  ],
+  "en_yuksek_gosterilen_farm": {"kod":4107,"oldurme_bolum":204,"tahmini_saatlik":null},
+  "bilinmeyen": ["Dirençler", "Özel saldırılar", "Hız alanlarının fiziksel birimi", "Eşya düşme ihtimali"]
+}

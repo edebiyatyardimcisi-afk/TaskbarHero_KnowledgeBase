@@ -1,0 +1,2518 @@
+{
+  "snapshot_sayisi": 168,
+  "benzersiz_tablo_kumesi": 1,
+  "varyantlar": [
+    {
+      "signature": "e3601805db3a51b5ec19235771ba9d192f0774c9254f8d1b0ac2f707e73c123e",
+      "archive_paths": [
+        "tools/drops/index.html",
+        "tools/drops/index0079.html",
+        "tools/drops/index01f2.html",
+        "tools/drops/index0236.html",
+        "tools/drops/index03bf-2.html",
+        "tools/drops/index03bf.html",
+        "tools/drops/index05e4.html",
+        "tools/drops/index081b.html",
+        "tools/drops/index0842.html",
+        "tools/drops/index085f.html",
+        "tools/drops/index09e7.html",
+        "tools/drops/index0af9.html",
+        "tools/drops/index0c10.html",
+        "tools/drops/index0fb2.html",
+        "tools/drops/index0fe0.html",
+        "tools/drops/index1039.html",
+        "tools/drops/index10d1.html",
+        "tools/drops/index1625.html",
+        "tools/drops/index1628.html",
+        "tools/drops/index1635.html",
+        "tools/drops/index173b.html",
+        "tools/drops/index1b53.html",
+        "tools/drops/index2024.html",
+        "tools/drops/index214c.html",
+        "tools/drops/index21ad.html",
+        "tools/drops/index2221.html",
+        "tools/drops/index23fb.html",
+        "tools/drops/index2639.html",
+        "tools/drops/index2c1f.html",
+        "tools/drops/index3041.html",
+        "tools/drops/index318d.html",
+        "tools/drops/index3196.html",
+        "tools/drops/index3671.html",
+        "tools/drops/index36c9.html",
+        "tools/drops/index3890.html",
+        "tools/drops/index38da.html",
+        "tools/drops/index3a06.html",
+        "tools/drops/index3d68.html",
+        "tools/drops/index3d9c.html",
+        "tools/drops/index42a1.html",
+        "tools/drops/index4304.html",
+        "tools/drops/index4391.html",
+        "tools/drops/index43e0.html",
+        "tools/drops/index45cb.html",
+        "tools/drops/index4605.html",
+        "tools/drops/index46cc.html",
+        "tools/drops/index4ccf.html",
+        "tools/drops/index4d04.html",
+        "tools/drops/index4d64.html",
+        "tools/drops/index4e37.html",
+        "tools/drops/index4eb4.html",
+        "tools/drops/index533d.html",
+        "tools/drops/index53d3.html",
+        "tools/drops/index5436.html",
+        "tools/drops/index56ad.html",
+        "tools/drops/index56e1.html",
+        "tools/drops/index570e.html",
+        "tools/drops/index6330.html",
+        "tools/drops/index635d.html",
+        "tools/drops/index640e.html",
+        "tools/drops/index6481.html",
+        "tools/drops/index6696.html",
+        "tools/drops/index66d2.html",
+        "tools/drops/index67d5.html",
+        "tools/drops/index68b7.html",
+        "tools/drops/index68ee.html",
+        "tools/drops/index692a.html",
+        "tools/drops/index69c0.html",
+        "tools/drops/index6c9b.html",
+        "tools/drops/index6cd5.html",
+        "tools/drops/index6ce3.html",
+        "tools/drops/index70df.html",
+        "tools/drops/index71d1.html",
+        "tools/drops/index733b.html",
+        "tools/drops/index73e1.html",
+        "tools/drops/index74ff.html",
+        "tools/drops/index75a5.html",
+        "tools/drops/index7665.html",
+        "tools/drops/index783d.html",
+        "tools/drops/index7a0c.html",
+        "tools/drops/index7a2b.html",
+        "tools/drops/index7ac6.html",
+        "tools/drops/index7b2a.html",
+        "tools/drops/index7dbb.html",
+        "tools/drops/index7f0e.html",
+        "tools/drops/index7f9d.html",
+        "tools/drops/index816f.html",
+        "tools/drops/index892b.html",
+        "tools/drops/index893d.html",
+        "tools/drops/index8afb.html",
+        "tools/drops/index8c20.html",
+        "tools/drops/index8dac.html",
+        "tools/drops/index8e44.html",
+        "tools/drops/index9008.html",
+        "tools/drops/index9115.html",
+        "tools/drops/index913f.html",
+        "tools/drops/index938f.html",
+        "tools/drops/index93fe.html",
+        "tools/drops/index949a.html",
+        "tools/drops/index9642.html",
+        "tools/drops/index97b1.html",
+        "tools/drops/index983e.html",
+        "tools/drops/index99b4.html",
+        "tools/drops/index9a01.html",
+        "tools/drops/index9a8c.html",
+        "tools/drops/index9b3a.html",
+        "tools/drops/index9c37.html",
+        "tools/drops/index9f7a.html",
+        "tools/drops/index9fc5.html",
+        "tools/drops/indexa2a3.html",
+        "tools/drops/indexa3be.html",
+        "tools/drops/indexa56a.html",
+        "tools/drops/indexa607.html",
+        "tools/drops/indexa64f.html",
+        "tools/drops/indexa954.html",
+        "tools/drops/indexad3a.html",
+        "tools/drops/indexb210.html",
+        "tools/drops/indexb231.html",
+        "tools/drops/indexb3cd.html",
+        "tools/drops/indexb5df.html",
+        "tools/drops/indexb616.html",
+        "tools/drops/indexb834.html",
+        "tools/drops/indexb8e7.html",
+        "tools/drops/indexbbd9.html",
+        "tools/drops/indexbc1a.html",
+        "tools/drops/indexbca7.html",
+        "tools/drops/indexbccc.html",
+        "tools/drops/indexbee8.html",
+        "tools/drops/indexc2a3.html",
+        "tools/drops/indexc429.html",
+        "tools/drops/indexc47f.html",
+        "tools/drops/indexc596.html",
+        "tools/drops/indexc829.html",
+        "tools/drops/indexcbee.html",
+        "tools/drops/indexcea8.html",
+        "tools/drops/indexcf04.html",
+        "tools/drops/indexd03b.html",
+        "tools/drops/indexd20a.html",
+        "tools/drops/indexd236.html",
+        "tools/drops/indexd3ab.html",
+        "tools/drops/indexd520.html",
+        "tools/drops/indexd5ef.html",
+        "tools/drops/indexd7b3.html",
+        "tools/drops/indexdb51.html",
+        "tools/drops/indexdbbd.html",
+        "tools/drops/indexdc21.html",
+        "tools/drops/indexdffd.html",
+        "tools/drops/indexe12f.html",
+        "tools/drops/indexe190.html",
+        "tools/drops/indexe2fd.html",
+        "tools/drops/indexe4c9.html",
+        "tools/drops/indexe51b.html",
+        "tools/drops/indexe980.html",
+        "tools/drops/indexe9c5.html",
+        "tools/drops/indexea15.html",
+        "tools/drops/indexeb7e.html",
+        "tools/drops/indexec52.html",
+        "tools/drops/indexecdb.html",
+        "tools/drops/indexed56.html",
+        "tools/drops/indexeebf.html",
+        "tools/drops/indexf0a2.html",
+        "tools/drops/indexf3d0.html",
+        "tools/drops/indexf441.html",
+        "tools/drops/indexf533.html",
+        "tools/drops/indexf576.html",
+        "tools/drops/indexf7fb.html",
+        "tools/drops/indexf8be.html",
+        "tools/drops/indexfbfc.html"
+      ],
+      "tables": [
+        [
+          [
+            "Ad",
+            "Tür",
+            "Nadirlik",
+            "Kaynak",
+            "Bölüm"
+          ],
+          [
+            "Küçük Yakut",
+            "Malzeme Süsleme",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Küçük Safir",
+            "Malzeme Süsleme",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Küçük Topaz",
+            "Malzeme Süsleme",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Küçük Zümrüt",
+            "Malzeme Süsleme",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Küçük Ametist",
+            "Malzeme Süsleme",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Obsidyen Kırığı",
+            "Malzeme Süsleme",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Mercan Parçası",
+            "Malzeme Süsleme",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Yeşim Taşı",
+            "Malzeme Süsleme",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kehribar Mücevher",
+            "Malzeme Süsleme",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Yakut",
+            "Malzeme Süsleme",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Safir",
+            "Malzeme Süsleme",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Topaz",
+            "Malzeme Süsleme",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Zümrüt",
+            "Malzeme Süsleme",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ametist",
+            "Malzeme Süsleme",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kristal Kuvars",
+            "Malzeme Süsleme",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İnci",
+            "Malzeme Süsleme",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Turkuaz",
+            "Malzeme Süsleme",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Garnet",
+            "Malzeme Süsleme",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Elmas",
+            "Malzeme Süsleme",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Opal",
+            "Malzeme Süsleme",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Lacivert Taş",
+            "Malzeme Süsleme",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Siyah İnci",
+            "Malzeme Süsleme",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Gizemli Kristal",
+            "Malzeme Süsleme",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Mistik Topaz",
+            "Malzeme Süsleme",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Büyülü Yakut",
+            "Malzeme Süsleme",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Yıldız Işığı Safiri",
+            "Malzeme Süsleme",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Boşluk Opali",
+            "Malzeme Süsleme",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Astral Elmas",
+            "Malzeme Süsleme",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Hayalet Zümrüt",
+            "Malzeme Süsleme",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Alacakaranlık Ametisti",
+            "Malzeme Süsleme",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Göksel İnci",
+            "Malzeme Süsleme",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Dragonit Kristali",
+            "Malzeme Süsleme",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Boşluk Kristali",
+            "Malzeme Süsleme",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Uçurum İncisi",
+            "Malzeme Süsleme",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Esiri Mücevher",
+            "Malzeme Süsleme",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kaos Elması",
+            "Malzeme Süsleme",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Goblin Derisi",
+            "Malzeme Oyma",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İskelet Kemiği",
+            "Malzeme Oyma",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Slime Jölesi",
+            "Malzeme Oyma",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kurt Dişi",
+            "Malzeme Oyma",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Örümcek İpeği",
+            "Malzeme Oyma",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Zehirli Ot",
+            "Malzeme Oyma",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Şifalı Ot",
+            "Malzeme Oyma",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Yarasa Kanadı Zarı",
+            "Malzeme Oyma",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Dev Kanı",
+            "Malzeme Oyma",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Mantar Sporu",
+            "Malzeme Oyma",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kadim Ağaç Özü",
+            "Malzeme Oyma",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kafatası",
+            "Malzeme Oyma",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Harpi Tüyü",
+            "Malzeme Oyma",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Mandragora Kökü",
+            "Malzeme Oyma",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Gece Gölgesi Özü",
+            "Malzeme Oyma",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Basilisk Pulu",
+            "Malzeme Oyma",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ejderha Pençesi",
+            "Malzeme Oyma",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Zar",
+            "Malzeme Oyma",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İblis Kanı",
+            "Malzeme Oyma",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Minotaurus Boynuzu",
+            "Malzeme Oyma",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Griffin Gagası",
+            "Malzeme Oyma",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Anka Külü",
+            "Malzeme Oyma",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ejderha Özü",
+            "Malzeme Oyma",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Heyula Özü",
+            "Malzeme Oyma",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kraken Mürekkebi",
+            "Malzeme Oyma",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Titan İliği",
+            "Malzeme Oyma",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Boşluk Özü",
+            "Malzeme Oyma",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Uçurum Mukusu",
+            "Malzeme Oyma",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kaos Sporu",
+            "Malzeme Oyma",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İlksel Özsu",
+            "Malzeme Oyma",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Gizemli Zehir",
+            "Malzeme Oyma",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Chaso Zarı",
+            "Malzeme Oyma",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Boşluk Kıvrımı",
+            "Malzeme Oyma",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Sıradan Yazıt Rulosu",
+            "Malzeme Yazıt",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Nadir Yazıt Parşömeni",
+            "Malzeme Yazıt",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Nadir Yazıt Parşömeni",
+            "Malzeme Yazıt",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Efsanevi Yazıt Tomarı",
+            "Malzeme Yazıt",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ölümsüz Yazıt Parşömeni",
+            "Malzeme Yazıt",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Arkana Yazıt Tomarı",
+            "Malzeme Yazıt",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Aşkın Yazıt Tumarı",
+            "Malzeme Yazıt",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Göksel Yazıt Parşömeni",
+            "Malzeme Yazıt",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İlahi Yazı Mermeri",
+            "Malzeme Yazıt",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kozmik Yazı Tomarı",
+            "Malzeme Yazıt",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ahşap",
+            "Malzeme Üretim",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Taş",
+            "Malzeme Üretim",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Deri",
+            "Malzeme Üretim",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Bakır Külçesi",
+            "Malzeme Üretim",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Bronz Külçe",
+            "Malzeme Üretim",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Demir Külçe",
+            "Malzeme Üretim",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Gümüş Külçe",
+            "Malzeme Üretim",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Altın Külçe",
+            "Malzeme Üretim",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Yıldız Tozu Külçesi",
+            "Malzeme Üretim",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Boşluk Demiri",
+            "Malzeme Üretim",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kan Taşı",
+            "Malzeme Üretim",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Gök Taşı",
+            "Malzeme Üretim",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kaos Kırığı",
+            "Malzeme Üretim",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Gizemli Cevher",
+            "Malzeme Üretim",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Karademir Külçe",
+            "Malzeme Üretim",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Orikalkum Cevheri",
+            "Malzeme Üretim",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ay Taşı",
+            "Malzeme Üretim",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Güneş Taşı",
+            "Malzeme Üretim",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Mithril Cevheri",
+            "Malzeme Üretim",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Esiri Külçe",
+            "Malzeme Üretim",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Adamantium Cevheri",
+            "Malzeme Üretim",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Eon Külçesi",
+            "Malzeme Üretim",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Krallık 1. Yıldönümü Parası",
+            "Malzeme Adak",
+            "Sıradan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İmparatorluk 1. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Nadir olmayan",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Krallık 10. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Nadir",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İmparatorluk 10. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Efsanevi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Krallığın 50. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İmparatorluk 50. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Krallık 100. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "İmparatorluk 100. Yıl Dönümü Parası",
+            "Malzeme Adak",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Kutsal Krallık 1000. Yıl Dönümü Madalyonu",
+            "Malzeme Adak",
+            "İlahi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Sonsuz İmparatorluk 1000. Yıl Dönümü Sikkesi",
+            "Malzeme Adak",
+            "Kozmik",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ruh Taşı - Normal",
+            "Malzeme Ruh Taşı",
+            "Ölümsüz",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ruh Taşı - Kabus",
+            "Malzeme Ruh Taşı",
+            "Arkane",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ruh Taşı - Cehennem",
+            "Malzeme Ruh Taşı",
+            "Ötesi",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Ruh Taşı - Azap",
+            "Malzeme Ruh Taşı",
+            "Göksel",
+            "Malzeme tipi araması; kesin ganimet kaynağı, güncel ganimet tablosuyla doğrulama gerektirir.",
+            "—"
+          ],
+          [
+            "Normal Monster Box 1",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1101 1102 1103"
+          ],
+          [
+            "Normal Monster Box 2",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1104 1105 1106 1107"
+          ],
+          [
+            "Normal Monster Box 3",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1108 1109 1110 1201 1202"
+          ],
+          [
+            "Normal Monster Box Lv15",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1203 1204 1205 1206 1207"
+          ],
+          [
+            "Normal Monster Box Lv20",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1208 1209 1210 1301 1302"
+          ],
+          [
+            "Normal Monster Box Lv25",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1303 1304 1305 1306 1307"
+          ],
+          [
+            "Normal Monster Box Lv30",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1308 1309 1310 2101 2102"
+          ],
+          [
+            "Normal Monster Box Lv35",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2103 2104 2105 2106 2107 2108"
+          ],
+          [
+            "Normal Monster Box Lv40",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2109 2110 2201 2202 2203 2204 2205"
+          ],
+          [
+            "Normal Monster Box Lv45",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2209 2210 2301 2302 2303 2304"
+          ],
+          [
+            "Normal Monster Box Lv50",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2305 2306 2307 2308 2309 2310 3101"
+          ],
+          [
+            "Normal Monster Box Lv55",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3103 3104 3105 3106 3107 3108"
+          ],
+          [
+            "Normal Monster Box Lv60",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3109 3110 3201 3202 3203 3204"
+          ],
+          [
+            "Normal Monster Box Lv65",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3205 3206 3207 3208 3209 3210"
+          ],
+          [
+            "Normal Monster Box Lv70",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3301 3302 3303 3304 3305"
+          ],
+          [
+            "Normal Monster Box Lv75",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3306 3307 3308 3309 3310 4101 4102"
+          ],
+          [
+            "Normal Monster Box Lv80",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4103 4104 4105 4106 4107 4108"
+          ],
+          [
+            "Normal Monster Box Lv85",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4109 4110 4201 4202 4203 4204 4205"
+          ],
+          [
+            "Normal Monster Box Lv90",
+            "Aşama kutusu Normal canavar",
+            "Sıradan",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4209 4210 4301 4302 4303 4304 4305"
+          ],
+          [
+            "Stage Boss Box 1",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1101 1102"
+          ],
+          [
+            "Stage Boss Box 2",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1103"
+          ],
+          [
+            "Stage Boss Box 3",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1104 1105"
+          ],
+          [
+            "Stage Boss Box 3",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 3",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 3",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 4",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1106 1107"
+          ],
+          [
+            "Stage Boss Box 6",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1108 1109 1201 1202"
+          ],
+          [
+            "Stage Boss Box 6",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 6",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 5",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 6",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box 7",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Mevcut anlık görüntüde güvenilir bir aşama aralığı yok.",
+            "—"
+          ],
+          [
+            "Stage Boss Box Lv15",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1203 1204 1205 1206 1207"
+          ],
+          [
+            "Stage Boss Box Lv20",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1208 1209 1301 1302"
+          ],
+          [
+            "Stage Boss Box Lv25",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1303 1304 1305 1306 1307"
+          ],
+          [
+            "Stage Boss Box Lv30",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1308 1309 2101 2102"
+          ],
+          [
+            "Stage Boss Box Lv35",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2103 2104 2105 2106 2107 2108"
+          ],
+          [
+            "Stage Boss Box Lv40",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2109 2201 2202 2203 2204 2205 2206"
+          ],
+          [
+            "Stage Boss Box Lv45",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2209 2301 2302 2303 2304"
+          ],
+          [
+            "Stage Boss Box Lv50",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2305 2306 2307 2308 2309 3101 3102"
+          ],
+          [
+            "Stage Boss Box Lv55",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3103 3104 3105 3106 3107 3108"
+          ],
+          [
+            "Stage Boss Box Lv60",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3109 3201 3202 3203 3204"
+          ],
+          [
+            "Stage Boss Box Lv65",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3205 3206 3207 3208 3209"
+          ],
+          [
+            "Stage Boss Box Lv70",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3301 3302 3303 3304 3305"
+          ],
+          [
+            "Stage Boss Box Lv75",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3306 3307 3308 3309 4101 4102"
+          ],
+          [
+            "Stage Boss Box Lv80",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4103 4104 4105 4106 4107 4108"
+          ],
+          [
+            "Stage Boss Box Lv85",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4109 4201 4202 4203 4204 4205 4206"
+          ],
+          [
+            "Stage Boss Box Lv90",
+            "Aşama kutusu Aşama bossu",
+            "Nadir",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4209 4301 4302 4303 4304 4305 4306"
+          ],
+          [
+            "Act Boss Box 1",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1110"
+          ],
+          [
+            "Act Boss Box Lv20",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1210"
+          ],
+          [
+            "Act Boss Box Lv30",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "1310"
+          ],
+          [
+            "Act Boss Box Lv40",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2110"
+          ],
+          [
+            "Act Boss Box Lv45",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2210"
+          ],
+          [
+            "Act Boss Box Lv50",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "2310"
+          ],
+          [
+            "Act Boss Box Lv60",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3110"
+          ],
+          [
+            "Act Boss Box Lv65",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3210"
+          ],
+          [
+            "Act Boss Box Lv70",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "3310"
+          ],
+          [
+            "Act Boss Box Lv85",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4110"
+          ],
+          [
+            "Act Boss Box Lv90",
+            "Aşama kutusu Perde bossu",
+            "Efsanevi",
+            "Kutu ailesi ve aşama seviyesinden olası aşama aralığı.",
+            "4210 4310"
+          ],
+          [
+            "Amulet",
+            "Ekipman 272 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Armor",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Arrow",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Axe",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Bolt",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Boots",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Bow",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Bracer",
+            "Ekipman 272 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Crossbow",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Earing",
+            "Ekipman 272 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Gloves",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Hatchet",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Helmet",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Orb",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Ring",
+            "Ekipman 272 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Scepter",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Shield",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Staff",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Sword",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ],
+          [
+            "Tome",
+            "Ekipman 292 ekipman satırı",
+            "—",
+            "Ekipman ilerleme eşyası; kesin elde etme için kutuları, synthesis'i ve market kontrollerini kullanın.",
+            "—"
+          ]
+        ],
+        [
+          [
+            "Bölüm",
+            "Zorluk",
+            "Sv",
+            "Olası kutular",
+            "Canavarlar",
+            "Toplam HP"
+          ],
+          [
+            "1101 · Otlak",
+            "Normal",
+            "Lv 1",
+            "Normal Monster Box 1 Stage Boss Box 1",
+            "Goblin Hırsızı · 1 Balçık · 5 Goblin · 5",
+            "470"
+          ],
+          [
+            "1102 · Gölge Çayırı",
+            "Normal",
+            "Lv 2",
+            "Normal Monster Box 1 Stage Boss Box 1",
+            "Goblin Şamanı · 1 Balçık · 7 Goblin · 7 Goblin Hırsızı · 7",
+            "940"
+          ],
+          [
+            "1103 · Çorak Arazi",
+            "Normal",
+            "Lv 3",
+            "Normal Monster Box 1 Stage Boss Box 2",
+            "Ork · 1 Goblin · 9 Goblin Hırsızı · 9 Yarasa · 9",
+            "1,100"
+          ],
+          [
+            "1104 · Ürkütücü Kanyon",
+            "Normal",
+            "Lv 5",
+            "Normal Monster Box 2 Stage Boss Box 3",
+            "Ork Savaşçısı · 1 Balçık · 9 Goblin · 9 Ork · 9",
+            "1,685"
+          ],
+          [
+            "1105 · Yanan Köy Girişi",
+            "Normal",
+            "Lv 6",
+            "Normal Monster Box 2 Stage Boss Box 3",
+            "Seçkin Ork · 1 Goblin · 10 Goblin Hırsızı · 10 Goblin Şamanı · 10",
+            "2,885"
+          ],
+          [
+            "1106 · Rumstreet Meydanı",
+            "Normal",
+            "Lv 7",
+            "Normal Monster Box 2 Stage Boss Box 4",
+            "İskelet · 1 Balçık · 17 Ork · 17 Ork Savaşçısı · 17",
+            "5,470"
+          ],
+          [
+            "1107 · Şehir Kenarı",
+            "Normal",
+            "Lv 8",
+            "Normal Monster Box 2 Stage Boss Box 4",
+            "İskelet Savaşçısı · 1 Yarasa · 27 İskelet · 27 İskelet Okçusu · 19",
+            "2,510"
+          ],
+          [
+            "1108 · Mezarlık",
+            "Normal",
+            "Lv 10",
+            "Normal Monster Box 3 Stage Boss Box 6",
+            "Yarasa · 24 İskelet · 24 İskelet Okçusu · 17 İskelet Savaşçısı · 12",
+            "3,235"
+          ],
+          [
+            "1109 · Lanetli toprak",
+            "Normal",
+            "Lv 11",
+            "Normal Monster Box 3 Stage Boss Box 6",
+            "Yarasa · 19 Ork Savaşçısı · 19 İskelet · 19 İskelet Okçusu · 13",
+            "6,340"
+          ],
+          [
+            "1110 · Karanlığın Tahtı",
+            "Normal",
+            "Lv 12",
+            "Normal Monster Box 3 Act Boss Box 1",
+            "İskelet Kralı · 1",
+            "1,050"
+          ],
+          [
+            "1201 · Vaha Yolu",
+            "Normal",
+            "Lv 13",
+            "Normal Monster Box 3 Stage Boss Box 6",
+            "Sıçan Berserker · 1 Akrep · 33 Sıçan Savaşçısı · 33 Sıçan Okçusu · 33",
+            "4,365"
+          ],
+          [
+            "1202 · Kum Fırtınası Vadisi",
+            "Normal",
+            "Lv 14",
+            "Normal Monster Box 3 Stage Boss Box 6",
+            "Akrep · 24 Sıçan Savaşçısı · 24 Sıçan Okçusu · 24 Sıçan Berserker · 24",
+            "4,920"
+          ],
+          [
+            "1203 · Çöl Yeraltı Mağarası",
+            "Normal",
+            "Lv 15",
+            "Normal Monster Box Lv15 Stage Boss Box Lv15",
+            "Akrep · 29 Veba Sıçanı · 29 Kobra · 29 Yarasa · 9",
+            "6,505"
+          ],
+          [
+            "1204 · Böcek Yuvası",
+            "Normal",
+            "Lv 16",
+            "Normal Monster Box Lv15 Stage Boss Box Lv15",
+            "Akrep · 25 Veba Sıçanı · 25 Kobra · 25 Dev Sinek · 25",
+            "6,725"
+          ],
+          [
+            "1205 · Yanan Kumullar",
+            "Normal",
+            "Lv 17",
+            "Normal Monster Box Lv15 Stage Boss Box Lv15",
+            "Homunkulus · 1 Dev Sinek · 42 Akrep · 21 Sıçan Savaşçısı · 21",
+            "4,735"
+          ],
+          [
+            "1206 · Gün Batımı Harabeleri",
+            "Normal",
+            "Lv 18",
+            "Normal Monster Box Lv15 Stage Boss Box Lv15",
+            "Gulyabani · 1 Sıçan Berserker · 30 Kobra · 30 Kobold Muhafız · 30",
+            "10,275"
+          ],
+          [
+            "1207 · Gece Yarısı Kumları",
+            "Normal",
+            "Lv 19",
+            "Normal Monster Box Lv15 Stage Boss Box Lv15",
+            "Homunkulus · 39 Veba Sıçanı · 28 İskelet Okçusu · 22 Akrep · 20",
+            "12,035"
+          ],
+          [
+            "1208 · Kutsal Mezar",
+            "Normal",
+            "Lv 20",
+            "Normal Monster Box Lv20 Stage Boss Box Lv20",
+            "Kobold Muhafız · 30 Kobold Sapan Kullanıcısı · 30 Homunkulus · 30 Ateş Elementali · 6",
+            "9,000"
+          ],
+          [
+            "1209 · Firavunun Mezarı",
+            "Normal",
+            "Lv 21",
+            "Normal Monster Box Lv20 Stage Boss Box Lv20",
+            "Kobold Muhafız · 26 Kobold Sapan Kullanıcısı · 26 Mumya · 26 Gulyabani · 13",
+            "14,855"
+          ],
+          [
+            "1210 · Firavunun Yeraltı Kanalı",
+            "Normal",
+            "Lv 22",
+            "Normal Monster Box Lv20 Act Boss Box Lv20",
+            "Çölün Hükümdarı · 1",
+            "1,850"
+          ],
+          [
+            "1301 · Karlı İleri Karakol",
+            "Normal",
+            "Lv 23",
+            "Normal Monster Box Lv20 Stage Boss Box Lv20",
+            "Sıçan Berserker · 1 Gremlin · 58 Geonid · 41 Düşmüş Meleğin Miğferi · 29",
+            "7,345"
+          ],
+          [
+            "1302 · Donmuş Savaş Alanı",
+            "Normal",
+            "Lv 24",
+            "Normal Monster Box Lv20 Stage Boss Box Lv20",
+            "Sıçan Savaşçısı · 1 Gremlin · 38 Kar Dağı Savaşçısı · 38 Geonid · 26",
+            "10,735"
+          ],
+          [
+            "1303 · Buzul Mağarası Girişi",
+            "Normal",
+            "Lv 25",
+            "Normal Monster Box Lv25 Stage Boss Box Lv25",
+            "Kobra · 1 Düşmüş Meleğin Miğferi · 53 Kar Dağı Savaşçısı · 53 Kar Dağı Okçusu · 37",
+            "13,055"
+          ],
+          [
+            "1304 · Donmuş Buzul Mağarası",
+            "Normal",
+            "Lv 26",
+            "Normal Monster Box Lv25 Stage Boss Box Lv25",
+            "Zehirli Böcek · 1 Kar Dağı Savaşçısı · 37 Kar Dağı Muhafızı · 37 Hayalet · 37",
+            "18,135"
+          ],
+          [
+            "1305 · Cehennem Kapısı",
+            "Normal",
+            "Lv 27",
+            "Normal Monster Box Lv25 Stage Boss Box Lv25",
+            "Homunkulus · 1 Gremlin · 38 Geonid · 38 Kar Dağı Muhafızı · 38",
+            "14,245"
+          ],
+          [
+            "1306 · Yanan Uçurum",
+            "Normal",
+            "Lv 28",
+            "Normal Monster Box Lv25 Stage Boss Box Lv25",
+            "Gulyabani · 1 Şeytan Asker · 51 Cehennem Golemi · 51 Lav Varlığı · 26",
+            "17,280"
+          ],
+          [
+            "1307 · Azap Ovaları",
+            "Normal",
+            "Lv 29",
+            "Normal Monster Box Lv25 Stage Boss Box Lv25",
+            "Veba Sıçanı · 1 Şeytan Asker · 64 Yanan Domuzcuk · 38 Şeytan Şok Birliği · 32",
+            "15,695"
+          ],
+          [
+            "1308 · Yıkım Kalesi",
+            "Normal",
+            "Lv 30",
+            "Normal Monster Box Lv30 Stage Boss Box Lv30",
+            "Kobold Muhafız · 1 Şeytan Şok Birliği · 71 Ölüm Parmağı · 49 Hayalet · 35",
+            "14,315"
+          ],
+          [
+            "1309 · Uçurumun Merkezi",
+            "Normal",
+            "Lv 31",
+            "Normal Monster Box Lv30 Stage Boss Box Lv30",
+            "Mumya · 1 Şeytan Asker · 47 Şeytan Şok Birliği · 47 Ölüm Parmağı · 47",
+            "15,260"
+          ],
+          [
+            "1310 · Cehennem Komuta Odası",
+            "Normal",
+            "Lv 32",
+            "Normal Monster Box Lv30 Act Boss Box Lv30",
+            "Arkhon Morkar · 1",
+            "2,550"
+          ],
+          [
+            "2101 · Otlak",
+            "Kabus",
+            "Lv 33",
+            "Normal Monster Box Lv30 Stage Boss Box Lv30",
+            "Sıçan Berserker · 1 Balçık · 67 Goblin · 67 Goblin Hırsızı · 67",
+            "8,785"
+          ],
+          [
+            "2102 · Gölge Çayırı",
+            "Kabus",
+            "Lv 34",
+            "Normal Monster Box Lv30 Stage Boss Box Lv30",
+            "Sıçan Savaşçısı · 1 Balçık · 50 Goblin · 50 Goblin Hırsızı · 50",
+            "8,035"
+          ],
+          [
+            "2103 · Çorak Arazi",
+            "Kabus",
+            "Lv 35",
+            "Normal Monster Box Lv35 Stage Boss Box Lv35",
+            "Kobra · 1 Goblin · 55 Goblin Hırsızı · 55 Goblin Şamanı · 55",
+            "6,930"
+          ],
+          [
+            "2104 · Ürkütücü Kanyon",
+            "Kabus",
+            "Lv 35",
+            "Normal Monster Box Lv35 Stage Boss Box Lv35",
+            "Zehirli Böcek · 1 Balçık · 58 Goblin · 58 Goblin Şamanı · 58",
+            "10,485"
+          ],
+          [
+            "2105 · Yanan Köy Girişi",
+            "Kabus",
+            "Lv 36",
+            "Normal Monster Box Lv35 Stage Boss Box Lv35",
+            "Homunkulus · 1 Goblin · 50 Goblin Hırsızı · 50 Goblin Şamanı · 50",
+            "13,615"
+          ],
+          [
+            "2106 · Rumstreet Meydanı",
+            "Kabus",
+            "Lv 37",
+            "Normal Monster Box Lv35 Stage Boss Box Lv35",
+            "Gulyabani · 1 Balçık · 70 Ork · 70 Ork Savaşçısı · 70",
+            "22,695"
+          ],
+          [
+            "2107 · Şehir Kenarı",
+            "Kabus",
+            "Lv 38",
+            "Normal Monster Box Lv35 Stage Boss Box Lv35",
+            "Veba Sıçanı · 1 Yarasa · 101 İskelet · 101 İskelet Okçusu · 71",
+            "9,160"
+          ],
+          [
+            "2108 · Mezarlık",
+            "Kabus",
+            "Lv 39",
+            "Normal Monster Box Lv35 Stage Boss Box Lv35",
+            "Kobold Muhafız · 1 Yarasa · 85 İskelet · 85 İskelet Okçusu · 60",
+            "11,585"
+          ],
+          [
+            "2109 · Lanetli toprak",
+            "Kabus",
+            "Lv 40",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Mumya · 1 Yarasa · 60 Ork Savaşçısı · 60 İskelet · 60",
+            "20,690"
+          ],
+          [
+            "2110 · Karanlığın Tahtı",
+            "Kabus",
+            "Lv 40",
+            "Normal Monster Box Lv40 Act Boss Box Lv40",
+            "İskelet Kralı · 1",
+            "2,350"
+          ],
+          [
+            "2201 · Vaha Yolu",
+            "Kabus",
+            "Lv 41",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Sıçan Berserker · 1 Akrep · 95 Sıçan Savaşçısı · 95 Sıçan Okçusu · 95",
+            "12,425"
+          ],
+          [
+            "2202 · Kum Fırtınası Vadisi",
+            "Kabus",
+            "Lv 41",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Akrep · 72 Sıçan Savaşçısı · 72 Sıçan Okçusu · 72 Sıçan Berserker · 72",
+            "14,760"
+          ],
+          [
+            "2203 · Çöl Yeraltı Mağarası",
+            "Kabus",
+            "Lv 42",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Akrep · 79 Veba Sıçanı · 79 Kobra · 79 Yarasa · 24",
+            "18,425"
+          ],
+          [
+            "2204 · Böcek Yuvası",
+            "Kabus",
+            "Lv 42",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Akrep · 65 Veba Sıçanı · 65 Kobra · 65 Dev Sinek · 65",
+            "18,070"
+          ],
+          [
+            "2205 · Yanan Kumullar",
+            "Kabus",
+            "Lv 43",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Homunkulus · 1 Dev Sinek · 114 Akrep · 57 Sıçan Savaşçısı · 57",
+            "12,655"
+          ],
+          [
+            "2206 · Gün Batımı Harabeleri",
+            "Kabus",
+            "Lv 43",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Gulyabani · 1 Sıçan Berserker · 72 Kobra · 72 Kobold Muhafız · 72",
+            "24,345"
+          ],
+          [
+            "2207 · Gece Yarısı Kumları",
+            "Kabus",
+            "Lv 44",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Akrep · 87 Homunkulus · 87 Veba Sıçanı · 61 İskelet Okçusu · 48",
+            "28,595"
+          ],
+          [
+            "2208 · Kutsal Mezar",
+            "Kabus",
+            "Lv 44",
+            "Normal Monster Box Lv40 Stage Boss Box Lv40",
+            "Kobold Muhafız · 64 Kobold Sapan Kullanıcısı · 64 Homunkulus · 64 Ateş Elementali · 51",
+            "22,065"
+          ],
+          [
+            "2209 · Firavunun Mezarı",
+            "Kabus",
+            "Lv 45",
+            "Normal Monster Box Lv45 Stage Boss Box Lv45",
+            "Kobold Muhafız · 61 Kobold Sapan Kullanıcısı · 61 Mumya · 61 Ateş Elementali · 49",
+            "36,655"
+          ],
+          [
+            "2210 · Firavunun Yeraltı Kanalı",
+            "Kabus",
+            "Lv 45",
+            "Normal Monster Box Lv45 Act Boss Box Lv45",
+            "Çölün Hükümdarı · 1",
+            "1,950"
+          ],
+          [
+            "2301 · Karlı İleri Karakol",
+            "Kabus",
+            "Lv 46",
+            "Normal Monster Box Lv45 Stage Boss Box Lv45",
+            "Sıçan Berserker · 1 Gremlin · 129 Geonid · 129 Düşmüş Meleğin Miğferi · 64",
+            "18,115"
+          ],
+          [
+            "2302 · Donmuş Savaş Alanı",
+            "Kabus",
+            "Lv 47",
+            "Normal Monster Box Lv45 Stage Boss Box Lv45",
+            "Sıçan Savaşçısı · 1 Gremlin · 72 Geonid · 72 Yeti · 72",
+            "39,635"
+          ],
+          [
+            "2303 · Buzul Mağarası Girişi",
+            "Kabus",
+            "Lv 48",
+            "Normal Monster Box Lv45 Stage Boss Box Lv45",
+            "Kobra · 1 Düşmüş Meleğin Miğferi · 101 Kar Dağı Savaşçısı · 101 Kar Dağı Okçusu · 70",
+            "26,135"
+          ],
+          [
+            "2304 · Donmuş Buzul Mağarası",
+            "Kabus",
+            "Lv 49",
+            "Normal Monster Box Lv45 Stage Boss Box Lv45",
+            "Zehirli Böcek · 1 Kar Dağı Savaşçısı · 73 Kar Dağı Muhafızı · 73 Hayalet · 73",
+            "36,735"
+          ],
+          [
+            "2305 · Cehennem Kapısı",
+            "Kabus",
+            "Lv 50",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Homunkulus · 1 Gremlin · 69 Geonid · 69 Kar Dağı Muhafızı · 69",
+            "31,765"
+          ],
+          [
+            "2306 · Yanan Uçurum",
+            "Kabus",
+            "Lv 50",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Gulyabani · 1 Lav Varlığı · 85 Şeytan Asker · 85 Cehennem Golemi · 85",
+            "32,915"
+          ],
+          [
+            "2307 · Azap Ovaları",
+            "Kabus",
+            "Lv 51",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Veba Sıçanı · 1 Şeytan Asker · 99 Ejder Yavrusu · 69 Şeytan Lejyon Komutanı · 69",
+            "33,120"
+          ],
+          [
+            "2308 · Yıkım Kalesi",
+            "Kabus",
+            "Lv 51",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Kobold Muhafız · 1 Şeytan Şok Birliği · 96 Ölüm Parmağı · 96 Yanan Cehennem Rahibi · 67",
+            "28,065"
+          ],
+          [
+            "2309 · Uçurumun Merkezi",
+            "Kabus",
+            "Lv 52",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Mumya · 1 Yanan Domuzcuk · 91 Ölüm Parmağı · 91 Hayalet · 64",
+            "29,750"
+          ],
+          [
+            "2310 · Cehennem Komuta Odası",
+            "Kabus",
+            "Lv 52",
+            "Normal Monster Box Lv50 Act Boss Box Lv50",
+            "Arkhon Morkar · 1",
+            "2,750"
+          ],
+          [
+            "3101 · Otlak",
+            "Cehennem",
+            "Lv 53",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Sıçan Berserker · 1 Balçık · 120 Goblin · 120 Goblin Hırsızı · 120",
+            "15,675"
+          ],
+          [
+            "3102 · Gölge Çayırı",
+            "Cehennem",
+            "Lv 54",
+            "Normal Monster Box Lv50 Stage Boss Box Lv50",
+            "Sıçan Savaşçısı · 1 Balçık · 90 Goblin · 90 Goblin Hırsızı · 90",
+            "14,435"
+          ],
+          [
+            "3103 · Çorak Arazi",
+            "Cehennem",
+            "Lv 55",
+            "Normal Monster Box Lv55 Stage Boss Box Lv55",
+            "Kobra · 1 Goblin · 94 Goblin Hırsızı · 94 Goblin Şamanı · 94",
+            "11,805"
+          ],
+          [
+            "3104 · Ürkütücü Kanyon",
+            "Cehennem",
+            "Lv 56",
+            "Normal Monster Box Lv55 Stage Boss Box Lv55",
+            "Zehirli Böcek · 1 Balçık · 94 Goblin · 94 Goblin Şamanı · 94",
+            "16,965"
+          ],
+          [
+            "3105 · Yanan Köy Girişi",
+            "Cehennem",
+            "Lv 57",
+            "Normal Monster Box Lv55 Stage Boss Box Lv55",
+            "Homunkulus · 1 Goblin · 75 Goblin Hırsızı · 75 Goblin Şamanı · 75",
+            "20,365"
+          ],
+          [
+            "3106 · Rumstreet Meydanı",
+            "Cehennem",
+            "Lv 58",
+            "Normal Monster Box Lv55 Stage Boss Box Lv55",
+            "Gulyabani · 1 Balçık · 104 Ork · 104 Ork Savaşçısı · 104",
+            "33,535"
+          ],
+          [
+            "3107 · Şehir Kenarı",
+            "Cehennem",
+            "Lv 59",
+            "Normal Monster Box Lv55 Stage Boss Box Lv55",
+            "Veba Sıçanı · 1 Yarasa · 148 İskelet · 148 İskelet Okçusu · 104",
+            "13,370"
+          ],
+          [
+            "3108 · Mezarlık",
+            "Cehennem",
+            "Lv 59",
+            "Normal Monster Box Lv55 Stage Boss Box Lv55",
+            "Kobold Muhafız · 1 Yarasa · 125 İskelet · 125 İskelet Okçusu · 88",
+            "16,875"
+          ],
+          [
+            "3109 · Lanetli toprak",
+            "Cehennem",
+            "Lv 60",
+            "Normal Monster Box Lv60 Stage Boss Box Lv60",
+            "Mumya · 1 Yarasa · 83 Ork Savaşçısı · 83 İskelet · 83",
+            "28,600"
+          ],
+          [
+            "3110 · Karanlığın Tahtı",
+            "Cehennem",
+            "Lv 60",
+            "Normal Monster Box Lv60 Act Boss Box Lv60",
+            "İskelet Kralı · 1",
+            "2,350"
+          ],
+          [
+            "3201 · Vaha Yolu",
+            "Cehennem",
+            "Lv 61",
+            "Normal Monster Box Lv60 Stage Boss Box Lv60",
+            "Sıçan Berserker · 1 Akrep · 139 Sıçan Savaşçısı · 139 Sıçan Okçusu · 139",
+            "18,145"
+          ],
+          [
+            "3202 · Kum Fırtınası Vadisi",
+            "Cehennem",
+            "Lv 62",
+            "Normal Monster Box Lv60 Stage Boss Box Lv60",
+            "Akrep · 104 Sıçan Savaşçısı · 104 Sıçan Okçusu · 104 Sıçan Berserker · 104",
+            "21,320"
+          ],
+          [
+            "3203 · Çöl Yeraltı Mağarası",
+            "Cehennem",
+            "Lv 63",
+            "Normal Monster Box Lv60 Stage Boss Box Lv60",
+            "Akrep · 104 Veba Sıçanı · 104 Kobra · 104 Zehirli Böcek · 73",
+            "26,110"
+          ],
+          [
+            "3204 · Böcek Yuvası",
+            "Cehennem",
+            "Lv 64",
+            "Normal Monster Box Lv60 Stage Boss Box Lv60",
+            "Akrep · 78 Veba Sıçanı · 78 Kobra · 78 Dev Sinek · 78",
+            "26,040"
+          ],
+          [
+            "3205 · Yanan Kumullar",
+            "Cehennem",
+            "Lv 65",
+            "Normal Monster Box Lv65 Stage Boss Box Lv65",
+            "Homunkulus · 1 Dev Sinek · 160 Akrep · 80 Sıçan Savaşçısı · 80",
+            "18,435"
+          ],
+          [
+            "3206 · Gün Batımı Harabeleri",
+            "Cehennem",
+            "Lv 66",
+            "Normal Monster Box Lv65 Stage Boss Box Lv65",
+            "Gulyabani · 1 Sıçan Berserker · 97 Kobra · 97 Kobold Muhafız · 97",
+            "34,025"
+          ],
+          [
+            "3207 · Gece Yarısı Kumları",
+            "Cehennem",
+            "Lv 67",
+            "Normal Monster Box Lv65 Stage Boss Box Lv65",
+            "Akrep · 109 Homunkulus · 109 Veba Sıçanı · 76 İskelet Okçusu · 60",
+            "39,995"
+          ],
+          [
+            "3208 · Kutsal Mezar",
+            "Cehennem",
+            "Lv 68",
+            "Normal Monster Box Lv65 Stage Boss Box Lv65",
+            "Kobold Muhafız · 79 Kobold Sapan Kullanıcısı · 79 Homunkulus · 79 Ateş Elementali · 79",
+            "31,965"
+          ],
+          [
+            "3209 · Firavunun Mezarı",
+            "Cehennem",
+            "Lv 69",
+            "Normal Monster Box Lv65 Stage Boss Box Lv65",
+            "Kobold Muhafız · 80 Kobold Sapan Kullanıcısı · 80 Ateş Elementali · 80 Mumya · 80",
+            "49,400"
+          ],
+          [
+            "3210 · Firavunun Yeraltı Kanalı",
+            "Cehennem",
+            "Lv 69",
+            "Normal Monster Box Lv65 Act Boss Box Lv65",
+            "Çölün Hükümdarı · 1",
+            "2,050"
+          ],
+          [
+            "3301 · Karlı İleri Karakol",
+            "Cehennem",
+            "Lv 70",
+            "Normal Monster Box Lv70 Stage Boss Box Lv70",
+            "Sıçan Berserker · 1 Gremlin · 209 Geonid · 146 Düşmüş Meleğin Miğferi · 104",
+            "26,165"
+          ],
+          [
+            "3302 · Donmuş Savaş Alanı",
+            "Cehennem",
+            "Lv 71",
+            "Normal Monster Box Lv70 Stage Boss Box Lv70",
+            "Sıçan Savaşçısı · 1 Gremlin · 109 Yeti · 109 Kar Dağı Savaşçısı · 109",
+            "58,355"
+          ],
+          [
+            "3303 · Buzul Mağarası Girişi",
+            "Cehennem",
+            "Lv 72",
+            "Normal Monster Box Lv70 Stage Boss Box Lv70",
+            "Kobra · 1 Düşmüş Meleğin Miğferi · 135 Kar Dağı Savaşçısı · 135 Kar Dağı Okçusu · 94",
+            "36,565"
+          ],
+          [
+            "3304 · Donmuş Buzul Mağarası",
+            "Cehennem",
+            "Lv 73",
+            "Normal Monster Box Lv70 Stage Boss Box Lv70",
+            "Zehirli Böcek · 1 Kar Dağı Savaşçısı · 100 Kar Dağı Muhafızı · 100 Hayalet · 100",
+            "51,495"
+          ],
+          [
+            "3305 · Cehennem Kapısı",
+            "Cehennem",
+            "Lv 74",
+            "Normal Monster Box Lv70 Stage Boss Box Lv70",
+            "Homunkulus · 1 Gremlin · 94 Geonid · 94 Kar Dağı Muhafızı · 94",
+            "44,390"
+          ],
+          [
+            "3306 · Yanan Uçurum",
+            "Cehennem",
+            "Lv 75",
+            "Normal Monster Box Lv75 Stage Boss Box Lv75",
+            "Gulyabani · 1 Lav Varlığı · 131 Cehennem Golemi · 131 Şeytan Asker · 92",
+            "47,985"
+          ],
+          [
+            "3307 · Azap Ovaları",
+            "Cehennem",
+            "Lv 76",
+            "Normal Monster Box Lv75 Stage Boss Box Lv75",
+            "Veba Sıçanı · 1 Kan Rahibi · 108 Şeytan Asker · 108 Ejder Yavrusu · 76",
+            "49,900"
+          ],
+          [
+            "3308 · Yıkım Kalesi",
+            "Cehennem",
+            "Lv 76",
+            "Normal Monster Box Lv75 Stage Boss Box Lv75",
+            "Kobold Muhafız · 1 Şeytan Şok Birliği · 113 Yanan Cehennem Rahibi · 79 Donmuş Cehennem Rahibi · 79",
+            "41,615"
+          ],
+          [
+            "3309 · Uçurumun Merkezi",
+            "Cehennem",
+            "Lv 77",
+            "Normal Monster Box Lv75 Stage Boss Box Lv75",
+            "Mumya · 1 Ölüm Parmağı · 113 Hayalet · 79 Yanan Cehennem Rahibi · 79",
+            "39,530"
+          ],
+          [
+            "3310 · Cehennem Komuta Odası",
+            "Cehennem",
+            "Lv 77",
+            "Normal Monster Box Lv75 Act Boss Box Lv70",
+            "Arkhon Morkar · 1",
+            "3,050"
+          ],
+          [
+            "4101 · Otlak",
+            "Azap",
+            "Lv 78",
+            "Normal Monster Box Lv75 Stage Boss Box Lv75",
+            "Sıçan Berserker · 1 Balçık · 174 Goblin · 174 Goblin Hırsızı · 174",
+            "22,695"
+          ],
+          [
+            "4102 · Gölge Çayırı",
+            "Azap",
+            "Lv 79",
+            "Normal Monster Box Lv75 Stage Boss Box Lv75",
+            "Sıçan Savaşçısı · 1 Balçık · 130 Goblin · 130 Goblin Hırsızı · 130",
+            "20,835"
+          ],
+          [
+            "4103 · Çorak Arazi",
+            "Azap",
+            "Lv 80",
+            "Normal Monster Box Lv80 Stage Boss Box Lv80",
+            "Kobra · 1 Goblin · 130 Goblin Hırsızı · 130 Goblin Şamanı · 130",
+            "16,305"
+          ],
+          [
+            "4104 · Ürkütücü Kanyon",
+            "Azap",
+            "Lv 81",
+            "Normal Monster Box Lv80 Stage Boss Box Lv80",
+            "Zehirli Böcek · 1 Balçık · 130 Goblin · 130 Goblin Şamanı · 130",
+            "23,445"
+          ],
+          [
+            "4105 · Yanan Köy Girişi",
+            "Azap",
+            "Lv 82",
+            "Normal Monster Box Lv80 Stage Boss Box Lv80",
+            "Homunkulus · 1 Goblin · 104 Goblin Hırsızı · 104 Goblin Şamanı · 104",
+            "28,195"
+          ],
+          [
+            "4106 · Rumstreet Meydanı",
+            "Azap",
+            "Lv 83",
+            "Normal Monster Box Lv80 Stage Boss Box Lv80",
+            "Gulyabani · 1 Balçık · 145 Ork · 145 Ork Savaşçısı · 145",
+            "46,770"
+          ],
+          [
+            "4107 · Şehir Kenarı",
+            "Azap",
+            "Lv 84",
+            "Normal Monster Box Lv80 Stage Boss Box Lv80",
+            "Veba Sıçanı · 1 Yarasa · 204 İskelet · 204 İskelet Okçusu · 143",
+            "18,375"
+          ],
+          [
+            "4108 · Mezarlık",
+            "Azap",
+            "Lv 84",
+            "Normal Monster Box Lv80 Stage Boss Box Lv80",
+            "Kobold Muhafız · 1 Yarasa · 172 İskelet · 172 İskelet Okçusu · 121",
+            "23,245"
+          ],
+          [
+            "4109 · Lanetli toprak",
+            "Azap",
+            "Lv 85",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Mumya · 1 Yarasa · 115 Ork Savaşçısı · 115 İskelet · 115",
+            "39,355"
+          ],
+          [
+            "4110 · Karanlığın Tahtı",
+            "Azap",
+            "Lv 85",
+            "Normal Monster Box Lv85 Act Boss Box Lv85",
+            "İskelet Kralı · 1",
+            "2,350"
+          ],
+          [
+            "4201 · Vaha Yolu",
+            "Azap",
+            "Lv 86",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Sıçan Berserker · 1 Akrep · 190 Sıçan Savaşçısı · 190 Sıçan Okçusu · 190",
+            "24,775"
+          ],
+          [
+            "4202 · Kum Fırtınası Vadisi",
+            "Azap",
+            "Lv 86",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Akrep · 142 Sıçan Savaşçısı · 142 Sıçan Okçusu · 142 Sıçan Berserker · 142",
+            "29,110"
+          ],
+          [
+            "4203 · Çöl Yeraltı Mağarası",
+            "Azap",
+            "Lv 87",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Akrep · 133 Veba Sıçanı · 133 Kobra · 133 Zehirli Böcek · 133",
+            "35,180"
+          ],
+          [
+            "4204 · Böcek Yuvası",
+            "Azap",
+            "Lv 87",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Akrep · 104 Veba Sıçanı · 104 Kobra · 104 Zehirli Böcek · 104",
+            "35,620"
+          ],
+          [
+            "4205 · Yanan Kumullar",
+            "Azap",
+            "Lv 88",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Homunkulus · 1 Dev Sinek · 228 Akrep · 114 Sıçan Savaşçısı · 114",
+            "25,195"
+          ],
+          [
+            "4206 · Gün Batımı Harabeleri",
+            "Azap",
+            "Lv 88",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Gulyabani · 1 Sıçan Berserker · 142 Kobra · 142 Kobold Muhafız · 142",
+            "47,795"
+          ],
+          [
+            "4207 · Gece Yarısı Kumları",
+            "Azap",
+            "Lv 89",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Akrep · 148 Homunkulus · 148 Veba Sıçanı · 104 İskelet Okçusu · 81",
+            "54,145"
+          ],
+          [
+            "4208 · Kutsal Mezar",
+            "Azap",
+            "Lv 89",
+            "Normal Monster Box Lv85 Stage Boss Box Lv85",
+            "Kobold Muhafız · 120 Kobold Sapan Kullanıcısı · 120 Homunkulus · 120 Ateş Elementali · 120",
+            "43,200"
+          ],
+          [
+            "4209 · Firavunun Mezarı",
+            "Azap",
+            "Lv 90",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Kobold Muhafız · 109 Kobold Sapan Kullanıcısı · 109 Ateş Elementali · 109 Mumya · 109",
+            "67,420"
+          ],
+          [
+            "4210 · Firavunun Yeraltı Kanalı",
+            "Azap",
+            "Lv 90",
+            "Normal Monster Box Lv90 Act Boss Box Lv90",
+            "Çölün Hükümdarı · 1",
+            "2,350"
+          ],
+          [
+            "4301 · Karlı İleri Karakol",
+            "Azap",
+            "Lv 91",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Sıçan Berserker · 1 Gremlin · 282 Geonid · 197 Düşmüş Meleğin Miğferi · 141",
+            "35,305"
+          ],
+          [
+            "4302 · Donmuş Savaş Alanı",
+            "Azap",
+            "Lv 91",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Sıçan Savaşçısı · 1 Gremlin · 148 Yeti · 148 Kar Dağı Savaşçısı · 148",
+            "79,185"
+          ],
+          [
+            "4303 · Buzul Mağarası Girişi",
+            "Azap",
+            "Lv 92",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Kobra · 1 Düşmüş Meleğin Miğferi · 141 Kar Dağı Savaşçısı · 141 Donmuş Cehennem Rahibi · 141",
+            "51,520"
+          ],
+          [
+            "4304 · Donmuş Buzul Mağarası",
+            "Azap",
+            "Lv 92",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Zehirli Böcek · 1 Kar Dağı Savaşçısı · 135 Kar Dağı Muhafızı · 135 Hayalet · 135",
+            "69,440"
+          ],
+          [
+            "4305 · Cehennem Kapısı",
+            "Azap",
+            "Lv 93",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Homunkulus · 1 Gremlin · 119 Ejder Yavrusu · 119 Kar Dağı Muhafızı · 119",
+            "67,715"
+          ],
+          [
+            "4306 · Yanan Uçurum",
+            "Azap",
+            "Lv 93",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Gulyabani · 1 Lav Varlığı · 138 Cehennem Golemi · 138 Elektrik Cehennem Rahibi · 138",
+            "63,550"
+          ],
+          [
+            "4307 · Azap Ovaları",
+            "Azap",
+            "Lv 94",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Veba Sıçanı · 1 Kan Rahibi · 136 Şeytan Asker · 136 Kaos Cehennem Rahibi · 136",
+            "56,135"
+          ],
+          [
+            "4308 · Yıkım Kalesi",
+            "Azap",
+            "Lv 94",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Kobold Muhafız · 1 Şeytan Şok Birliği · 125 Yanan Cehennem Rahibi · 125 Donmuş Cehennem Rahibi · 125",
+            "54,280"
+          ],
+          [
+            "4309 · Uçurumun Merkezi",
+            "Azap",
+            "Lv 95",
+            "Normal Monster Box Lv90 Stage Boss Box Lv90",
+            "Mumya · 1 Donmuş Cehennem Rahibi · 125 Elektrik Cehennem Rahibi · 125 Kaos Cehennem Rahibi · 125",
+            "53,215"
+          ],
+          [
+            "4310 · Cehennem Komuta Odası",
+            "Azap",
+            "Lv 95",
+            "Normal Monster Box Lv90 Act Boss Box Lv90",
+            "Arkhon Morkar · 1",
+            "3,550"
+          ]
+        ]
+      ]
+    }
+  ]
+}

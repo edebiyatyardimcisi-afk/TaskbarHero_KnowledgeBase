@@ -1,0 +1,20 @@
+{
+  "kaynak_kimligi": "tr~stages/1105-burning-village-entrance/",
+  "ad": "Yanan Köy Girişi",
+  "asama": {"kod": 1105, "act": 1, "kampanya": "1-5", "zorluk": "Normal", "seviye": 6, "dalga": 12, "ozet_oldurme": 48, "altin": 3394, "deneyim": 7406, "boss_adi": "Seçkin Ork", "exp_oldurme": 154.3, "altin_oldurme": 70.7, "altin_siralamasi": "25/30", "exp_siralamasi": "23/30"},
+  "dizilim": [
+    {"ad": "Seçkin Ork", "rol": "Boss", "sayi": 1, "hp": 185, "atk": 17, "altin": 35, "deneyim": 35},
+    {"ad": "Goblin", "rol": "Canavar", "sayi": 10, "hp": 35, "atk": 15, "altin": 12, "deneyim": 12},
+    {"ad": "Goblin Hırsızı", "rol": "Canavar", "sayi": 10, "hp": 45, "atk": 10, "altin": 15, "deneyim": 15},
+    {"ad": "Goblin Şamanı", "rol": "Canavar", "sayi": 10, "hp": 30, "atk": 18, "altin": 20, "deneyim": 20},
+    {"ad": "Ork", "rol": "Canavar", "sayi": 10, "hp": 65, "atk": 14, "altin": 15, "deneyim": 15},
+    {"ad": "Ork Savaşçısı", "rol": "Canavar", "sayi": 10, "hp": 95, "atk": 16, "altin": 20, "deneyim": 20}
+  ],
+  "dizilim_sayisi": 51,
+  "ozet_dizilim_farki": 3,
+  "kutu_icerik_ornekleri": [
+    {"kutu": "Normal Monster Box 2", "olasi_odul_sayisi": 25, "ornekler": [{"esya": "Empire Helmet", "yuzde": 9.6}, {"esya": "Empire Armor", "yuzde": 9.6}, {"esya": "Empire Gloves", "yuzde": 9.6}, {"esya": "Empire Boots", "yuzde": 9.6}, {"esya": "Cutlas", "yuzde": 8}, {"esya": "Hunting Bow", "yuzde": 8}, {"esya": "Herald Staff", "yuzde": 8}, {"esya": "Iron Scepter", "yuzde": 8}], "kalan": "17 başka ekipman daha düşük oranlı"},
+    {"kutu": "Stage Boss Box 3", "olasi_odul_sayisi": 1, "ornekler": [{"esya": "Wooden Staff", "yuzde": 100}]}
+  ],
+  "dogrulanmayan": ["Dalga başına düşman sırası", "Özet ile dizilim farkının nedeni", "Kesin kutu düşme sıklığı"]
+}

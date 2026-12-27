@@ -1,0 +1,168 @@
+{
+  "kategori_yontemi": "Grup adları kategori yollarından çıkarıldı. Gövde zırhı örneği dışında kategori ayrıntıları bu çalışmada doğrulanmadı.",
+  "ekipman_kategorileri": [
+    {
+      "ad": "Kılıç",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/sword/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Balta",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/axe/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Küçük balta",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/hatchet/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Yay",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/bow/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Arbalet",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/crossbow/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Uzun asa",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/staff/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Asa",
+      "grup_yorumu": "Silah",
+      "kaynak_kimligi": "tr~items/gear/scepter/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Kalkan",
+      "grup_yorumu": "İkincil eşya",
+      "kaynak_kimligi": "tr~items/gear/shield/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Ok",
+      "grup_yorumu": "İkincil eşya",
+      "kaynak_kimligi": "tr~items/gear/arrow/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Arbalet cıvatası",
+      "grup_yorumu": "İkincil eşya",
+      "kaynak_kimligi": "tr~items/gear/bolt/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Küre",
+      "grup_yorumu": "İkincil eşya",
+      "kaynak_kimligi": "tr~items/gear/orb/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Ciltli kitap",
+      "grup_yorumu": "İkincil eşya",
+      "kaynak_kimligi": "tr~items/gear/tome/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Gövde zırhı",
+      "grup_yorumu": "Zırh",
+      "kaynak_kimligi": "tr~items/gear/armor/",
+      "ayrinti_incelendi": true
+    },
+    {
+      "ad": "Miğfer",
+      "grup_yorumu": "Zırh",
+      "kaynak_kimligi": "tr~items/gear/helmet/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Eldiven",
+      "grup_yorumu": "Zırh",
+      "kaynak_kimligi": "tr~items/gear/gloves/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Bot",
+      "grup_yorumu": "Zırh",
+      "kaynak_kimligi": "tr~items/gear/boots/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Kol koruyucu",
+      "grup_yorumu": "Zırh",
+      "kaynak_kimligi": "tr~items/gear/bracer/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Yüzük",
+      "grup_yorumu": "Aksesuar",
+      "kaynak_kimligi": "tr~items/gear/ring/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Kolye",
+      "grup_yorumu": "Aksesuar",
+      "kaynak_kimligi": "tr~items/gear/amulet/",
+      "ayrinti_incelendi": false
+    },
+    {
+      "ad": "Küpe",
+      "grup_yorumu": "Aksesuar",
+      "kaynak_kimligi": "tr~items/gear/earing/",
+      "ayrinti_incelendi": false
+    }
+  ],
+  "nadirlik_sirasi": [
+    "Sıradan",
+    "Nadir olmayan",
+    "Nadir",
+    "Efsanevi",
+    "Ölümsüz",
+    "Arkane",
+    "Ötesi",
+    "Göksel",
+    "İlahi",
+    "Kozmik"
+  ],
+  "nadirlik_kaynak_kimligi": "tr~grades/",
+  "malzeme_ornekleri": [
+    {
+      "id": 110001,
+      "ad": "Küçük Yakut",
+      "nadirlik": "Sıradan",
+      "silah_etkisi": "Ateş hasarı",
+      "zirh_etkisi": "Ateş direnci",
+      "aksesuar_etkisi": "Saldırı",
+      "sayisal_deger": null,
+      "kaynak_kimligi": "tr~items/materials/110001-minor-ruby/"
+    },
+    {
+      "id": 111001,
+      "ad": "Obsidyen Kırığı",
+      "nadirlik": "Nadir olmayan",
+      "silah_etkisi": "Saldırı",
+      "zirh_etkisi": null,
+      "aksesuar_etkisi": null,
+      "sayisal_deger": null,
+      "kaynak_kimligi": "tr~items/materials/111001-obsidian-shard/"
+    }
+  ],
+  "ekipman_ornegi": {
+    "id": 510001,
+    "ad": "Ahşap Zırh",
+    "seviye": 1,
+    "nadirlik": null,
+    "temel_istatistikler": null,
+    "kaynak_kimligi": "tr~items/gear/armor/"
+  }
+}

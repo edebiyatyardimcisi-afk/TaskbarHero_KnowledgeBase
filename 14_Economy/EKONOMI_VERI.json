@@ -1,0 +1,54 @@
+{
+  "simya_taban_altin_ornekleri": {
+    "Sıradan": 10,
+    "Nadir olmayan": 30,
+    "Nadir": 90,
+    "Efsanevi": 270
+  },
+  "sentez_tarif_ornekleri": [
+    {
+      "tarif_kademesi": 2,
+      "malzeme_seviyesi": [
+        10,
+        20
+      ],
+      "kup_seviyesi": 10,
+      "altin": 100
+    },
+    {
+      "tarif_kademesi": 3,
+      "malzeme_seviyesi": [
+        15,
+        30
+      ],
+      "kup_seviyesi": 20,
+      "altin": 500
+    }
+  ],
+  "sokum_ucreti_ornekleri": [
+    {
+      "etki_kademesi": 1,
+      "susleme": 100,
+      "oyma": 200,
+      "yazit": 400
+    },
+    {
+      "etki_kademesi": 5,
+      "susleme": 1500,
+      "oyma": 3000,
+      "yazit": 6000
+    }
+  ],
+  "pazar": {
+    "steam_guard_gerekli": true,
+    "yuvalar_bos_olmali": true,
+    "bildirilen_yeniden_satis_kilidi_gun": 7,
+    "bildirilen_posta_yenileme_saniye": 10,
+    "guncel_pazar_durumu": null
+  },
+  "kaynak_kimlikleri": [
+    "tr~cube/",
+    "tr~market/"
+  ],
+  "not": "Değerler wiki gösterimidir. Pazar koşulları değişebilir. Simya değerleri rün bonusu içermeyen taban örneklerdir."
+}

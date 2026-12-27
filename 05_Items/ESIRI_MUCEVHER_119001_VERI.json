@@ -1,0 +1,31 @@
+{
+  "kaynak_kimligi": "tr~items/materials/119001-ethereal-gem/",
+  "kaynak_basligi": "119001 · Esiri Mücevher",
+  "id": 119001,
+  "ad": "Esiri Mücevher",
+  "nadirlik": "Kozmik",
+  "tur": "Süsleme",
+  "istatistik_grubu": 1190011,
+  "etki_kademesi": 10,
+  "gosterilen_secim_yuzdesi": 100,
+  "etki_ornekleri": [
+    {
+      "hedef": "Silah",
+      "etki": "Çoklu vuruş",
+      "deger": "+1"
+    },
+    {
+      "hedef": "Zırh",
+      "etki": "Hasar azaltma",
+      "deger": "+%14–16"
+    },
+    {
+      "hedef": "Aksesuar",
+      "etki": "Temel saldırı sayısını azaltma",
+      "deger": "+1"
+    }
+  ],
+  "kesin_dusme_orani": null,
+  "sinif_uyumlulugu": null,
+  "not": "Her hedef için ayrı hazır istatistik. Aralık içindeki dağılım doğrulanmadı."
+}

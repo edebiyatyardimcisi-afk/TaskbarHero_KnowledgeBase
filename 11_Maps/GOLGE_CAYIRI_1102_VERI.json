@@ -1,0 +1,79 @@
+{
+  "kaynak_kimligi": "tr~stages/1102-shadow-meadow/",
+  "kaynak_basligi": "1102 Gölge Çayırı — aşama istatistikleri, canavarlar ve farm",
+  "bolum": {
+    "kod": 1102,
+    "ad": "Gölge Çayırı",
+    "act": 1,
+    "bolum": "1-2",
+    "zorluk": "Normal",
+    "seviye": 2,
+    "dalga": 11,
+    "ozet_oldurme": 22,
+    "altin": 493,
+    "deneyim": 463,
+    "dalga_dagilimi": null
+  },
+  "dizilim": [
+    {
+      "ad": "Goblin Şamanı",
+      "tur": "Boss",
+      "sayi": 1,
+      "can": 30,
+      "saldiri": 18,
+      "altin": 20,
+      "deneyim": 20
+    },
+    {
+      "ad": "Balçık",
+      "tur": "Canavar",
+      "sayi": 7,
+      "can": 50,
+      "saldiri": 10,
+      "altin": 10,
+      "deneyim": 10
+    },
+    {
+      "ad": "Goblin",
+      "tur": "Canavar",
+      "sayi": 7,
+      "can": 35,
+      "saldiri": 15,
+      "altin": 12,
+      "deneyim": 12
+    },
+    {
+      "ad": "Goblin Hırsızı",
+      "tur": "Canavar",
+      "sayi": 7,
+      "can": 45,
+      "saldiri": 10,
+      "altin": 15,
+      "deneyim": 15
+    }
+  ],
+  "sandiklar": [
+    {
+      "ad": "Normal Monster Box 1",
+      "bolum_eslesmesi": "Kaynakta çıkarıma dayalı olası sandık",
+      "dusme_orani": null,
+      "icerik_ornekleri": []
+    },
+    {
+      "ad": "Stage Boss Box 1",
+      "bolum_eslesmesi": "Kaynakta çıkarıma dayalı olası sandık",
+      "dusme_orani": null,
+      "icerik_ornekleri": [
+        {
+          "ad": "Uzun Kılıç",
+          "sandik_ici_yuzde": 99.9
+        },
+        {
+          "ad": "Ruh Taşı - Normal",
+          "sandik_ici_yuzde": 0.1
+        }
+      ]
+    }
+  ],
+  "uyari": "Sandık içi yüzdeler öldürme başına düşme olasılığı değildir."
+}

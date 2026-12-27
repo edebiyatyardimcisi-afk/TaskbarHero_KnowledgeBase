@@ -1,0 +1,130 @@
+{
+  "kapsam": "Kaynak anlatımına dayanan ilişkiler. Tam olay sırası ve bütün koşullar oyun içinde doğrulanmadı.",
+  "mekanikler": [
+    {
+      "ad": "Otomatik savaş",
+      "tetik_kosul": "Takım bölüme yerleştirilir",
+      "girdiler": [
+        "Kahramanlar",
+        "Bölüm"
+      ],
+      "ciktilar": [
+        "Dalga karşılaşmaları"
+      ],
+      "kaynak_kimligi": "tr~"
+    },
+    {
+      "ad": "Aktif yetenek",
+      "tetik_kosul": "İlgili etkinleşme koşulu sağlanır",
+      "girdiler": [
+        "Yetenek",
+        "Hedef"
+      ],
+      "ciktilar": [
+        "Yeteneğe özgü etki"
+      ],
+      "kaynak_kimligi": "tr~skills/"
+    },
+    {
+      "ad": "Simya",
+      "tetik_kosul": "Eşya simya işleminde seçilir",
+      "girdiler": [
+        "Eşya"
+      ],
+      "ciktilar": [
+        "Altın",
+        "Küp deneyimi"
+      ],
+      "kaynak_kimligi": "tr~cube/"
+    },
+    {
+      "ad": "Sentez",
+      "tetik_kosul": "Aynı dereceden dokuz eşya seçilir",
+      "girdiler": [
+        "Dokuz eşya"
+      ],
+      "ciktilar": [
+        "Bir eşya"
+      ],
+      "kaynak_kimligi": "tr~cube/"
+    },
+    {
+      "ad": "Söküm",
+      "tetik_kosul": "Eşya kuşanılmamıştır ve işlem kullanılabilir",
+      "girdiler": [
+        "Yuvalı eşya",
+        "Altın"
+      ],
+      "ciktilar": [
+        "Etki kaldırılır",
+        "Malzeme kaybolur"
+      ],
+      "kaynak_kimligi": "tr~cube/"
+    },
+    {
+      "ad": "Rün",
+      "tetik_kosul": "Ağaç açılmış ve düğüm seçilebilir",
+      "girdiler": [
+        "Düğümün gerektirdiği kaynak"
+      ],
+      "ciktilar": [
+        "Hesap etkisi veya özellik"
+      ],
+      "kaynak_kimligi": "tr~runes/"
+    },
+    {
+      "ad": "Boss girişi",
+      "tetik_kosul": "X-10 için taş gerekir",
+      "girdiler": [
+        "Ruh Taşı"
+      ],
+      "ciktilar": [
+        "Başarıda taş tüketimi"
+      ],
+      "kaynak_kimligi": "tr~stages/"
+    },
+    {
+      "ad": "Çevrimdışı kazanç",
+      "tetik_kosul": "İlgili rün açılmıştır",
+      "girdiler": [
+        "Çevrimdışı süre",
+        "Son bölüm"
+      ],
+      "ciktilar": [
+        "Altın",
+        "Deneyim"
+      ],
+      "kaynak_kimligi": "tr~mechanics/"
+    },
+    {
+      "ad": "Evcil hayvan",
+      "tetik_kosul": "İlgili hedef sağlanır",
+      "girdiler": [
+        "Hedef ilerlemesi veya ek içerik"
+      ],
+      "ciktilar": [
+        "Kalıcı pasif"
+      ],
+      "kaynak_kimligi": "tr~pets/"
+    }
+  ],
+  "arac_sinirlari": [
+    {
+      "arac": "Düşüş bulucu",
+      "yontem": "Kutu ailesi, boss durumu ve bölüm düzeyinden çıkarım",
+      "kesin_dusme_orani": null,
+      "kaynak_kimligi": "en~tools/drops/"
+    },
+    {
+      "arac": "Farm planlayıcı",
+      "yontem": "Sabit süre veya toplam düşman canıyla ölçeklenen tahmin",
+      "kaynak_kimligi": "en~tools/farming/"
+    }
+  ],
+  "bilinmeyenler": [
+    "Hedef seçme sırası",
+    "Tam zırh eğrisi",
+    "Tüm ganimet olasılıkları",
+    "Otomatik kuşanma puanı"
+  ]
+}

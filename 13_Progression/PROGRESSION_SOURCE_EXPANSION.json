@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "document": "PROGRESSION_SOURCE_EXPANSION",
+  "language": "tr",
+  "sources_read_this_task": [
+    {
+      "id": "en~guides/offline-rewards/",
+      "title": "Task Bar Hero Offline Rewards: Gold, EXP, 8-Hour Cap & Runes",
+      "page_update_claim": "2026-11-17",
+      "publisher_status": "unofficial fan site",
+      "facts": {
+        "offline_unlock": {
+          "rune": "Rune of Repose",
+          "gold_cost": 100,
+          "max_level": 1
+        },
+        "reward_types": ["gold", "hero_experience"],
+        "offline_items_or_boxes": false,
+        "max_reward_seconds": 28800,
+        "zero_reward_after_absence_seconds": 2592000,
+        "zero_reward_for_invalid_or_nonpositive_exit_timestamp": true,
+        "base_rate_lookup": "First offline reward row matching active stage level",
+        "base_rate_table_stage_level_span": [1, 116],
+        "per_hero_experience": "Every arranged hero receives the full base EXP, then its own stage-vs-hero-level penalty and offline EXP bonus apply; no party split.",
+        "gold_penalty_from_hero_level": false,
+        "generic_account_gold_and_exp_bonuses_apply": false,
+        "early_offline_bonus_runes": [
+          {
+            "name": "Rune of Hoarding",
+            "effect": "Offline Reward Gold +10% per level",
+            "max_level": 3,
+            "level_costs_gold": [500, 1000, 1500]
+          },
+          {
+            "name": "Rune of Training",
+            "effect": "Offline Reward EXP +10% per level",
+            "max_level": 3,
+            "level_costs_gold": [500, 1000, 1500]
+          }
+        ],
+        "deeper_bonus_mentions": [
+          "Additional Hoarding and Training node instances are described, with 50,000 and 75,000 Gold entry costs respectively.",
+          "Additional five-level +10% gold/EXP nodes and +5% EXP nodes are mentioned.",
+          "Exact node identities, prerequisites, and stacking order are not established by this page."
+        ],
+        "sample_stage_rows": [
+          {
+            "stage_level": 1,
+            "base_gold_per_hour": 1,
+            "base_exp_per_hour": 1,
+            "kills_per_hour": 180,
+            "clears_per_hour": 20
+          },
+          {
+            "stage_level": 75,
+            "base_gold_per_hour": 466,
+            "base_exp_per_hour": 9054,
+            "kills_per_hour": 4420,
+            "clears_per_hour": 10
+          }
+        ]
+      },
+      "uncertainties": [
+        "The page is a secondary fan-wiki source, not an independently verified game capture.",
+        "The stage-level table extends to 116 while the companion beginner page describes campaign progression through 95; scope of levels 96-116 is not explained.",
+        "The full hero-vs-stage EXP penalty curve is not provided in the opened page text.",
+        "The meaning and exact membership of generic account bonuses are not enumerated.",
+        "The deep Rune of Hoarding/Training instances are not mapped to exact node IDs and prerequisites here.",
+        "Bonus stacking order is not specified as additive or multiplicative."
+      ]
+    },
+    {
+      "id": "en~guides/beginner-guide/",
+      "title": "Task Bar Hero Beginner Guide: Classes, Stages, Gear, and Early Cube",
+      "page_update_claim": "2026-11-17",
+      "publisher_status": "unofficial fan site",
+      "facts": {
+        "campaign": {
+          "acts_per_difficulty": 3,
+          "stages_per_act": 10,
+          "regular_stages_per_act": 9,
+          "act_boss_stage_per_act": 1,
+          "difficulties": [
+            {
+              "name": "Normal",
+              "stage_level_min": 1,
+              "stage_level_max": 32,
+              "act_boss_levels": [12, 22, 32],
+              "next_unlock": "Nightmare Pasture, stage level 33"
+            },
+            {
+              "name": "Nightmare",
+              "stage_level_min": 33,
+              "stage_level_max": 52,
+              "act_boss_levels": [40, 45, 52],
+              "next_unlock": "Hell Pasture, stage level 53"
+            },
+            {
+              "name": "Hell",
+              "stage_level_min": 53,
+              "stage_level_max": 77,
+              "act_boss_levels": [60, 69, 77],
+              "next_unlock": "Torment Pasture, stage level 78"
+            },
+            {
+              "name": "Torment",
+              "stage_level_min": 78,
+              "stage_level_max": 95,
+              "act_boss_levels": [85, 90, 95],
+              "next_unlock": "No higher difficulty; contaminated command chamber at level 95"
+            }
+          ],
+          "defeating_act_boss_unlocks_next_act_or_difficulty": true,
+          "matching_soulstone_required_for_act_boss": true,
+          "portal_plaguelands_unlock": "Clearing stage 1-10 on Nightmare, Hell, or Torment opens the matching Plaguelands tier."
+        },
+        "hero_roster": {
+          "base_game_starting_classes": ["Knight", "Ranger", "Sorcerer"],
+          "free_dlc_class": ["Priest"],
+          "paid_dlc_classes": ["Hunter", "Slayer"],
+          "reported_class_unlock_cost_gold": 500,
+          "cost_certainty": "Page-level claim; whether it applies to the starting classes is unclear."
+        },
+        "offline_summary": {
+          "unlock_rune": "Rune of Repose",
+          "unlock_cost_gold": 100,
+          "rewards": ["gold", "hero_experience"],
+          "items_or_boxes": false,
+          "max_duration_seconds": 28800,
+          "hero_exp_uses_level_difference_to_current_stage": true
+        },
+        "cube_level_distinction": "Cube recipe unlock rows refer to Cube's own level, distinct from the hero level that opens the Cube system."
+      },
+      "uncertainties": [
+        "The guide is secondary and unofficial.",
+        "No hero level-by-level EXP requirement curve is given.",
+        "The 500 Gold class cost may not apply uniformly to classes available at the beginning."
+      ]
+    }
+  ],
+  "existing_local_context_not_re_read": [
+    {
+      "source_id": "tr~runes/",
+      "relevant_note": "Rune tree opens at hero level 3; account-wide passive system; reset details and general bonus stacking remain uncertain."
+    },
+    {
+      "source_id": "en~mechanics/",
+      "relevant_note": "Existing local note records max hero level 100 and total experience 1,997,771,834; not revalidated in this task."
+    },
+    {
+      "source_id": "tr~cube/",
+      "relevant_note": "Existing local note records the hero-level threshold for opening Cube separately from Cube's internal levels."
+    }
+  ],
+  "interpretations": [
+    {
+      "claim": "Campaign stage level, each hero's level, account-wide rune progress, and Cube's own level are separate progression axes.",
+      "basis": "The pages use each level to control different systems and calculations.",
+      "confidence": "high"
+    },
+    {
+      "claim": "Rune of Repose is an unlock, while Hoarding and Training are subsequent reward multipliers.",
+      "basis": "The source describes distinct rune effects and costs.",
+      "confidence": "high"
+    },
+    {
+      "claim": "Picking a higher current stage may reduce offline EXP for an under-levelled or over-levelled hero.",
+      "basis": "The page applies an individual asymmetric level penalty around active stage level.",
+      "confidence": "medium"
+    }
+  ],
+  "design_recommendations_not_game_facts": [
+    "Show offline time, eight-hour cap, active stage, per-hero level factor, and reward-source bonuses before the player commits to a long idle period.",
+    "Display unlock cost separately from later rune ranks and show total cumulative cost and prerequisites.",
+    "Warn that waiting beyond eight hours adds no further reward under the described cap, and show a separate long-absence expiry state.",
+    "Keep the reported campaign cap of 95 and offline table range through 116 separate until the extra range is explained."
+  ],
+  "source_id_notes": [
+    "The two en~guides identifiers above are new public-page reads for this task.",
+    "No URLs are stored in this artifact."
+  ]
+}

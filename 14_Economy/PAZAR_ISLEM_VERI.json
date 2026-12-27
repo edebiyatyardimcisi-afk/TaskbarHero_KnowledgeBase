@@ -1,0 +1,77 @@
+{
+  "inceleme_tarihi": "2026-12-27",
+  "islem_akisi": {
+    "adimlar": [
+      {
+        "sira": 1,
+        "islem": "Trade Ship menüsünü aç",
+        "kosul": "Steam Guard etkin"
+      },
+      {
+        "sira": 2,
+        "islem": "Eşyadaki bütün geliştirme yuvalarını sök",
+        "kosul": "Süsleme, oyma ve yazıt yuvaları boş olmalı"
+      },
+      {
+        "sira": 3,
+        "islem": "Eşyayı Steam envanterine gönder",
+        "arac": "Trade Ship"
+      },
+      {
+        "sira": 4,
+        "islem": "Steam Topluluk Pazarı'nda listele",
+        "kosul": "Steam öğesi"
+      },
+      {
+        "sira": 5,
+        "islem": "İşlemden gelen eşyayı oyun içi posta kutusunda al",
+        "posta_kutusu_yenilenme_saniye": 10
+      }
+    ],
+    "yeniden_satis_kilidi_gun": 7,
+    "kilit_kapsami": "Yeni hesaplar ve eşyalar için kaynakta bildirilir. Kesin başlangıç koşulları ve istisnalar açıklanmamıştır."
+  },
+  "fiyat_gosterimleri": [
+    {
+      "esya": "Ruh Taşı",
+      "yaklasik_fiyat_usd": 0.15,
+      "nitelik": "Rehberde yaklaşık piyasa değeri",
+      "tarihsel_fiyat_serisi": null,
+      "gerceklesmis_satis_verisi": null
+    },
+    {
+      "derece": "Ölümsüz ve üzeri",
+      "nitelik": "Kaynak kayda değer satış miktarı olduğunu bildirir",
+      "fiyat_usd": null
+    },
+    {
+      "derece": "Efsanevi",
+      "nitelik": "Kaynak düşük fiyatlı olduğunu bildirir",
+      "fiyat_usd": null
+    }
+  ],
+  "net_gelir_formulu": null,
+  "net_gelir_formulu_notu": "Platform ücreti, listeleme ücreti ve satıcıya geçen net tutar kaynakta verilmediği için hesaplanamaz.",
+  "guvenlik_tavsiyeleri": [
+    "Toplu simyadan önce saklanacak eşyaları kilitle.",
+    "Sentezi tüm ekipmana yaymak yerine hedef nadirlik eşiğine odakla.",
+    "Yama dönemlerinde işlem kurallarını yeniden kontrol et."
+  ],
+  "belirsizlikler": [
+    "Canlı piyasa fiyatı ve işlem hacmi",
+    "Listeleme ve satış ücretleri",
+    "Yeni hesap tanımının kesin ölçütü",
+    "Yeniden satış kilidinin eşya istisnaları",
+    "Güncel Steam Market ve Trade Ship durumu"
+  ],
+  "kaynaklar": [
+    {
+      "kaynak_kimligi": "tr~market/",
+      "baslik": "Steam Market'te Ganimet Nasıl Satılır — TBH: Task Bar Hero Wiki"
+    },
+    {
+      "kaynak_kimligi": "en~guide/cube-alchemy/",
+      "baslik": "Cube, Alchemy and Item Safety — TBH: Task Bar Hero Wiki"
+    }
+  ]
+}

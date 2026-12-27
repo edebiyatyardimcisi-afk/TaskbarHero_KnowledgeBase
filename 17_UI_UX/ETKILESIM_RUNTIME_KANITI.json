@@ -1,0 +1,90 @@
+{
+  "browser": "Chrome headless 159.0.8154.113; isolated temporary profile; loopback DevTools",
+  "network_scope": "Arşivlenmiş yerel HTML sayfaları; yerel olmayan host adlarını reddeden resolver",
+  "drop_finder": {
+    "source_id": "tr~tools/drops/",
+    "tables": [
+      {
+        "table_id": "drop-items-table",
+        "row_count": 194,
+        "filter_combinations": 440,
+        "sort_configurations": 2,
+        "search_one_match": true,
+        "search_no_match": true,
+        "reset_restored_visibility_and_order": true,
+        "passed": true
+      },
+      {
+        "table_id": "drop-stages-table",
+        "row_count": 120,
+        "filter_combinations": 20,
+        "sort_configurations": 3,
+        "search_one_match": true,
+        "search_no_match": true,
+        "reset_restored_visibility_and_order": true,
+        "passed": true
+      }
+    ],
+    "totals": {
+      "filter_combinations": 460,
+      "sort_configurations": 5,
+      "language_disclosure_open_close": true,
+      "hamburger_menu_open_close": true,
+      "passed": true
+    }
+  },
+  "unique_filter_pages": [
+    {
+      "page": "achievements/index.html",
+      "panels": [{"table_id": "achievements", "row_count": 56, "filter_combinations": 5, "sort_configurations": 3, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}]
+    },
+    {
+      "page": "items/index.html",
+      "panels": [
+        {"table_id": "gear-progressions-table", "row_count": 20, "filter_combinations": 5, "sort_configurations": 2, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true},
+        {"table_id": "materials-table", "row_count": 115, "filter_combinations": 77, "sort_configurations": 2, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true},
+        {"table_id": "stage-boxes-table", "row_count": 59, "filter_combinations": 16, "sort_configurations": 2, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}
+      ]
+    },
+    {"page": "monsters/index.html", "panels": [{"table_id": "monsters", "row_count": 61, "filter_combinations": 10, "sort_configurations": 6, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}]},
+    {"page": "pets/index.html", "panels": [{"table_id": "pets", "row_count": 8, "filter_combinations": 9, "sort_configurations": 3, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}]},
+    {"page": "runes/index.html", "panels": [{"table_id": "runes", "row_count": 197, "filter_combinations": 6, "sort_configurations": 3, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}]},
+    {"page": "search/index.html", "panels": [{"table_id": "search", "row_count": 595, "filter_combinations": 9, "sort_configurations": 2, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}]},
+    {
+      "page": "skills/index.html",
+      "panels": [
+        {"table_id": "active-skills", "row_count": 106, "filter_combinations": 240, "sort_configurations": 3, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true},
+        {"table_id": "passive-skills", "row_count": 108, "filter_combinations": 93, "sort_configurations": 3, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}
+      ]
+    },
+    {"page": "stages/index.html", "panels": [{"table_id": "stages", "row_count": 120, "filter_combinations": 20, "sort_configurations": 5, "search_one_match": true, "search_no_match": true, "reset_restored_visibility_and_order": true, "passed": true}]}
+  ],
+  "totals": {
+    "unique_pages": 10,
+    "filter_panels": 13,
+    "filter_combinations": 950,
+    "sort_configurations": 39,
+    "search_one_match_passes": 13,
+    "search_no_match_passes": 13,
+    "reset_passes": 13,
+    "language_disclosure_open_close": true,
+    "hamburger_menu_open_close": true,
+    "passed": true
+  },
+  "farming_planner": {
+    "source_reviewed": true,
+    "runtime_verified": true,
+    "page": "tools/farming/index.html",
+    "row_count": 120,
+    "checks": {
+      "fixed_time_and_xp_gold_bonus_math": true,
+      "hp_proportional_time_for_all_rows": true,
+      "max_level_filter_expected_visible_rows": 56,
+      "difficulty_filter_normal_expected_visible_rows": 30,
+      "gold_mode_descending_order": true,
+      "reset_defaults_and_visible_rows": true,
+      "isolated_profile_local_storage_saved_reset_values": true
+    },
+    "passed": true
+  }
+}

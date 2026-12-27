@@ -1,0 +1,47 @@
+{
+  "kaynak_kimligi": "tr~items/gear/shield/",
+  "kaynak_basligi": "Shield — seviye ilerlemesi, nadirlikler ve ID'ler",
+  "ad": "Kalkan",
+  "grup": "İkincil eşya",
+  "kayit_sayisi": 292,
+  "adlandirilmis_adim_sayisi": 20,
+  "sifirdan_buyuk_nadirlik_sayisi": 10,
+  "nadirlik_sayilari": {
+    "Sıradan": 20,
+    "Nadir olmayan": 38,
+    "Nadir": 38,
+    "Efsanevi": 38,
+    "Ölümsüz": 38,
+    "Arkane": 32,
+    "Ötesi": 28,
+    "Göksel": 24,
+    "İlahi": 20,
+    "Kozmik": 16
+  },
+  "adim_ornekleri": [
+    {
+      "ad": "Küçük Kalkan",
+      "gosterilen_seviye": 1,
+      "id": 400001
+    },
+    {
+      "ad": "Demir Kalkan",
+      "gosterilen_seviye": 10,
+      "id": 400003
+    },
+    {
+      "ad": "Mistik Kalkan",
+      "gosterilen_seviye": 50,
+      "id": 400011
+    },
+    {
+      "ad": "Ejderha Kalkanı",
+      "gosterilen_seviye": 100,
+      "id": 400020
+    }
+  ],
+  "temel_istatistikler": null,
+  "sinif_kisitlari": null,
+  "kesin_kusanma_gereksinimi": null,
+  "dusme_orani": null
+}

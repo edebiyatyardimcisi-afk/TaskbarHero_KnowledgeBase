@@ -1,0 +1,49 @@
+{
+  "inceleme_tarihi": "2026-12-27",
+  "kapsam": "Normal zorlukta erişilebilen bölüm özetleri",
+  "bosslar": [
+    {
+      "ad": "Goblin Hırsızı", "bolum": "1-1", "bolum_kimligi": 1101, "tur": "Bölüm bossu",
+      "sayi": 1, "can": 45, "saldiri": 10, "boss_altin": 15, "boss_deneyim": 15,
+      "bolum_altin": 140, "bolum_deneyim": 155, "dalga": 10,
+      "fazlar": null, "ozel_saldirilar": null, "direncler": null,
+      "kaynak_kimligi": "tr~stages/1101-pasture/",
+      "olasi_sandik_ornegi": {"ad": "Stage Boss Box 1", "icerik_ornegi": "Ruh Taşı - Normal", "sandik_ici_oran_yuzde": 0.1}
+    },
+    {
+      "ad": "İskelet Kralı", "bolum": "1-10", "bolum_kimligi": 1110, "tur": "Act sonu",
+      "sayi": 1, "can": 1050, "saldiri": 50, "boss_altin": 500, "boss_deneyim": 36,
+      "bolum_altin": 3250, "bolum_deneyim": 1332, "dalga": null,
+      "fazlar": null, "ozel_saldirilar": null, "direncler": null,
+      "kaynak_kimligi": "tr~stages/1110-throne-of-darkness/",
+      "olasi_sandik_ornegi": {"ad": "Act Boss Box 1", "icerik_ornegi": "Long Crossbow", "sandik_ici_oran_yuzde": 5.9}
+    },
+    {
+      "ad": "Çölün Hükümdarı", "bolum": "2-10", "bolum_kimligi": 1210, "tur": "Act sonu",
+      "sayi": 1, "can": 1850, "saldiri": 80, "boss_altin": 500, "boss_deneyim": 12,
+      "bolum_altin": 8500, "bolum_deneyim": 2808, "dalga": null,
+      "fazlar": null, "ozel_saldirilar": null, "direncler": null,
+      "kaynak_kimligi": "tr~stages/1210-pharaoh-s-underchannel/",
+      "olasi_sandik_ornegi": {"ad": "Act Boss Box Lv20", "icerik_ornegi": "Platinum Ring", "sandik_ici_oran_yuzde": 5.1}
+    },
+    {
+      "ad": "Arkhon Morkar", "bolum": "3-10", "bolum_kimligi": 1310, "tur": "Act sonu",
+      "sayi": 1, "can": 2550, "saldiri": 70, "boss_altin": 500, "boss_deneyim": 1,
+      "bolum_altin": 18750, "bolum_deneyim": 644, "dalga": null,
+      "fazlar": null, "ozel_saldirilar": null, "direncler": null,
+      "kaynak_kimligi": "tr~stages/1310-hell-command-chamber/",
+      "olasi_sandik_ornegi": {"ad": "Act Boss Box Lv30", "icerik_ornegi": "Amber Ring", "sandik_ici_oran_yuzde": 6.5}
+    }
+  ],
+  "acilma_kurali": {
+    "act_sonu_giris_kaynagi": "Soul Stone",
+    "tuketim": "Başarılı temizlemede",
+    "kaynak_kimligi": "tr~stages/"
+  },
+  "belirsizlikler": [
+    "Boss satırı ödüllerinin bölüm özetine dahil olup olmadığı doğrulanmadı.",
+    "Sandık içeriği oranları sandığın düşme olasılığını göstermez.",
+    "Boss ayrıntı sayfaları HTTP 403 verdi ve yeniden denenmedi.",
+    "Fazlar, dirençler, saldırı düzenleri ve diğer zorluklardaki sayılar doğrulanmadı."
+  ]
+}

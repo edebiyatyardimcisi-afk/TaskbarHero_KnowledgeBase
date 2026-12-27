@@ -1,0 +1,109 @@
+{
+  "kaynak_kimligi": "tr~items/gear/shield/",
+  "kapsam": "Kaynakta görünen adlandırılmış seviye satırları; kategori nadirlik sayımları bu dosyada eşya özelliği olarak kullanılmaz.",
+  "adlandirilmis_seviyeler": [
+    {
+      "ad": "Küçük Kalkan",
+      "gosterilen_seviye": 1,
+      "id": 400001
+    },
+    {
+      "ad": "Tahta Kalkan",
+      "gosterilen_seviye": 5,
+      "id": 400002
+    },
+    {
+      "ad": "Demir Kalkan",
+      "gosterilen_seviye": 10,
+      "id": 400003
+    },
+    {
+      "ad": "Heater Kalkanı",
+      "gosterilen_seviye": 15,
+      "id": 400004
+    },
+    {
+      "ad": "Ağır Kalkan",
+      "gosterilen_seviye": 20,
+      "id": 400005
+    },
+    {
+      "ad": "Orman Kalkanı",
+      "gosterilen_seviye": 25,
+      "id": 400006
+    },
+    {
+      "ad": "Savaş Kalkanı",
+      "gosterilen_seviye": 30,
+      "id": 400007
+    },
+    {
+      "ad": "Bariyer Kalkanı",
+      "gosterilen_seviye": 35,
+      "id": 400008
+    },
+    {
+      "ad": "Seçkin Kalkan",
+      "gosterilen_seviye": 40,
+      "id": 400009
+    },
+    {
+      "ad": "Kızıl Kalkan",
+      "gosterilen_seviye": 45,
+      "id": 400010
+    },
+    {
+      "ad": "Mistik Kalkan",
+      "gosterilen_seviye": 50,
+      "id": 400011
+    },
+    {
+      "ad": "Büyük Kalkan",
+      "gosterilen_seviye": 55,
+      "id": 400012
+    },
+    {
+      "ad": "Antik Kalkan",
+      "gosterilen_seviye": 60,
+      "id": 400013
+    },
+    {
+      "ad": "Parlak Kalkan",
+      "gosterilen_seviye": 65,
+      "id": 400014
+    },
+    {
+      "ad": "Boşluk Kalkanı",
+      "gosterilen_seviye": 70,
+      "id": 400015
+    },
+    {
+      "ad": "İlahi Kalkan",
+      "gosterilen_seviye": 75,
+      "id": 400016
+    },
+    {
+      "ad": "Boyutsal Kalkan",
+      "gosterilen_seviye": 80,
+      "id": 400017
+    },
+    {
+      "ad": "Gölge Kalkanı",
+      "gosterilen_seviye": 85,
+      "id": 400018
+    },
+    {
+      "ad": "Ebedi Kalkan",
+      "gosterilen_seviye": 90,
+      "id": 400019
+    },
+    {
+      "ad": "Ejderha Kalkanı",
+      "gosterilen_seviye": 100,
+      "id": 400020
+    }
+  ],
+  "tekil_istatistikler": null,
+  "kesin_kusanma_kosullari": null,
+  "nadirlik_varyant_idleri": null
+}

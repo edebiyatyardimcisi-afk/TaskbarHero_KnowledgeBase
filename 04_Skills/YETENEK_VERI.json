@@ -1,0 +1,101 @@
+[
+  {
+    "kahraman": "Rahip",
+    "dugum_kimligi": 401004,
+    "yetenek_kimligi": 40201,
+    "ad": "Güç Kutsanması",
+    "tur": "Aktif",
+    "acilma_degeri": 0,
+    "azami_seviye": 5,
+    "gosterilen_etki": null,
+    "kaynak_kimligi": "tr~heroes/priest/"
+  },
+  {
+    "kahraman": "Rahip",
+    "dugum_kimligi": 401033,
+    "yetenek_kimligi": 40501,
+    "ad": "Koruma Kutsanması",
+    "tur": "Aktif",
+    "acilma_degeri": 30,
+    "azami_seviye": 5,
+    "gosterilen_etki": null,
+    "kaynak_kimligi": "tr~heroes/priest/"
+  },
+  {
+    "kahraman": "Rahip",
+    "dugum_kimligi": 401071,
+    "yetenek_kimligi": null,
+    "ad": "Etki Alanı Geliştirme",
+    "tur": "Pasif",
+    "acilma_degeri": 70,
+    "azami_seviye": 10,
+    "gosterilen_etki": "Etki alanı +30",
+    "kaynak_kimligi": "tr~heroes/priest/"
+  },
+  {
+    "kahraman": "Rahip",
+    "dugum_kimligi": 401062,
+    "yetenek_kimligi": null,
+    "ad": "Zırh Güçlendirme",
+    "tur": "Pasif",
+    "acilma_degeri": 60,
+    "azami_seviye": 10,
+    "gosterilen_etki": "Zırh +50",
+    "kaynak_kimligi": "tr~heroes/priest/"
+  },
+  {
+    "kahraman": "Avcı",
+    "dugum_kimligi": 501003,
+    "yetenek_kimligi": 50101,
+    "ad": "Patlayıcı Bolt",
+    "tur": "Aktif",
+    "acilma_degeri": 0,
+    "azami_seviye": 5,
+    "gosterilen_etki": null,
+    "kaynak_kimligi": "tr~heroes/hunter/"
+  },
+  {
+    "kahraman": "Avcı",
+    "dugum_kimligi": 501004,
+    "yetenek_kimligi": 50201,
+    "ad": "Buz Boltu",
+    "tur": "Aktif",
+    "acilma_degeri": 0,
+    "azami_seviye": 5,
+    "gosterilen_etki": null,
+    "kaynak_kimligi": "tr~heroes/hunter/"
+  },
+  {
+    "kahraman": "Avcı",
+    "dugum_kimligi": 501031,
+    "yetenek_kimligi": null,
+    "ad": "Bekleme Süresi Azaltma",
+    "tur": "Pasif",
+    "acilma_degeri": 30,
+    "azami_seviye": 10,
+    "gosterilen_etki": "Bekleme süresi azaltma +10",
+    "kaynak_kimligi": "tr~heroes/hunter/"
+  },
+  {
+    "kahraman": "Avcı",
+    "dugum_kimligi": 501061,
+    "yetenek_kimligi": null,
+    "ad": "Şimşek Hasarı Geliştirme",
+    "tur": "Pasif",
+    "acilma_degeri": 60,
+    "azami_seviye": 10,
+    "gosterilen_etki": "Şimşek hasarı yüzdesi +150",
+    "kaynak_kimligi": "tr~heroes/hunter/"
+  },
+  {
+    "kahraman": "Avcı",
+    "dugum_kimligi": 501072,
+    "yetenek_kimligi": null,
+    "ad": "İsabet Başı Can Geliştirme",
+    "tur": "Pasif",
+    "acilma_degeri": 70,
+    "azami_seviye": 10,
+    "gosterilen_etki": "İsabet başına can +3",
+    "kaynak_kimligi": "tr~heroes/hunter/"
+  }
+]

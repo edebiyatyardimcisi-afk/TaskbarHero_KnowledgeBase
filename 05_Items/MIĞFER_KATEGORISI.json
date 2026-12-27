@@ -1,0 +1,17 @@
+{
+  "kaynak_kimligi":"tr~items/gear/helmet/",
+  "ad":"Miğfer",
+  "grup":"Ekipman",
+  "toplam_kayit":292,
+  "adlandirilmis_seviyeler":[
+    ["Ahşap Miğfer",1,500001],["İmparatorluk Miğferi",5,500002],["Demir Miğfer",10,500003],["Şövalye Miğferi",15,500004],["Zincir Miğfer",20,500005],
+    ["Orta Miğfer",25,500006],["Savaş Miğferi",30,500007],["İmparator Miğferi",35,500008],["Rün Miğferi",40,500009],["Kırmızı Miğfer",45,500010],
+    ["Kader Miğferi",50,500011],["Büyük Miğfer",55,500012],["Fırtına Miğferi",60,500013],["Savaşçı Miğferi",65,500014],["Boşluk Miğferi",70,500015],
+    ["Kristal Miğfer",75,500016],["Boyutsal Miğfer",80,500017],["Gölge Miğferi",85,500018],["Ebedi Miğfer",90,500019],["Işıltılı Miğfer",100,500020]
+  ],
+  "nadirlik_sayilari":{"Sıradan":20,"Nadir olmayan":38,"Nadir":38,"Efsanevi":38,"Ölümsüz":38,"Arkane":32,"Ötesi":28,"Göksel":24,"İlahi":20,"Kozmik":16},
+  "temel_istatistikler":null,
+  "sinif_gereksinimleri":null,
+  "satis_degeri":null,
+  "dusme_orani":null
+}

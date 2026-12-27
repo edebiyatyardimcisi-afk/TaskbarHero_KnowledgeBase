@@ -1,0 +1,18 @@
+{
+  "kaynak_kimligi": "tr~stages/1208-sacred-tomb/",
+  "ad": "Kutsal Mezar",
+  "asama": {"kod": 1208, "act": 2, "kampanya": "2-8", "zorluk": "Normal", "seviye": 20, "dalga": 16, "ozet_oldurme": 128, "altin": 21598, "deneyim": 305664, "boss_adi": "Kobold Muhafız", "boss_sayaci": 0, "exp_oldurme": 2388.0, "altin_oldurme": 168.7, "altin_siralamasi": "13/30", "exp_siralamasi": "13/30"},
+  "dizilim": [
+    {"ad": "Kobold Muhafız", "kaynak_turu": "Canavar", "sayi": 30, "hp": 90, "atk": 20, "altin": 17, "deneyim": 17},
+    {"ad": "Kobold Sapan Kullanıcısı", "kaynak_turu": "Canavar", "sayi": 30, "hp": 80, "atk": 23, "altin": 14, "deneyim": 14},
+    {"ad": "Homunkulus", "kaynak_turu": "Canavar", "sayi": 30, "hp": 115, "atk": 16, "altin": 13, "deneyim": 13},
+    {"ad": "Ateş Elementali", "kaynak_turu": "Canavar", "sayi": 6, "hp": 75, "atk": 25, "altin": 23, "deneyim": 23}
+  ],
+  "dizilim_sayisi": 96,
+  "ozet_dizilim_farki": 32,
+  "kutu_icerik_ornekleri": [
+    {"kutu": "Normal Monster Box Lv20", "olasi_odul_sayisi": 54, "ornekler": [{"esya": "Chain Helmet", "yuzde": 6.3}, {"esya": "Knight's Armor", "yuzde": 6.3}, {"esya": "Chain Gloves", "yuzde": 6.3}, {"esya": "Chain Boots", "yuzde": 6.3}, {"esya": "Great Sword", "yuzde": 5.1}, {"esya": "War Bow", "yuzde": 5.1}, {"esya": "Azure Staff", "yuzde": 5.1}, {"esya": "Sacred Scepter", "yuzde": 5.1}], "kalan": "46 başka düşük oranlı ödül"},
+    {"kutu": "Stage Boss Box Lv20", "olasi_odul_sayisi": 67, "ornekler": [{"esya": "Ruh Taşı - Normal", "yuzde": 9.6}, {"esya": "Chain Helmet", "yuzde": 5.4}, {"esya": "Knight's Armor", "yuzde": 5.4}, {"esya": "Chain Gloves", "yuzde": 5.4}, {"esya": "Chain Boots", "yuzde": 5.4}, {"esya": "Exceptional Crossbow", "yuzde": 4.5}, {"esya": "War Axe", "yuzde": 4.5}, {"esya": "Great Sword", "yuzde": 4.5}], "kalan": "59 başka düşük oranlı ödül"}
+  ],
+  "dogrulanmayan": ["Özet ile düşman dizilimi arasındaki 32 öldürme farkının nedeni", "Kobold Muhafızın boss olup olmadığı", "Dalga başına dağılım", "Kesin kutu düşme olasılığı"]
+}

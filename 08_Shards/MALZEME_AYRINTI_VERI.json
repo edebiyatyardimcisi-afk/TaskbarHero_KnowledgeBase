@@ -1,0 +1,147 @@
+{
+  "kayitlar": [
+    {
+      "kimlik": 120001,
+      "ad": "Goblin Derisi",
+      "sinif": "Oyma malzemesi",
+      "nadirlik": "Sıradan",
+      "stat_grubu": 1200011,
+      "uygulama": "Küp Oyma",
+      "yuva_secimi": {
+        "silah": [
+          [
+            "Ateş hasarı yüzdesi",
+            20,
+            30,
+            "%",
+            2
+          ],
+          [
+            "Yıldırım hasarı yüzdesi",
+            20,
+            30,
+            "%",
+            2
+          ]
+        ],
+        "zirh": [
+          [
+            "Soğuk direnci",
+            5,
+            10,
+            "%",
+            1
+          ],
+          [
+            "Ateş direnci",
+            5,
+            10,
+            "%",
+            1
+          ]
+        ],
+        "aksesuar": [
+          [
+            "Saldırı hızı",
+            4,
+            5,
+            "%",
+            1
+          ],
+          [
+            "Azami can",
+            10,
+            30,
+            null,
+            1
+          ]
+        ]
+      },
+      "secim_yuzdesi": 50,
+      "bolum_kaynagi": null,
+      "kaynak_kimligi": "tr~items/materials/120001-goblin-hide/"
+    },
+    {
+      "kimlik": 139001,
+      "ad": "Kozmik Yazı Tomarı",
+      "sinif": "Yazıt malzemesi",
+      "nadirlik": "Kozmik",
+      "stat_grubu": 1390011,
+      "uygulama": "Küp Yazıt",
+      "yuva_secimi": null,
+      "secim_yuzde": null,
+      "bolum_kaynagi": null,
+      "kaynak_kimligi": "tr~items/materials/139001-scroll-of-cosmic-inscription/"
+    },
+    {
+      "kimlik": 129002,
+      "ad": "Boşluk Kıvrımı",
+      "sinif": "Oyma malzemesi",
+      "nadirlik": "Kozmik",
+      "stat_grubu": 1290021,
+      "uygulama": "Küp Oyma",
+      "yuva_secimi": {
+        "silah": [
+          [
+            "Saldırı hasarı",
+            100,
+            150,
+            "%",
+            10
+          ],
+          [
+            "Kritik hasar",
+            100,
+            150,
+            "%",
+            10
+          ]
+        ],
+        "zirh": [
+          [
+            "Ateş direnci",
+            50,
+            55,
+            "%",
+            10
+          ],
+          [
+            "Bekleme süresi azaltma",
+            14.5,
+            16,
+            "%",
+            10
+          ]
+        ],
+        "aksesuar": [
+          [
+            "Azami can",
+            270,
+            300,
+            null,
+            10
+          ],
+          [
+            "Kritik şansı",
+            55,
+            60,
+            "%",
+            10
+          ]
+        ]
+      },
+      "secim_yuzdesi": 50,
+      "bolum_kaynagi": null,
+      "kaynak_kimligi": "tr~items/materials/129002-void-tendril/"
+    }
+  ],
+  "aralik_dizisi": [
+    "etki",
+    "alt",
+    "ust",
+    "birim",
+    "etki_kademesi"
+  ],
+  "kaynak_kosulu_notu": "Drop Bulucu malzeme tipi araması verir. Kesin düşüş kaynağı ve bölüm için güncel ganimet tablosu doğrulaması gerekir.",
+  "kaynak_kimligi": "tr~tools/drops/"
+}

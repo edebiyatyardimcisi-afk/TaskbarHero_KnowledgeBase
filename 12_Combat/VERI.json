@@ -1,0 +1,70 @@
+{
+  "kaynak_kimligi": "en~mechanics/",
+  "istatistik_hesabi": {
+    "bicim": "(taban + sabit katkılar) × (1 + toplamsal oranların toplamı) × her ayrı çarpan",
+    "oran_bicimi": "ondalık"
+  },
+  "kritik_hesabi": {
+    "dps": "saldırı hızı × saldırı hasarı × (1 + kritik olasılığı × (kritik çarpanı − 1))",
+    "yuzde_100_ustu_davranis": null
+  },
+  "hasar_sirasi": [
+    {
+      "ad": "Kaçınma",
+      "etki": "Başarılıysa 0"
+    },
+    {
+      "ad": "Blok",
+      "etki": "Blokta hasar yarıya iner"
+    },
+    {
+      "ad": "Direnç",
+      "etki": "Hasar türüyle ilişkili"
+    },
+    {
+      "ad": "Zırh",
+      "etki": "Vuruş ve bölüm düzeyine bağlı, azalan getirili"
+    },
+    {
+      "ad": "Hasar azaltma",
+      "etki": "Yüzdesel azaltma"
+    },
+    {
+      "ad": "Sabit emilim",
+      "etki": "Sabit değer çıkarılır"
+    },
+    {
+      "ad": "Alt sınır",
+      "etki": "Kaynak en az 1 hasar bildirir"
+    }
+  ],
+  "durum_ornekleri": [
+    {
+      "ad": "Dondurma",
+      "sure_saniye": 1.5,
+      "etki": "Eylem engeli"
+    },
+    {
+      "ad": "Sersemletme",
+      "sure_saniye": 2,
+      "etki": "Alınan hasar artışı"
+    }
+  ],
+  "belirsizler": [
+    "Zırhın tam eğrisi",
+    "Hasar yuvarlaması",
+    "Kritik şansı %100 üstü davranışı",
+    "Hedef seçme önceliği",
+    "Durum etkisi birikme sınırları"
+  ],
+  "ornek_hesap": {
+    "nitelik": "Öğretim için varsayımsal değerler",
+    "baslangic": 100,
+    "blok_sonrasi": 50,
+    "direnc_etkisi_sonrasi": 70,
+    "zirh_sonrasi": 56,
+    "azaltma_sonrasi": 44.8,
+    "sabit_emilim_sonrasi": 39.8,
+    "kaynak_kimligi": "en~mechanics/"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kayit_turu": "genel_oynanis",
+  "kaynaklar": ["tr~", "tr~guide/first-hour/", "tr~mechanics/", "tr~runes/", "tr~cube/", "tr~stages/"],
+  "azami_takim_buyuklugu": 3,
+  "kampanya_asama_sayisi": 120,
+  "zorluk_sayisi": 4,
+  "rune_agaci_acilma_kahraman_seviyesi": 3,
+  "kup_acilma_kahraman_seviyesi": 4,
+  "cevrimdisi_sinir_saat": 8,
+  "cevrimdisi_oduller": ["altın", "deneyim"],
+  "cevrimdisi_sandik": false,
+  "cevrimdisi_bonus_hesabi": null,
+  "dogrulama": "Topluluk vikisi ve rehber anlatımı. Oyun istemcisinde ölçülmedi."
+}

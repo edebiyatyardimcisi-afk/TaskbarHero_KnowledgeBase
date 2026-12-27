@@ -1,0 +1,131 @@
+{
+  "kapsam": "Yerel araştırma ve Noob Ways prototipi üzerinden tasarım değerlendirmesi. Öneriler uygulanmadı.",
+  "sistemler": [
+    {
+      "sistem": "Otomatik savaş", "kaynak_kimligi": "tr~mechanics/",
+      "gozlem": "Otomatik çatışma takım kararlarının sonucunu gösterir.",
+      "fayda": "Oyuncunun takım ve ekipman seçimine odaklanması.",
+      "risk": "Yenilgi nedeni gizli kalırsa gelişim kararı rastgeleleşir.",
+      "zorluk": "Düşük",
+      "oneri": "Mevcut savaş günlüğünde alınan hasarı, etkin iyileştirmeyi ve yetenek tetiklerini ayrı özetle.",
+      "olcum": "Savaş süresi, düşen kahraman ve etkin iyileştirme miktarı."
+    },
+    {
+      "sistem": "Otomatik kuşanma", "kaynak_kimligi": null,
+      "gozlem": "TBH otomatik kuşanma algoritması doğrulanmadı. Yerel prototipte autoEquipBest bulunur.",
+      "fayda": "Tekrarlı ekipman yönetimini azaltmak.",
+      "risk": "Tek puan destek rolünün iyileştirme katkısını gözden kaçırabilir.",
+      "zorluk": "Düşük",
+      "oneri": "Seçilen eşyanın rol ağırlıklarını ve değiştirilen eşya farkını göster. Eşit puanda mevcut eşyayı korumayı sınayarak kararsız değişimleri azalt.",
+      "olcum": "Kuşanma öncesi ve sonrası rol katkısı, değiştirilen eşya sayısı."
+    },
+    {
+      "sistem": "Eşya kilidi ve envanter", "kaynak_kimligi": "tr~cube/",
+      "gozlem": "Kaynak toplu simya öncesi saklanacak eşyaların kilitlenmesini önerir.",
+      "fayda": "Değerli eşyanın yanlış tüketilmesini azaltmak.",
+      "risk": "Farklı işlemler farklı kilit kuralları uygularsa oyuncu korunduğunu sanabilir.",
+      "zorluk": "Orta",
+      "oneri": "Kilit kuralını satış, otomatik satış ve sentez için ortak tanımla. Önizlemede tüketilecek kimlikleri göster.",
+      "olcum": "Yanlış tüketim sayısı, reddedilen işlem ve envanter doluluk süresi."
+    },
+    {
+      "sistem": "Sentez ve üretim", "kaynak_kimligi": "tr~cube/",
+      "gozlem": "TBH aynı nadirlikten dokuz girdiyi sentezler. Yerel prototip üçlü sentez kullanır.",
+      "fayda": "Fazla ganimeti gelişim hedefine dönüştürmek.",
+      "risk": "Rastgele sonuçta oyuncu çok sayıda girdinin kaybını adaletsiz bulabilir.",
+      "zorluk": "Orta",
+      "oneri": "Üçlü sentezi koru ve hangi girdilerin tüketileceğini göster. Çıktı aralığını ve varsa altın ücretini belirt.",
+      "olcum": "Sentez başına harcanan kaynak, hedef eşyaya ulaşma süresi."
+    },
+    {
+      "sistem": "Ganimet ve sandık", "kaynak_kimligi": "tr~tools/drops/",
+      "gozlem": "Kaynak kutu ile bölüm ilişkilerini veriden çıkarır. Kesin düşme oranları doğrulanmadı.",
+      "fayda": "Farklı bölümlere dönmek için hedef yaratmak.",
+      "risk": "Sandık içi yüzdeyi düşme yüzdesi sanmak yanlış beklenti oluşturur.",
+      "zorluk": "Orta",
+      "oneri": "Düşme, açma ve içerik seçimini ayrı olaylar olarak kaydet. Yalnız doğrulanan olasılığı göster.",
+      "olcum": "Başarılı temizleme başına sandık ve hedef eşya sayısı, örnek büyüklüğü."
+    },
+    {
+      "sistem": "Kahraman gelişimi", "kaynak_kimligi": "tr~heroes/",
+      "gozlem": "Kahramanlar farklı başlangıç değerleri ve rollerle tanımlanır.",
+      "fayda": "Uzun vadeli takım yatırımı sağlamak.",
+      "risk": "Seviye, ekipman ve rün katkısı birleşince güç kaynağı anlaşılmayabilir.",
+      "zorluk": "Düşük",
+      "oneri": "Seviye artışı önizlemesinde temel değer ile ekipman, yıldız ve rün katkısını ayrı göster.",
+      "olcum": "Seviye artışının hasar ve hayatta kalma süresine etkisi."
+    },
+    {
+      "sistem": "Yıldız ve kahraman parçaları", "kaynak_kimligi": null,
+      "gozlem": "TBH yıldız yükseltme kuralı doğrulanmadı. Yerel projede kahramana özgü parça ve yıldız sistemi vardır.",
+      "fayda": "Belirli kahramana yatırım yapma hedefi vermek.",
+      "risk": "Şansa bağlı parça dağılımı bazı kahramanları uzun süre geride bırakabilir.",
+      "zorluk": "Düşük",
+      "oneri": "İlk beş parçalık eşik ile sonraki yükseltmelerin gerçek maliyetini ayrı göster. Eksik parçanın hangi kahramana ait olduğunu belirt.",
+      "olcum": "Kahraman başına sonraki yıldıza ulaşma süresi ve bekleme dağılımı."
+    },
+    {
+      "sistem": "Yetenek seçimi", "kaynak_kimligi": "tr~skills/",
+      "gozlem": "Kaynak aktif ve pasif düğümler ile farklı tetikleme biçimleri gösterir.",
+      "fayda": "Rolleri belirginleştirmek ve savaş çeşitliliği sağlamak.",
+      "risk": "Çok sayıda eşzamanlı seçenek dengeleme ve arayüz yükü oluşturur.",
+      "zorluk": "Orta",
+      "oneri": "Mevcut aktif yeteneğin yanına rol başına iki küçük alternatif prototiple. Tetikleme koşulunu ve etkiyi önizlemede açıkla.",
+      "olcum": "Yetenek seçimine göre etkin hasar, iyileştirme ve tercih oranı."
+    },
+    {
+      "sistem": "Rün ağacı", "kaynak_kimligi": "tr~runes/",
+      "gozlem": "TBH rünleri hesap genelinde pasif etkiler ve yuva açılımlarıyla ilişkilendirir.",
+      "fayda": "Savaş dışında uzun vadeli seçimler sunmak.",
+      "risk": "Tek baskın rota alternatif dalları işlevsiz bırakabilir.",
+      "zorluk": "Orta",
+      "oneri": "Yerel düğümleri savaş, ekonomi ve takım açılımı hedefleriyle grupla. Maliyet ve önceki düğüm koşulunu satın alma öncesinde göster.",
+      "olcum": "Dal seçimi dağılımı, düğüm başına harcanan altın ve bölüm sonucu."
+    },
+    {
+      "sistem": "Kaynak ekonomisi", "kaynak_kimligi": "tr~cube/",
+      "gozlem": "Simya eşyayı altın ve Küp deneyimine dönüştürür. Yerel proje kendi satış ve gelişim maliyetlerini kullanır.",
+      "fayda": "Eşya birikimini harcamaya ve ilerlemeye bağlamak.",
+      "risk": "Altın üretimi harcamaları çok aşarsa seçeneklerin maliyeti önemsizleşir.",
+      "zorluk": "Orta",
+      "oneri": "Bölüm bazında kazanılan ve harcanan altını ayrı kaydet. Altın, deneyim ve parça hedefleri için ölçülmüş koşu sürelerini karşılaştır.",
+      "olcum": "Saatlik net altın, kaynak bakiyesi, bölüm başına harcama."
+    },
+    {
+      "sistem": "Bölüm ve boss ilerlemesi", "kaynak_kimligi": "tr~stages/",
+      "gozlem": "Act sonu karşılaşması için Ruh Taşı gerektiği ve başarısızlıkta tüketilmediği bildirilir.",
+      "fayda": "Gelişimi belirgin karşılaşmalarla sınamak.",
+      "risk": "Giriş kaynağı başarısız denemede kaybolursa oyuncu denemekten kaçınabilir.",
+      "zorluk": "Orta",
+      "oneri": "Yerel boss girişinde kaynak tüketim anını önceden açıkla. Başarısızlıkta kaynağın korunmasını prototip seçeneği olarak değerlendir.",
+      "olcum": "Boss deneme sayısı, başarı oranı ve tekrar kaynak toplama süresi."
+    },
+    {
+      "sistem": "Çevrimdışı ilerleme", "kaynak_kimligi": "tr~runes/",
+      "gozlem": "TBH çevrimdışı ödül açılımı ve sekiz saat üst sınırı bildirir.",
+      "fayda": "Oyuncunun oturum süresini esnek tutmak.",
+      "risk": "Çevrimiçi ve çevrimdışı verim dengesi aşama seçimlerini etkileyebilir.",
+      "zorluk": "Orta",
+      "oneri": "Eklenmesi düşünülürse süre sınırını ve ödül hesabını dönüş ekranında göster. Hangi takımın esas alınacağını önceden belirle.",
+      "olcum": "Aynı süre için çevrimiçi ve çevrimdışı net kaynak oranı."
+    },
+    {
+      "sistem": "Prestij", "kaynak_kimligi": null,
+      "gozlem": "Yerel proje Kraliyet Tacı ile sıfırlama ve kalıcı çarpan tanımlar. TBH için prestij doğrulanmadı.",
+      "fayda": "Uzun vadeli yeniden ilerleme hedefi sağlamak.",
+      "risk": "Sıfırlama kapsamı belirsizse oyuncu ilerleme kaybından çekinebilir.",
+      "zorluk": "Orta",
+      "oneri": "Sıfırlanacak ve korunacak kaynakları, kazanılacak tacı ve beklenen etkisini onay ekranında listele.",
+      "olcum": "İlk yeniden ilerleme süresi, prestij sonrası kaynak değişimi ve iptal oranı."
+    },
+    {
+      "sistem": "Arayüz ve geri bildirim", "kaynak_kimligi": null,
+      "gozlem": "Yerel prototip otomatik savaş ve kaynak işlemlerini gösterir. TBH arayüzünün tüm ayrıntıları gözlemlenmedi.",
+      "fayda": "Kararların sonucunu ve sonraki adımı anlaşılır kılmak.",
+      "risk": "Çok fazla istatistik küçük ekranda okunabilirliği azaltabilir.",
+      "zorluk": "Düşük",
+      "oneri": "Savaş özetinde en önemli üç sonucu göster, ayrıntıları genişletilebilir tut. Nadirliği renk yanında metinle de belirt.",
+      "olcum": "Yenilgi nedenini bulma süresi ve yanlış eşya işlemi sayısı."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "kahraman_seviyesi": {
+    "azami": 100,
+    "azami_toplam_deneyim": 1997771834,
+    "ceza_esigi_seviye_farki": 6,
+    "ceza_egrisi": null,
+    "kaynak_kimligi": "en~mechanics/"
+  },
+  "acilimlar": [
+    {
+      "sistem": "Rün ağacı",
+      "kahraman_seviyesi": 3,
+      "kaynak_kimligi": "en~runes/"
+    },
+    {
+      "sistem": "Küp",
+      "kahraman_seviyesi": 4,
+      "kaynak_kimligi": "tr~cube/"
+    },
+    {
+      "sistem": "İkinci kahraman yuvası",
+      "altin_ornegi": 50000,
+      "kaynak_kimligi": "en~runes/"
+    },
+    {
+      "sistem": "Üçüncü kahraman yuvası",
+      "altin_ornegi": 150000,
+      "kaynak_kimligi": "en~runes/"
+    }
+  ],
+  "cevrimdisi": {
+    "ust_sinir_saniye": 28800,
+    "oduller": [
+      "Altın",
+      "Deneyim"
+    ],
+    "kutu": false,
+    "deneyim_baglam": "Son çıkış yapılan bölüm",
+    "kaynak_kimligi": "en~mechanics/"
+  },
+  "kalici_pasifler": {
+    "sistem": "Evcil hayvan",
+    "secilmese_de_etkin": true,
+    "acilim_ornegi_online_kesim": 5000,
+    "kaynak_kimligi": "en~pets/"
+  },
+  "sifirlama": [
+    {
+      "sistem": "Rün ağacı",
+      "sifirlanabilir": true,
+      "bedel": null,
+      "kaynak_kimligi": "en~runes/"
+    },
+    {
+      "sistem": "Yetenek",
+      "rehberde_bedelsiz": true,
+      "kaynak_kimligi": "en~guide/first-hour/"
+    }
+  ],
+  "prestij": {
+    "var": false,
+    "kaynak_kimligi": "en~mechanics/"
+  },
+  "bilinmeyenler": [
+    "Yıldız açılma ve yükseltme maliyetleri",
+    "Kahraman parçası kullanım kuralları",
+    "Günlük ve haftalık ödül takvimi"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "islem_esikleri": [
+    {
+      "islem": "Süsleme",
+      "kup_seviyesi": 8,
+      "malzeme": "Mücevher",
+      "etki_sayisi": 1,
+      "esya_esigi_kaynakta": "Nadir ve üzeri"
+    },
+    {
+      "islem": "Söküm",
+      "kup_seviyesi": 10,
+      "esya_kosulu": "Kuşanılmamış",
+      "malzeme_geri_doner": false
+    },
+    {
+      "islem": "Oyma",
+      "kup_seviyesi": 15,
+      "malzeme": "Canavar malzemesi",
+      "etki_sayisi": 2,
+      "esya_esigi_kaynakta": "Ölümsüz ve üzeri"
+    },
+    {
+      "islem": "Yazıt",
+      "kup_seviyesi": 25,
+      "malzeme": "Parşömen",
+      "etki_sayisi": 1,
+      "etki_secimi": "Rastgele",
+      "esya_esigi_kaynakta": "Arkane ve üzeri"
+    }
+  ],
+  "derece_tablosu_yuva_ornekleri": [
+    {
+      "derece": "Nadir",
+      "susleme": 1,
+      "oyma": 1,
+      "yazit": 0
+    },
+    {
+      "derece": "Ölümsüz",
+      "susleme": 2,
+      "oyma": 2,
+      "yazit": 1
+    },
+    {
+      "derece": "Arkane",
+      "susleme": 3,
+      "oyma": 2,
+      "yazit": 1
+    }
+  ],
+  "sokum_altin_ornekleri": [
+    {
+      "etki_kademesi": 1,
+      "susleme": 100,
+      "oyma": 200,
+      "yazit": 400
+    },
+    {
+      "etki_kademesi": 5,
+      "susleme": 1500,
+      "oyma": 3000,
+      "yazit": 6000
+    },
+    {
+      "etki_kademesi": 10,
+      "susleme": 50000,
+      "oyma": 100000,
+      "yazit": 200000
+    }
+  ],
+  "kaynak_kimlikleri": [
+    "tr~cube/",
+    "tr~grades/"
+  ],
+  "uyari": "Derece tablosundaki Nadir oyma yuvası ile Küp sayfasındaki Ölümsüz ve üzeri koşulu örtüşmüyor. Yuva sayısı ve kullanım uygunluğu ayrı doğrulanmalıdır."
+}

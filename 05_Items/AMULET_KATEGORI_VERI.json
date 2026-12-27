@@ -1,0 +1,19 @@
+{
+  "kaynak_kimligi": "tr~items/gear/amulet/",
+  "kategori": "Amulet",
+  "ekipman_grubu": "Aksesuarlar",
+  "toplam_kayit": 272,
+  "adlandirilmis_seviye": [
+    ["Bakır Muska",1,601011],["Bronz Muska",5,601021],["Gümüş Muska",10,601031],["Altın Muska",15,601041],["Platin Muska",20,601051],
+    ["Kristal Muska",25,601061],["Aytaşı Kolyesi",30,601071],["Kehribar Kolye",35,601081],["Yakut Kolye",40,601091],["Ametist Kolye",45,601101],
+    ["Zümrüt Muska",50,601111],["Elmas Muska",55,601121],["Yıldız Tozu Muskası",60,601131],["Tutulma Muskası",65,601141],["Göksel Muska",70,601151],
+    ["Astral Muska",75,601161],["Eterik Muska",80,601171],["Boşluk Muskası",85,601181],["Uçurum Muskası",90,601191]
+  ],
+  "nadirlik_sayilari": {"Sıradan":0,"Nadir olmayan":38,"Nadir":38,"Efsanevi":38,"Ölümsüz":38,"Arkane":32,"Ötesi":28,"Göksel":24,"İlahi":20,"Kozmik":16},
+  "adlandirilmis_seviyedeki_nadirlik": null,
+  "temel_istatistikler": null,
+  "satis_degeri": null,
+  "sinif_gereksinimi": null,
+  "dusus_orani": null,
+  "not": "Kategori tablosu seviye adı, ID ve toplam kategori kayıt sayısını verir. Her nadirlik varyantının temel istatistikleri bu listede yoktur."
+}

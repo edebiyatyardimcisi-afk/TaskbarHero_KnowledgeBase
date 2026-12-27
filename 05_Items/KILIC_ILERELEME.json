@@ -1,0 +1,14 @@
+{
+  "kaynak_kimligi": "tr~items/gear/sword/",
+  "inceleme_tarihi": "2026-12-27",
+  "kayit_sayisi": 292,
+  "nadirlik_sayilari": {"Sıradan": 20, "Nadir olmayan": 38, "Nadir": 38, "Efsanevi": 38, "Ölümsüz": 38, "Arkane": 32, "Ötesi": 28, "Göksel": 24, "İlahi": 20, "Kozmik": 16},
+  "seviye_adlari": [
+    [300001, 1, "Uzun Kılıç"], [300002, 5, "Kısa Kılıç"], [300003, 10, "Kılıç"], [300004, 15, "Piç Kılıç"],
+    [300005, 20, "Büyük Kılıç"], [300006, 25, "Ağır Kılıç"], [300007, 30, "Şövalye Kılıcı"], [300008, 35, "Komutanın Kılıcı"],
+    [300009, 40, "Rün Kılıcı"], [300010, 45, "Efsanevi Kılıç"], [300011, 50, "Kader Kılıcı"], [300012, 55, "Kahraman Kılıcı"],
+    [300013, 60, "Fırtına Kılıcı"], [300014, 65, "İntikam Kılıcı"], [300015, 70, "Boşluk Kılıcı"], [300016, 75, "Kristal Kılıç"],
+    [300017, 80, "Boyutsal Kılıç"], [300018, 85, "Gölge Bıçağı"], [300019, 90, "Ebedi Kılıç"], [300020, 100, "Işıltılı Kılıç"]
+  ],
+  "sinir": "Seviye adları tekil eşyanın nadirliğini ve temel istatistiğini belirtmez."
+}

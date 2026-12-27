@@ -1,0 +1,17 @@
+{
+  "kaynak_kimligi": "tr~stages/1104-eerie-canyon/",
+  "ad": "Ürkütücü Kanyon",
+  "asama": {"kod": 1104, "act": 1, "kampanya": "1-4", "zorluk": "Normal", "seviye": 5, "dalga": 12, "ozet_oldurme": 36, "altin": 1963, "deneyim": 2985, "boss_adi": "Ork Savaşçısı", "exp_oldurme": 82.9, "altin_oldurme": 54.5, "altin_siralamasi": "27/30", "exp_siralamasi": "24/30"},
+  "dizilim": [
+    {"ad": "Ork Savaşçısı", "rol": "Boss", "sayi": 1, "hp": 95, "atk": 16, "altin": 20, "deneyim": 20},
+    {"ad": "Balçık", "rol": "Canavar", "sayi": 9, "hp": 50, "atk": 10, "altin": 10, "deneyim": 10},
+    {"ad": "Goblin", "rol": "Canavar", "sayi": 9, "hp": 35, "atk": 15, "altin": 12, "deneyim": 12},
+    {"ad": "Ork", "rol": "Canavar", "sayi": 9, "hp": 65, "atk": 14, "altin": 15, "deneyim": 15},
+    {"ad": "Goblin Şamanı", "rol": "Canavar", "sayi": 8, "hp": 30, "atk": 18, "altin": 20, "deneyim": 20}
+  ],
+  "kutu_icerik_ornekleri": [
+    {"kutu": "Normal Monster Box 2", "olasi_odul_sayisi": 25, "ornekler": [{"esya": "Empire Helmet", "yuzde": 9.6}, {"esya": "Empire Armor", "yuzde": 9.6}, {"esya": "Empire Gloves", "yuzde": 9.6}, {"esya": "Empire Boots", "yuzde": 9.6}, {"esya": "Cutlas", "yuzde": 8}, {"esya": "Hunting Bow", "yuzde": 8}, {"esya": "Herald Staff", "yuzde": 8}, {"esya": "Iron Scepter", "yuzde": 8}], "kalan": "17 başka ekipman daha düşük oranlı"},
+    {"kutu": "Stage Boss Box 3", "olasi_odul_sayisi": 1, "ornekler": [{"esya": "Wooden Staff", "yuzde": 100}]}
+  ],
+  "dogrulanmayan": ["Dalga başına düşman sırası", "Kesin kutu düşme oranı", "Direnç ve özel saldırı"]
+}

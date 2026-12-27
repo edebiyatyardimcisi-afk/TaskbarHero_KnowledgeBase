@@ -1,0 +1,31 @@
+{
+  "kaynaklar": [
+    {"kimlik": "tr~mechanics/", "baslik": "Savaş Mekanikleri, İstatistikler ve Formüller"},
+    {"kimlik": "tr~heroes/knight/", "baslik": "Şövalye — Yetenekler, Build ve İstatistikler"}
+  ],
+  "stat": {
+    "formul": "(taban + sabit katkılar) × (1 + toplamsal oranlar toplamı) × her (1 + çarpımsal oran)",
+    "kaynak_sirasi": ["Taban", "Eşya", "Öznitelik", "Pasif", "Hesap durumu", "Durum etkisi", "Güçlendirme yeteneği", "Çevre"]
+  },
+  "kritik": {
+    "dps_formulu": "saldırı hızı × saldırı hasarı × (1 + kritik olasılığı × (kritik çarpanı − 1))",
+    "oran_formulu": "(taban kritik + sabit kritik katkısı) × (1 + kritik oran katsayısı)",
+    "yuzde_100_ustu_davranis": null,
+    "ust_sinir": "Kaynak kritik şansının yüzde 100'ü aşabildiğini bildirir"
+  },
+  "azaltma_sirasi": [
+    {"ad": "Kaçınma", "etki": "Başarılıysa 0 hasar"},
+    {"ad": "Blok", "etki": "Hasarı yarıya indirir"},
+    {"ad": "Direnç", "etki": "Örnekte −40 direnç, alınan hasarı yüzde 40 artırır"},
+    {"ad": "Zırh", "etki": "Azalan getiri; vuruş ve bölüme bağlı"},
+    {"ad": "Hasar azaltma", "etki": "1 − oran ile çarpım"},
+    {"ad": "Hasar emilim", "etki": "Sabit miktar çıkarılır"},
+    {"ad": "Alt sınır", "etki": "En az 1 hasar"}
+  ],
+  "zırh_formulu": null,
+  "sovalyenin_seviye_1_ornegi": {
+    "saldiri": 2, "saldiri_hizi": 0.9, "kritik_sansi": 0.025,
+    "kritik_carpani": 1.4, "hesaplanan_dps": 1.818, "gosterilen_dps": 1.82,
+    "kaynak_kimligi": "tr~heroes/knight/"
+  }
+}

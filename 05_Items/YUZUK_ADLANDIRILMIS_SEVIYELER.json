@@ -1,0 +1,104 @@
+{
+  "kaynak_kimligi": "tr~items/gear/ring/",
+  "kapsam": "Kaynakta görünen adlandırılmış seviye satırları; kategori nadirlik sayımları bu dosyada eşya özelliği olarak kullanılmaz.",
+  "adlandirilmis_seviyeler": [
+    {
+      "ad": "Bakır Yüzük",
+      "gosterilen_seviye": 1,
+      "id": 621011
+    },
+    {
+      "ad": "Bronz Yüzük",
+      "gosterilen_seviye": 5,
+      "id": 621021
+    },
+    {
+      "ad": "Gümüş Yüzük",
+      "gosterilen_seviye": 10,
+      "id": 621031
+    },
+    {
+      "ad": "Altın Yüzük",
+      "gosterilen_seviye": 15,
+      "id": 621041
+    },
+    {
+      "ad": "Platin Yüzük",
+      "gosterilen_seviye": 20,
+      "id": 621051
+    },
+    {
+      "ad": "Kristal Yüzük",
+      "gosterilen_seviye": 25,
+      "id": 621061
+    },
+    {
+      "ad": "Kehribar Yüzük",
+      "gosterilen_seviye": 30,
+      "id": 621071
+    },
+    {
+      "ad": "Topaz Yüzük",
+      "gosterilen_seviye": 35,
+      "id": 621081
+    },
+    {
+      "ad": "Ametist Yüzüğü",
+      "gosterilen_seviye": 40,
+      "id": 621091
+    },
+    {
+      "ad": "Garnet Yüzük",
+      "gosterilen_seviye": 45,
+      "id": 621101
+    },
+    {
+      "ad": "Zümrüt Yüzük",
+      "gosterilen_seviye": 50,
+      "id": 621111
+    },
+    {
+      "ad": "Elmas Yüzük",
+      "gosterilen_seviye": 55,
+      "id": 621121
+    },
+    {
+      "ad": "Aytaşı Yüzüğü",
+      "gosterilen_seviye": 60,
+      "id": 621131
+    },
+    {
+      "ad": "Tutulma Yüzüğü",
+      "gosterilen_seviye": 65,
+      "id": 621141
+    },
+    {
+      "ad": "Göksel Yüzük",
+      "gosterilen_seviye": 70,
+      "id": 621151
+    },
+    {
+      "ad": "Astral Yüzük",
+      "gosterilen_seviye": 75,
+      "id": 621161
+    },
+    {
+      "ad": "Esiri Yüzük",
+      "gosterilen_seviye": 80,
+      "id": 621171
+    },
+    {
+      "ad": "Boşluk Yüzüğü",
+      "gosterilen_seviye": 85,
+      "id": 621181
+    },
+    {
+      "ad": "Uçurum Yüzüğü",
+      "gosterilen_seviye": 90,
+      "id": 621191
+    }
+  ],
+  "tekil_istatistikler": null,
+  "kesin_kusanma_kosullari": null,
+  "nadirlik_varyant_idleri": null
+}

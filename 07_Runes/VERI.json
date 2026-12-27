@@ -1,0 +1,32 @@
+{
+  "kaynak_kimligi": "tr~runes/",
+  "inceleme_tarihi": "2026-12-27",
+  "kaynakta_bildirilen": {
+    "acilma_kahraman_seviyesi": 3,
+    "hesap_geneli": true,
+    "dugum_sayisi": 197,
+    "baglanti_sayisi": 195,
+    "tam_sifirlama": true,
+    "sifirlama_maliyeti": null,
+    "cevrimdisi_saat_ust_siniri": 8
+  },
+  "yuva_maliyet_ornekleri": [
+    {"acilan": "İkinci kahraman", "altin": 50000, "yaklasik": false, "dugum_kimligi": null},
+    {"acilan": "Üçüncü kahraman", "altin": 150000, "yaklasik": false, "dugum_kimligi": null},
+    {"acilan": "İkinci aktif yetenek yuvası", "altin": 50000, "yaklasik": true, "dugum_kimligi": null}
+  ],
+  "secili_dugumler": [
+    {"kimlik": 1, "ad": "Savaş Runu", "azami_kademe": 1, "onceki_gosterim": [], "sonraki_gosterim": [10, 20]},
+    {"kimlik": 10, "ad": "Servet Runu", "azami_kademe": 3, "onceki_gosterim": [11001, 11002], "sonraki_gosterim": [11, 101, 201]},
+    {"kimlik": 20, "ad": "Büyüme Runu", "azami_kademe": 3, "onceki_gosterim": [], "sonraki_gosterim": [21, 301, 401]},
+    {"kimlik": 21, "ad": "Komuta Runu", "azami_kademe": 1, "onceki_gosterim": [23, 24, 26, 27], "sonraki_gosterim": [22, 25]},
+    {"kimlik": 23, "ad": "Genişleme Runu", "azami_kademe": 5, "onceki_gosterim": [], "sonraki_gosterim": [24]},
+    {"kimlik": 24, "ad": "Komuta Runu", "azami_kademe": 1, "onceki_gosterim": [], "sonraki_gosterim": []},
+    {"kimlik": 27, "ad": "Uyanış Runu", "azami_kademe": 1, "onceki_gosterim": [], "sonraki_gosterim": []},
+    {"kimlik": 101, "ad": "Keşif Runu", "azami_kademe": 3, "onceki_gosterim": [1031], "sonraki_gosterim": [102]},
+    {"kimlik": 201, "ad": "Servet Runu", "azami_kademe": 1, "onceki_gosterim": [], "sonraki_gosterim": [202]},
+    {"kimlik": 301, "ad": "Büyüme Runu", "azami_kademe": 1, "onceki_gosterim": [], "sonraki_gosterim": [302]},
+    {"kimlik": 401, "ad": "Kalkan Runu", "azami_kademe": 3, "onceki_gosterim": [4031], "sonraki_gosterim": [402]},
+    {"kimlik": 409, "ad": "Çılgınlık Runu", "azami_kademe": 5, "onceki_gosterim": [], "sonraki_gosterim": [410]}
+  ]
+}

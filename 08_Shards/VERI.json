@@ -1,0 +1,55 @@
+{
+  "kaynak_notu": "Ruh Taşı için zorluk ayrımı yama geçmişine dayanır. Null alanlar doğrulanmadı.",
+  "kaynaklar": [
+    {
+      "ad": "Obsidyen Kırığı",
+      "id": 111001,
+      "tur": "Ekipman malzemesi",
+      "nadirlik": "Nadir olmayan",
+      "silah_etkisi_ornegi": "Saldırı",
+      "kesin_etki": null,
+      "dusme_oran": null,
+      "kaynak_kimligi": "tr~items/materials/111001-obsidian-shard/"
+    },
+    {
+      "ad": "Küçük Yakut",
+      "id": 110001,
+      "tur": "Ekipman malzemesi",
+      "nadirlik": "Sıradan",
+      "silah_etkisi_ornegi": "Ateş hasarı",
+      "zirh_etkisi_ornegi": "Ateş direnci",
+      "aksesuar_etkisi_ornegi": "Saldırı",
+      "kesin_etki": null,
+      "dusme_oran": null,
+      "kaynak_kimligi": "tr~items/materials/110001-minor-ruby/"
+    },
+    {
+      "ad": "Ruh Taşı",
+      "kaynak_ad": "Soul Stone",
+      "id": null,
+      "tur": "Boss giriş kaynağı",
+      "kullanim": "X-10 boss karşılaşması",
+      "basarida_tuketilir": true,
+      "basarisizlikta_tuketilir": false,
+      "adet": null,
+      "dusme_oran": null,
+      "kaynak_kimligi": "en~stages/"
+    }
+  ],
+  "yama_notlari": [
+    {
+      "surum": "1.00.09",
+      "tarih": "2026-06-03",
+      "konu": "Bazı bölüm aralıklarında Ruh Taşı düşüşlerinin zorluk dağılımı ayarlandı.",
+      "kesin_oran": null,
+      "kaynak_kimligi": "en~updates/"
+    }
+  ],
+  "dogrulanmayan": [
+    {
+      "konu": "Kahraman parçasıyla yıldız yükseltme",
+      "dogrulandi": false,
+      "aciklama": "İncelenen kaynaklarda doğrulanmadı."
+    }
+  ]
+}

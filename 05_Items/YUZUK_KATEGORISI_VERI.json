@@ -1,0 +1,47 @@
+{
+  "kaynak_kimligi": "tr~items/gear/ring/",
+  "kaynak_basligi": "Ring — seviye ilerlemesi, nadirlikler ve ID'ler",
+  "ad": "Yüzük",
+  "grup": "Aksesuar",
+  "kayit_sayisi": 272,
+  "adlandirilmis_adim_sayisi": 19,
+  "sifirdan_buyuk_nadirlik_sayisi": 9,
+  "nadirlik_sayilari": {
+    "Sıradan": 0,
+    "Nadir olmayan": 38,
+    "Nadir": 38,
+    "Efsanevi": 38,
+    "Ölümsüz": 38,
+    "Arkane": 32,
+    "Ötesi": 28,
+    "Göksel": 24,
+    "İlahi": 20,
+    "Kozmik": 16
+  },
+  "adim_ornekleri": [
+    {
+      "ad": "Bakır Yüzük",
+      "gosterilen_seviye": 1,
+      "id": 621011
+    },
+    {
+      "ad": "Ametist Yüzüğü",
+      "gosterilen_seviye": 40,
+      "id": 621091
+    },
+    {
+      "ad": "Zümrüt Yüzük",
+      "gosterilen_seviye": 50,
+      "id": 621111
+    },
+    {
+      "ad": "Uçurum Yüzüğü",
+      "gosterilen_seviye": 90,
+      "id": 621191
+    }
+  ],
+  "temel_istatistikler": null,
+  "sinif_kisitlari": null,
+  "kesin_kusanma_gereksinimi": null,
+  "dusme_orani": null
+}

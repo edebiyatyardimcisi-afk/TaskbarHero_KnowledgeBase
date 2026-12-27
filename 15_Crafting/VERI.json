@@ -1,0 +1,35 @@
+{
+  "kaynak_kimligi": "tr~cube/",
+  "inceleme_tarihi": "2026-12-27",
+  "kup_acilma_kahraman_seviyesi": 4,
+  "islemler": [
+    {"ad": "Simya", "kup_seviyesi": null, "baslangicta": true, "sonuc": "Altın ve Küp deneyimi"},
+    {"ad": "Sentez", "kup_seviyesi": null, "baslangicta": true, "girdi_sayisi": 9, "girdi_kosulu": "Aynı nadirlik", "cikti_sayisi": 1, "cikti_seviyesi": "Seçim alanından"},
+    {"ad": "Üretim", "kup_seviyesi": 5, "sonuc": "Rastgele ekipman veya aksesuar"},
+    {"ad": "Süsleme", "kup_seviyesi": 8, "sonuc": "Nadir ve üzeri ekipmana tek özellikli mücevher"},
+    {"ad": "Söküm", "kup_seviyesi": 10, "kosul": "Eşya kuşanılmamış olmalı", "sonuc": "Malzeme yok olur, altın harcanır"},
+    {"ad": "Oyma", "kup_seviyesi": 15, "sonuc": "Ölümsüz ve üzeri ekipmana iki özellikli canavar malzemesi"},
+    {"ad": "Sunum", "kup_seviyesi": 20, "sonuc": "Yıldönümü jetonu ve altın karşılığında rastgele ekipman"},
+    {"ad": "Yazıt", "kup_seviyesi": 25, "sonuc": "Arkane ve üzeri ekipmana parşömenle rastgele özellik"}
+  ],
+  "ornek_sentez_tarifleri": [
+    {"tarif": 1, "malzeme_seviyesi_min": 1, "malzeme_seviyesi_max": 10, "kup_seviyesi": 1, "altin": null},
+    {"tarif": 2, "malzeme_seviyesi_min": 10, "malzeme_seviyesi_max": 20, "kup_seviyesi": 10, "altin": 100},
+    {"tarif": 3, "malzeme_seviyesi_min": 15, "malzeme_seviyesi_max": 30, "kup_seviyesi": 20, "altin": 500}
+  ],
+  "uretim_olasilik_notu": "Efsanevi ve üstü değerler, kaynakta gösterilen ilgili nadirlik yüzdelerinin toplamıdır.",
+  "ornek_uretim_olasiliklari": [
+    {"tarif": 1, "seviyeler_gosterim": "1–10", "efsanevi_ve_ustu_yuzde": 10},
+    {"tarif": 2, "seviyeler_gosterim": "10–20", "efsanevi_ve_ustu_yuzde": 18}
+  ],
+  "ornek_sokum_maliyeti": [
+    {"ozellik_kademesi": 1, "susleme": 100, "oyma": 200, "yazit": 400},
+    {"ozellik_kademesi": 5, "susleme": 1500, "oyma": 3000, "yazit": 6000}
+  ],
+  "sentez_olasilik_notu": "Düşük nadirliklerde yükselme; Ölümsüz ve üzerinde aynı derecede kalma veya nadir büyük başarı bildirilir. Yuvarlama ve büyük başarının diğer yüzdelere dahil olup olmadığı açık değildir.",
+  "belirsizlikler": [
+    "Tarif aralıklarının ortak sınır seviyelerinde hangi tarifin seçileceği doğrulanmadı.",
+    "Üretimde belirli bir eşya veya özellik için koşullu olasılıklar bu kayıtta yok.",
+    "Küp deneyimi kazanım formülü ve her seviyenin toplam maliyeti doğrulanmadı."
+  ]
+}

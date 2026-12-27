@@ -1,0 +1,18 @@
+{
+  "kaynak_kimligi": "tr~monsters/10042-orc-warrior/",
+  "id": 10042,
+  "ad": "Ork Savaşçısı",
+  "kaynak_turu": "Canavar",
+  "statlar": {"hp": 95, "atk": 16, "saldiri_hizi_gosterimi": 0.75, "hareket_gosterimi": 165, "hasar_turu": "Fiziksel", "menzil": 170, "altin": 20, "deneyim": 20, "altin_hp": 0.21, "deneyim_hp": 0.21},
+  "bolum_gorunumleri": [
+    {"kod":1104,"ad":"Ürkütücü Kanyon","zorluk":"Normal","seviye":5,"sayi":1,"rol":"Boss"}, {"kod":1105,"ad":"Yanan Köy Girişi","zorluk":"Normal","seviye":6,"sayi":10,"rol":"Canavar"},
+    {"kod":1106,"ad":"Rumstreet Meydanı","zorluk":"Normal","seviye":7,"sayi":17,"rol":"Canavar"}, {"kod":1109,"ad":"Lanetli toprak","zorluk":"Normal","seviye":11,"sayi":19,"rol":"Canavar"},
+    {"kod":2105,"ad":"Yanan Köy Girişi","zorluk":"Kabus","seviye":36,"sayi":50,"rol":"Canavar"}, {"kod":2106,"ad":"Rumstreet Meydanı","zorluk":"Kabus","seviye":37,"sayi":70,"rol":"Canavar"},
+    {"kod":2109,"ad":"Lanetli toprak","zorluk":"Kabus","seviye":40,"sayi":60,"rol":"Canavar"}, {"kod":3105,"ad":"Yanan Köy Girişi","zorluk":"Cehennem","seviye":57,"sayi":75,"rol":"Canavar"},
+    {"kod":3106,"ad":"Rumstreet Meydanı","zorluk":"Cehennem","seviye":58,"sayi":104,"rol":"Canavar"}, {"kod":3109,"ad":"Lanetli toprak","zorluk":"Cehennem","seviye":60,"sayi":83,"rol":"Canavar"},
+    {"kod":4105,"ad":"Yanan Köy Girişi","zorluk":"Azap","seviye":82,"sayi":104,"rol":"Canavar"}, {"kod":4106,"ad":"Rumstreet Meydanı","zorluk":"Azap","seviye":83,"sayi":145,"rol":"Canavar","vurgulu":true},
+    {"kod":4109,"ad":"Lanetli toprak","zorluk":"Azap","seviye":85,"sayi":115,"rol":"Canavar"}
+  ],
+  "en_yuksek_gosterilen_farm": {"kod":4106,"oldurme_bolum":145,"tahmini_saatlik":null},
+  "bilinmeyen": ["Dirençler", "Özel saldırılar", "Hız alanlarının fiziksel birimi", "Eşya düşme ihtimali"]
+}

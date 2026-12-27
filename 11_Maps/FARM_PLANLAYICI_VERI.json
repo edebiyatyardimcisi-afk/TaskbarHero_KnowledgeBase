@@ -1,0 +1,9 @@
+{
+  "kaynak_kimligi": "tr~tools/farming/",
+  "gozlem_turu": "Tarayıcı arayüzü",
+  "referans_bolum": 1201,
+  "modlar": ["Sabit temizleme süresi", "HP'ye göre ölçeklenen tahmin"],
+  "girdi": {"sure_saniye": 60, "deneyim_bonus_yuzde": 100, "altin_bonus_yuzde": 50, "zorluk": "Normal"},
+  "sonuc": {"gorunen_sayisi": 30, "saatlik_deneyim": 8925120, "saatlik_altin": 817560, "saatlik_oldurme": 5880},
+  "sinir": "Araç tahmini oyun içi ölçüm değildir."
+}

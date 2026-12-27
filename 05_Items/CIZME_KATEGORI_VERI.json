@@ -1,0 +1,17 @@
+{
+  "kaynak_kimligi":"tr~items/gear/boots/",
+  "ad":"Çizme",
+  "grup":"Ekipman",
+  "toplam_kayit":292,
+  "adlandirilmis_seviyeler":[
+    ["Ahşap Çizmeler",1,530001],["İmparatorluk Çizmeleri",5,530002],["Demir Çizmeler",10,530003],["Şövalye Çizmeleri",15,530004],["Zincir Botlar",20,530005],
+    ["Kader Çizmeleri",25,530006],["Savaş Çizmeleri",30,530007],["Ağır Çizmeler",35,530008],["Rün Çizmesi",40,530009],["Levha Çizmeleri",45,530010],
+    ["Mistik Çizmeler",50,530011],["Büyük Çizmeler",55,530012],["Antik Çizmeler",60,530013],["Parlak Çizmeler",65,530014],["Boşluk Botları",70,530015],
+    ["Kristal Çizmeler",75,530016],["Boyutsal Çizmeler",80,530017],["Gölge Çizmeleri",85,530018],["Ebedi Çizmeler",90,530019],["Işıltılı Çizmeler",100,530020]
+  ],
+  "nadirlik_sayilari":{"Sıradan":20,"Nadir olmayan":38,"Nadir":38,"Efsanevi":38,"Ölümsüz":38,"Arkane":32,"Ötesi":28,"Göksel":24,"İlahi":20,"Kozmik":16},
+  "temel_istatistikler":null,
+  "sinif_gereksinimleri":null,
+  "satis_degeri":null,
+  "dusme_orani":null
+}

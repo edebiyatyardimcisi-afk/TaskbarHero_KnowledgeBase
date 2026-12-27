@@ -1,0 +1,57 @@
+{
+  "kampanya": {
+    "bolum_grubu": 3,
+    "grup_basina_bolum": 10,
+    "zorluk_sayisi": 4,
+    "toplam_asama": 120,
+    "seviye_araliklari": {
+      "Normal": [
+        1,
+        32
+      ],
+      "Kabus": [
+        33,
+        52
+      ],
+      "Cehennem": [
+        53,
+        77
+      ],
+      "Azap": [
+        78,
+        95
+      ]
+    },
+    "kaynak_kimligi": "en~stages/"
+  },
+  "secili_asamalar": [
+    {
+      "kod": 1102,
+      "ad": "Gölgeli Çayır",
+      "zorluk": "Normal",
+      "seviye": 2,
+      "dalga": 11,
+      "ozette_kesim": 22,
+      "altin": 493,
+      "deneyim": 463,
+      "boss": "Goblin Şamanı",
+      "kaynak_kimligi": "en~stages/"
+    },
+    {
+      "kod": 1104,
+      "ad": "Tekinsiz Kanyon",
+      "zorluk": "Normal",
+      "seviye": 5,
+      "dalga": null,
+      "ozette_kesim": null,
+      "altin": 1963,
+      "deneyim": 2985,
+      "boss": null,
+      "kaynak_kimlikleri": [
+        "en~stages/",
+        "en~tools/farming/"
+      ]
+    }
+  ],
+  "not": "Türkçe bölüm adları açıklayıcı çeviridir. Bilinmeyen değerler null. Bölüm ödülü ile boss satırı ödülünün toplam ilişkisi doğrulanmadı."
+}

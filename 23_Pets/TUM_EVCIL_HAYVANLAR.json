@@ -1,0 +1,17 @@
+{
+  "kaynak_kimligi": "tr~pets/",
+  "inceleme_tarihi": "2026-12-27",
+  "bonus_turu": "Kaynakta sabit pasif olarak gösterilir",
+  "sahaya_surme_gereksinimi": false,
+  "evcil_hayvanlar": [
+    {"ad": "Yarasa", "acilim": {"dusman": "Yarasa", "cevrimici_oldurme": 5000}, "bonuslar": {"normal_kutu_sansi": 100, "deneyim_miktari": 150}, "farm_bolumu": 4107, "bolum_adi": "Şehir Kenarı", "bolum_basina": 204},
+    {"ad": "Gözcü", "acilim": {"dusman": "Dev Sinek", "cevrimici_oldurme": 5000}, "bonuslar": {"altin_miktari": 150}, "farm_bolumu": 4205, "bolum_adi": "Yanan Kumullar", "bolum_basina": 228},
+    {"ad": "Yanan İskelet", "acilim": {"dusman": "Ateş Elementali", "cevrimici_oldurme": 5000}, "bonuslar": {"bolum_bossu_kutusu_sansi": 100}, "farm_bolumu": 4208, "bolum_adi": "Kutsal Mezar", "bolum_basina": 120},
+    {"ad": "Mavi Golem", "acilim": {"dusman": "Cehennem Golemi", "cevrimici_oldurme": 5000}, "bonuslar": {"normal_kutu_sansi": 150}, "farm_bolumu": 4306, "bolum_adi": "Yanan Uçurum", "bolum_basina": 138},
+    {"ad": "Kara Ruh", "acilim": {"dusman": "Hayalet", "cevrimici_oldurme": 5000}, "bonuslar": {"bolum_bossu_kutusu_sansi": 150}, "farm_bolumu": 4304, "bolum_adi": "Donmuş Buzul Mağarası", "bolum_basina": 135},
+    {"ad": "Kılıç", "acilim": {"dlc": "Destekçi Paketi"}, "bonuslar": {"deneyim_miktari": 150}, "farm_bolumu": null},
+    {"ad": "Kelebek", "acilim": {"dlc": "Destekçi Paketi"}, "bonuslar": {"altin_miktari": 100}, "farm_bolumu": null},
+    {"ad": "Ejderha", "acilim": {"dlc": "Destekçi Paketi"}, "bonuslar": {"normal_kutu_sansi": 200, "altin_miktari": 150, "deneyim_miktari": 200}, "farm_bolumu": null}
+  ],
+  "bonus_birimleri": "Kaynak sabit değer gösterir. İç birim ve uygulama formülü doğrulanmadı."
+}

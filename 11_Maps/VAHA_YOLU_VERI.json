@@ -1,0 +1,20 @@
+{
+  "kaynak_kimligi": "tr~stages/1201-oasis-road/",
+  "kod": 1201,
+  "ad": "Vaha Yolu",
+  "zorluk": "Normal",
+  "bolum": "2-1",
+  "seviye": 13,
+  "dalga": 14,
+  "ozet_kesim": 98,
+  "altin": 9084,
+  "deneyim": 74376,
+  "dizilim": [
+    {"ad": "Sıçan Berserker", "tur": "Boss", "sayi": 1, "can": 75, "saldiri": 17, "altin": 25, "deneyim": 25},
+    {"ad": "Akrep", "tur": "Canavar", "sayi": 33, "can": 50, "saldiri": 10, "altin": 10, "deneyim": 10},
+    {"ad": "Sıçan Savaşçısı", "tur": "Canavar", "sayi": 33, "can": 35, "saldiri": 15, "altin": 12, "deneyim": 12},
+    {"ad": "Sıçan Okçusu", "tur": "Canavar", "sayi": 33, "can": 45, "saldiri": 10, "altin": 15, "deneyim": 15}
+  ],
+  "sandik_icerik_ornegi": {"sandik": "Bölüm Bossu Sandığı 6", "esya": "Ruh Taşı - Normal", "kosullu_yuzde": 100, "dusme_yuzdesi": null},
+  "not": "Dizilim toplamı 100, özet 98. Farkın nedeni doğrulanmadı."
+}

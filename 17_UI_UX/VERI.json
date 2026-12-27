@@ -1,0 +1,50 @@
+{
+  "not": "Kaynak anlatımı ile doğrudan oyun gözlemi ayrıdır. Bu incelemede oyun istemcisi çalıştırılmadı.",
+  "oyun_islevleri": [
+    {
+      "ad": "Otomatik tekrar",
+      "bildirim": "Açma kapama denetimi, açık durumda mavi renk",
+      "kanit": "Rehber anlatımı",
+      "kaynak_kimligi": "en~guide/"
+    },
+    {
+      "ad": "Mavi Portal",
+      "bildirim": "Tamamlanan bölümlere hızlı geçiş",
+      "kanit": "Rehber anlatımı",
+      "kaynak_kimligi": "en~guide/"
+    },
+    {
+      "ad": "Eşya kilidi",
+      "bildirim": "Alt ve sol tıklama",
+      "kanit": "Kılavuz anlatımı",
+      "kaynak_kimligi": "tr~cube/"
+    },
+    {
+      "ad": "Pencere ölçeğini sıfırlama",
+      "kisayol": "Shift + F11",
+      "kanit": "Mekanikler anlatımı",
+      "kaynak_kimligi": "en~mechanics/"
+    },
+    {
+      "ad": "Pencereyi ortalama",
+      "kisayol": "Shift + F12",
+      "kanit": "Mekanikler anlatımı",
+      "kaynak_kimligi": "en~mechanics/"
+    }
+  ],
+  "wiki_islevleri": [
+    {
+      "ad": "Yetenek filtresi",
+      "gozlem": "Bekleme süreli seçiminde 106 kayıttan 35 kayda geçiş",
+      "kanit": "Önceki yerel tarayıcı gözlemi",
+      "kaynak_kimligi": "tr~skills/"
+    }
+  ],
+  "bilinmeyenler": [
+    "Oyun HUD öğelerinin tam konumu",
+    "Kahraman ekranının tam düzeni",
+    "Mağazanın güncel görünümü",
+    "Tüm filtre ve sayfalama davranışları",
+    "Kısayol çakışmaları"
+  ]
+}

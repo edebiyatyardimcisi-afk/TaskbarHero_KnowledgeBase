@@ -1,0 +1,73 @@
+{
+  "kapsam": "Yerel kod salt okunur incelendi. Oyun çalıştırılmadı. Öneriler uygulanmadı.",
+  "mevcut": [
+    {
+      "alan": "Takım",
+      "kural": "Bir başlangıç yuvası, 120 ve 650 altınlık rünlerle diğer yuvalar",
+      "yerel_kaynak": "src/game/data.js; src/game/rules.js",
+      "referans": "tr~runes/"
+    },
+    {
+      "alan": "Sentez",
+      "girdi": 3,
+      "cikti": 1,
+      "kural": "Kuşanılmamış aynı nadirlikteki ilk üç eşya, bir üst nadirlikte çıktı",
+      "yerel_kaynak": "src/game/rules.js",
+      "referans": "tr~cube/"
+    },
+    {
+      "alan": "Otomatik kuşanma",
+      "kural": "Aktif takımda rol ağırlıklı, sırayla yuva seçimi",
+      "yerel_kaynak": "src/game/rules.js"
+    },
+    {
+      "alan": "Prestij",
+      "kural": "Bölüm ilerlemesi sıfırlanır, taç eklenir, canlar yenilenir",
+      "yerel_kaynak": "src/game/rules.js"
+    },
+    {
+      "alan": "Yıldız",
+      "parca_carpani": 5,
+      "kural": "Açılım için 5, yıldız için 5 × mevcut yıldız kadar parça",
+      "yerel_kaynak": "src/game/data.js; src/game/rules.js"
+    }
+  ],
+  "oneriler": [
+    {
+      "oncelik": 1,
+      "alan": "Sentez önizleme",
+      "kabul": [
+        "Üç girdi kimliği ve çıktı nadirliği görünür",
+        "Onayda girdiler yeniden doğrulanır",
+        "Yetersiz girdide tüketim olmaz"
+      ]
+    },
+    {
+      "oncelik": 2,
+      "alan": "Eşya koruması",
+      "kabul": [
+        "Kilitli eşya satılamaz",
+        "Toplu satış ve sentez kilitli eşyayı atlar",
+        "Kuşanılmış eşya korunur"
+      ]
+    },
+    {
+      "oncelik": 3,
+      "alan": "Prestij önizleme",
+      "kabul": [
+        "Taç ve sıfırlanan ilerleme görünür",
+        "Korunan alanlar gösterilir",
+        "Vazgeçme durumu değiştirmez"
+      ]
+    },
+    {
+      "oncelik": 4,
+      "alan": "Kuşanma açıklaması",
+      "kabul": [
+        "Puan farkı ve katkılar görünür",
+        "Eşit puanda mevcut eşya korunur",
+        "Aynı eşya iki kahramana takılmaz"
+      ]
+    }
+  ]
+}

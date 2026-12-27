@@ -1,0 +1,46 @@
+[
+  {
+    "kimlik": 10021,
+    "ad": "Goblin",
+    "kaynak_turu": "Canavar",
+    "can": 35,
+    "saldiri": 15,
+    "saldiri_hizi_gosterimi": 0.5,
+    "hareket_gosterimi": 170,
+    "hasar_turu": "Fiziksel",
+    "menzil": 130,
+    "altin": 12,
+    "deneyim": 12,
+    "direnc": null,
+    "ozel_davranis": null,
+    "bolum_ornekleri": [
+      {"kod": 1101, "ad": "Otlak", "zorluk": "Normal", "seviye": 1, "sayi": 5, "rol": "Canavar"},
+      {"kod": 1103, "ad": "Çorak Arazi", "zorluk": "Normal", "seviye": 3, "sayi": 9, "rol": "Canavar"},
+      {"kod": 4101, "ad": "Otlak", "zorluk": "Azap", "seviye": 78, "sayi": 174, "rol": "Canavar"}
+    ],
+    "kaynak_kimligi": "tr~monsters/10021-goblin/"
+  },
+  {
+    "kimlik": 10043,
+    "ad": "Seçkin Ork",
+    "kaynak_turu": "Canavar",
+    "can": 185,
+    "saldiri": 17,
+    "saldiri_hizi_gosterimi": 0.65,
+    "hareket_gosterimi": 120,
+    "hasar_turu": "Fiziksel",
+    "menzil": 250,
+    "altin": 35,
+    "deneyim": 35,
+    "direnc": null,
+    "ozel_davranis": null,
+    "bolum_ornekleri": [
+      {"kod": 1105, "ad": "Yanan Köy Girişi", "zorluk": "Normal", "seviye": 6, "sayi": 1, "rol": "Boss"},
+      {"kod": 1106, "ad": "Rumstreet Meydanı", "zorluk": "Normal", "seviye": 7, "sayi": 10, "rol": "Canavar"},
+      {"kod": 1109, "ad": "Lanetli Toprak", "zorluk": "Normal", "seviye": 11, "sayi": 11, "rol": "Canavar"},
+      {"kod": 1109, "ad": "Lanetli Toprak", "zorluk": "Normal", "seviye": 11, "sayi": 1, "rol": "Boss"},
+      {"kod": 4106, "ad": "Rumstreet Meydanı", "zorluk": "Azap", "seviye": 83, "sayi": 87, "rol": "Canavar"}
+    ],
+    "kaynak_kimligi": "tr~monsters/10043-elite-orc/"
+  }
+]

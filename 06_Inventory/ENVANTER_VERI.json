@@ -1,0 +1,35 @@
+{
+  "tbh": {
+    "sentez_girdi_adedi": 9,
+    "sentez_cikti_adedi": 1,
+    "sentez_girdi_kosulu": "Aynı derece",
+    "simya_ciktilari": [
+      "Altın",
+      "Küp deneyimi"
+    ],
+    "kilit_kisayolu": "Alt + tıklama",
+    "kilit_kanit_kapsami": "Toplu simya öncesi saklanacak eşya için öneri",
+    "sokum_malzeme_tuketir": true,
+    "otomatik_kusanma": null,
+    "otomatik_satis": null,
+    "baslangic_kapasitesi": null,
+    "dolu_envanter_davranisi": null,
+    "kaynak_kimlikleri": [
+      "tr~cube/",
+      "tr~guide/cube-alchemy/",
+      "tr~mechanics/",
+      "tr~runes/"
+    ],
+    "sokum_kosulu": "Eşya kuşanılmamış olmalı"
+  },
+  "noob_ways_yerel": {
+    "envanter_kapasitesi": 60,
+    "sentez_girdi_adedi": 3,
+    "otomatik_kusanma_yontemi": "Rol ağırlıkları ve nadirlik sırası ile yuva bazında seçim",
+    "otomatik_satis_secimi": "Etkin ayarda seçilen nadirlik",
+    "kaynak_dosyalari": [
+      "src/game/data.js",
+      "src/game/rules.js"
+    ]
+  }
+}

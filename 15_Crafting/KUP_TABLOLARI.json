@@ -1,0 +1,50 @@
+{
+  "kaynak_kimlikleri": ["tr~cube/", "tr~grades/"],
+  "inceleme_tarihi": "2026-12-27",
+  "uretim": [
+    {"tier": 1, "seviye": "1–10", "yuzdeler": {"Nadir olmayan": 50, "Nadir": 40, "Efsanevi": 8, "Ölümsüz": 2}},
+    {"tier": 2, "seviye": "10–20", "yuzdeler": {"Nadir olmayan": 30, "Nadir": 52, "Efsanevi": 13, "Ölümsüz": 4.5, "Arkane": 0.5}},
+    {"tier": 3, "seviye": "20–30", "yuzdeler": {"Nadir olmayan": 18.01, "Nadir": 56.01, "Efsanevi": 18.01, "Ölümsüz": 7, "Arkane": 0.9, "Ötesi": 0.07}},
+    {"tier": 4, "seviye": "30–40", "yuzdeler": {"Nadir olmayan": 11, "Nadir": 55, "Efsanevi": 23, "Ölümsüz": 9, "Arkane": 1.8, "Ötesi": 0.2}},
+    {"tier": 5, "seviye": "40", "yuzdeler": {"Nadir olmayan": 7, "Nadir": 53, "Efsanevi": 26, "Ölümsüz": 11, "Arkane": 2.8, "Ötesi": 0.2}},
+    {"tier": 6, "seviye": "50–65", "yuzdeler": {"Nadir olmayan": 1.5, "Nadir": 51.5, "Efsanevi": 29, "Ölümsüz": 14, "Arkane": 3.8, "Ötesi": 0.2}},
+    {"tier": 7, "seviye": "65–80", "yuzdeler": {"Nadir": 49.5, "Efsanevi": 30, "Ölümsüz": 16.5, "Arkane": 3.8, "Ötesi": 0.2}},
+    {"tier": 8, "seviye": "80", "yuzdeler": {"Nadir": 48, "Efsanevi": 30, "Ölümsüz": 18, "Arkane": 3.8, "Ötesi": 0.2}}
+  ],
+  "sentez": [
+    {"girdi": "Sıradan", "ana": "Nadir olmayan", "ana_yuzde": 95, "buyuk": "Nadir", "buyuk_yuzde": 4.8},
+    {"girdi": "Nadir olmayan", "ana": "Nadir", "ana_yuzde": 96, "buyuk": "Efsanevi", "buyuk_yuzde": 3.8},
+    {"girdi": "Nadir", "ana": "Efsanevi", "ana_yuzde": 98, "buyuk": "Ölümsüz", "buyuk_yuzde": 2.4},
+    {"girdi": "Efsanevi", "ana": "Ölümsüz", "ana_yuzde": 99, "buyuk": "Arkane", "buyuk_yuzde": 0.99},
+    {"girdi": "Ölümsüz", "ayni_yuzde": 50, "ana": "Arkane", "ana_yuzde": 50, "buyuk": "Ötesi", "buyuk_yuzde": 0.25},
+    {"girdi": "Arkane", "ayni_yuzde": 67, "ana": "Ötesi", "ana_yuzde": 33, "buyuk": "Göksel", "buyuk_yuzde": 0.17},
+    {"girdi": "Ötesi", "ayni_yuzde": 77, "ana": "Göksel", "ana_yuzde": 23, "buyuk": "İlahi", "buyuk_yuzde": 0.08},
+    {"girdi": "Göksel", "ayni_yuzde": 83, "ana": "İlahi", "ana_yuzde": 17, "buyuk": "Kozmik", "buyuk_yuzde": 0.02},
+    {"girdi": "İlahi", "ayni_yuzde": 91, "ana": "Kozmik", "ana_yuzde": 9.1}
+  ],
+  "sentez_tarifleri": [
+    [1, "1–10", 1, null], [2, "10–20", 10, 100], [3, "15–30", 20, 500], [4, "20–40", 30, 1000],
+    [5, "30–50", 40, 3000], [6, "40–65", 50, 5000], [7, "50–65", 60, 7000], [8, "65–80", 70, 10000]
+  ],
+  "sokum_maliyeti": [
+    [1,100,200,400], [2,200,400,800], [3,400,800,1600], [4,800,1600,3200], [5,1500,3000,6000],
+    [6,3000,6000,12000], [7,6000,12000,24000], [8,12000,24000,48000], [9,25000,50000,100000], [10,50000,100000,200000]
+  ],
+  "dereceler": [
+    ["Sıradan",10,2,0,0,0], ["Nadir olmayan",30,6,1,0,0], ["Nadir",90,18,1,1,0], ["Efsanevi",270,54,2,2,0],
+    ["Ölümsüz",810,162,2,2,1], ["Arkane",2592,518,3,2,1], ["Ötesi",8294,1658,3,2,2],
+    ["Göksel",29029,5803,3,2,2], ["İlahi",101602,20311,3,2,2], ["Kozmik",355607,71089,3,2,2]
+  ],
+  "sunum": [
+    {"sira": 1, "jeton": "Kingdom 1st Anniversary Coin", "altin": 10, "yuzdeler": {"Sıradan": 2.4, "Nadir olmayan": 12, "Nadir": 28, "Efsanevi": 35, "Ölümsüz": 21}},
+    {"sira": 2, "jeton": "Empire 1st Anniversary Coin", "altin": 110, "yuzdeler": {"Nadir olmayan": 9.5, "Nadir": 23, "Efsanevi": 31, "Ölümsüz": 23, "Arkane": 12, "Göksel": 0.7}},
+    {"sira": 3, "jeton": "Kingdom 10th Anniversary Coin", "altin": 210, "yuzdeler": {"Nadir olmayan": 2.7, "Nadir": 14, "Efsanevi": 28, "Ölümsüz": 28, "Arkane": 17, "Ötesi": 6.6, "Göksel": 2.7}},
+    {"sira": 4, "jeton": "Empire 10th Anniversary Coin", "altin": 310, "yuzdeler": {"Nadir olmayan": 1.7, "Efsanevi": 17, "Ölümsüz": 31, "Arkane": 27, "Ötesi": 14, "Göksel": 9.4}},
+    {"sira": 5, "jeton": "Kingdom 50th Anniversary Coin", "altin": 410, "yuzdeler": {"Ölümsüz": 21, "Arkane": 30, "Ötesi": 26, "Göksel": 20, "İlahi": 3.1}},
+    {"sira": 6, "jeton": "Empire 50th Anniversary Coin", "altin": 510, "yuzdeler": {"Arkane": 42, "Ötesi": 25, "Göksel": 29, "İlahi": 3.3, "Kozmik": 0.6}},
+    {"sira": 7, "jeton": "Kingdom 100th Anniversary Coin", "altin": 610, "yuzdeler": {"Ötesi": 51, "Göksel": 40, "İlahi": 8.4, "Kozmik": 1.1}},
+    {"sira": 8, "jeton": "Empire 100th Anniversary Coin", "altin": 710, "yuzdeler": {"Göksel": 80, "İlahi": 17, "Kozmik": 2.9}},
+    {"sira": 9, "jeton": "Sacred Kingdom 1000th Anniversary Coin", "altin": 810, "yuzdeler": {"Göksel": 15, "İlahi": 79, "Kozmik": 5.8}},
+    {"sira": 10, "jeton": "Eternal Empire 1000th Anniversary Coin", "altin": 910, "yuzdeler": {"İlahi": 18, "Kozmik": 82}}
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "kaynak_kimligi": "tr~stages/4309-core-of-the-abyss/",
+  "kaynak_basligi": "4309 Uçurumun Merkezi — aşama istatistikleri, canavarlar ve farm",
+  "bolum": {
+    "kod": 4309,
+    "ad": "Uçurumun Merkezi",
+    "act": 3,
+    "bolum": "3-9",
+    "zorluk": "Azap",
+    "seviye": 95,
+    "dalga": 31,
+    "ozet_oldurme": 651,
+    "altin": 7250719,
+    "deneyim": 143780798,
+    "dalga_dagilimi": null
+  },
+  "dizilim": [
+    {
+      "ad": "Mumya",
+      "tur": "Boss",
+      "sayi": 1,
+      "can": 260,
+      "saldiri": 17,
+      "altin": 30,
+      "deneyim": 30
+    },
+    {
+      "ad": "Donmuş Cehennem Rahibi",
+      "tur": "Canavar",
+      "sayi": 125,
+      "can": 95,
+      "saldiri": 30,
+      "altin": 30,
+      "deneyim": 30
+    },
+    {
+      "ad": "Elektrik Cehennem Rahibi",
+      "tur": "Canavar",
+      "sayi": 125,
+      "can": 95,
+      "saldiri": 30,
+      "altin": 30,
+      "deneyim": 30
+    },
+    {
+      "ad": "Kaos Cehennem Rahibi",
+      "tur": "Canavar",
+      "sayi": 125,
+      "can": 75,
+      "saldiri": 30,
+      "altin": 30,
+      "deneyim": 30
+    },
+    {
+      "ad": "Ölüm Parmağı",
+      "tur": "Canavar",
+      "sayi": 125,
+      "can": 65,
+      "saldiri": 25,
+      "altin": 30,
+      "deneyim": 30
+    },
+    {
+      "ad": "Hayalet",
+      "tur": "Canavar",
+      "sayi": 88,
+      "can": 65,
+      "saldiri": 10,
+      "altin": 15,
+      "deneyim": 15
+    },
+    {
+      "ad": "Yanan Cehennem Rahibi",
+      "tur": "Canavar",
+      "sayi": 63,
+      "can": 95,
+      "saldiri": 30,
+      "altin": 30,
+      "deneyim": 30
+    }
+  ],
+  "sandiklar": [
+    {
+      "ad": "Normal Monster Box Lv90",
+      "bolum_eslesmesi": "Kaynakta çıkarıma dayalı olası sandık",
+      "dusme_orani": null,
+      "icerik_ornekleri": []
+    },
+    {
+      "ad": "Stage Boss Box Lv90",
+      "bolum_eslesmesi": "Kaynakta çıkarıma dayalı olası sandık",
+      "dusme_orani": null,
+      "icerik_ornekleri": [
+        {
+          "ad": "Ruh Taşı - Azap",
+          "sandik_ici_yuzde": 16.2
+        },
+        {
+          "ad": "Ruh Taşı - Cehennem",
+          "sandik_ici_yuzde": 6.5
+        }
+      ]
+    }
+  ],
+  "uyari": "Dizilimde boss dahil toplam 652, özet 651. Sandık içi yüzdeler öldürme başına düşme olasılığı değildir."
+}

@@ -1,0 +1,35 @@
+{
+  "genel": {
+    "toplam": 8,
+    "destekci_dlc_adedi": 3,
+    "kullanilmayan_hayvan_pasifi_gecerli": true,
+    "yuva_kozmetik": true,
+    "oldurme_hedefinde_cevrimdisi_sayilir": false
+  },
+  "secili_ornekler": [
+    {
+      "ad": "Mavi Golem",
+      "acilim": "Düşman öldürme",
+      "hedef": "Cehennem Golemi",
+      "adet": 5000,
+      "bonus_turu": "Normal sandık düşme olasılığı",
+      "gosterilen_deger": 150,
+      "birim": null,
+      "bolum_kodu": 4306,
+      "temizleme_basina_hedef": 138
+    },
+    {
+      "ad": "Kılıç",
+      "acilim": "Destekçi DLC",
+      "hedef": null,
+      "adet": null,
+      "bonus_turu": "Deneyim kazanımı",
+      "gosterilen_deger": 150,
+      "birim": null,
+      "bolum_kodu": null,
+      "temizleme_basina_hedef": null
+    }
+  ],
+  "kaynak_kimligi": "tr~pets/",
+  "uyari": "Sabit bonus gösterimi kaynakta yer alır. Birim, birikme formülü ve üst sınır doğrulanmadı."
+}

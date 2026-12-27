@@ -1,0 +1,624 @@
+{
+  "review_date": "2026-12-27",
+  "heroes": [
+    {
+      "name": "Şövalye",
+      "role": "Ön saf",
+      "access": "Ücretsiz başlangıç",
+      "equipment_pair": "Kılıç ve kalkan",
+      "stats": {
+        "dps": 1.82,
+        "attack": 2,
+        "attack_speed": 0.9,
+        "crit_percent": 2.5,
+        "crit_damage_percent": 140,
+        "hp": 130,
+        "armor": 45,
+        "movement": 950
+      },
+      "source": "tr~heroes/knight/",
+      "level": 1
+    },
+    {
+      "name": "Korucu",
+      "role": "Menzilli fiziksel hasar",
+      "access": "Ücretsiz başlangıç",
+      "equipment_pair": "Yay ve ok",
+      "stats": {
+        "dps": 1.02,
+        "attack": 1,
+        "attack_speed": 1,
+        "crit_percent": 4,
+        "crit_damage_percent": 150,
+        "hp": 60,
+        "armor": 8,
+        "movement": 850
+      },
+      "source": "tr~heroes/ranger/",
+      "level": 1
+    },
+    {
+      "name": "Büyücü",
+      "role": "Elementsel alan hasarı",
+      "access": "Ücretsiz başlangıç",
+      "equipment_pair": "Asa ve küre",
+      "stats": {
+        "dps": 1.14,
+        "attack": 2,
+        "attack_speed": 0.55,
+        "crit_percent": 5,
+        "crit_damage_percent": 165,
+        "hp": 50,
+        "armor": 5,
+        "movement": 770
+      },
+      "source": "tr~heroes/sorcerer/",
+      "level": 1
+    },
+    {
+      "name": "Rahip",
+      "role": "İyileştirme ve destek",
+      "access": "Ücretsiz ek içerik, sayfada 500 coin ile açılma da belirtiliyor",
+      "equipment_pair": "Asa ve ciltli kitap",
+      "stats": {
+        "dps": 0.91,
+        "attack": 1,
+        "attack_speed": 0.9,
+        "crit_percent": 2,
+        "crit_damage_percent": 140,
+        "hp": 95,
+        "armor": 30,
+        "movement": 700
+      },
+      "source": "tr~heroes/priest/",
+      "level": 1
+    },
+    {
+      "name": "Avcı",
+      "role": "Tuzak ve menzilli hasar",
+      "access": "Ücretli ek içerik",
+      "equipment_pair": "Arbalet ve cıvata",
+      "stats": {
+        "dps": 1.43,
+        "attack": 2,
+        "attack_speed": 0.7,
+        "crit_percent": 4.5,
+        "crit_damage_percent": 155,
+        "hp": 70,
+        "armor": 15,
+        "movement": 750
+      },
+      "source": "tr~heroes/hunter/",
+      "level": 1
+    },
+    {
+      "name": "Katil",
+      "role": "Yakın dövüş ve can çalma",
+      "access": "Ücretli ek içerik",
+      "equipment_pair": "Balta ve küçük balta",
+      "stats": {
+        "dps": 1.43,
+        "attack": 2,
+        "attack_speed": 0.7,
+        "crit_percent": 2.5,
+        "crit_damage_percent": 180,
+        "hp": 115,
+        "armor": 40,
+        "movement": 850
+      },
+      "source": "tr~heroes/slayer/",
+      "level": 1
+    }
+  ],
+  "skills": [
+    {
+      "name": "Aegis Alanı",
+      "hero": "Şövalye",
+      "effect": "Yakındaki müttefikleri korumaya yönelik alan etkisi.",
+      "id": null,
+      "source": "tr~skills/"
+    },
+    {
+      "name": "Ok Yağmuru",
+      "hero": "Korucu",
+      "effect": "Geniş alana fiziksel hasar uygular.",
+      "id": null,
+      "source": "tr~skills/"
+    },
+    {
+      "name": "Ateş Topu",
+      "hero": "Büyücü",
+      "effect": "Çarpma noktasında ateş alan hasarı oluşturur.",
+      "id": null,
+      "source": "tr~skills/"
+    },
+    {
+      "name": "İyileştirme",
+      "hero": "Rahip",
+      "effect": "Bir müttefiki iyileştirir. Azami canın hangi birime ait olduğu doğrulanmadı.",
+      "id": null,
+      "source": "tr~skills/"
+    },
+    {
+      "name": "Şarj Tuzağı",
+      "hero": "Avcı",
+      "effect": "Tuzak bırakır. Tetikleme koşulu doğrulanmadı.",
+      "id": null,
+      "source": "tr~skills/"
+    },
+    {
+      "name": "Balta Dönüşü",
+      "hero": "Katil",
+      "effect": "Çevresine fiziksel hasar verir ve kanama uygulayabilir.",
+      "id": null,
+      "source": "tr~skills/"
+    },
+    {
+      "name": "Delici İtme",
+      "hero": "Şövalye",
+      "id": 10101,
+      "effect": "Fiziksel alan saldırısı; saldırı sayısıyla etkinleşir.",
+      "source": "tr~skills/active/10101-piercing-thrust/"
+    }
+  ],
+  "skill_tree_nodes": [
+    {
+      "hero": "Rahip",
+      "id": 401003,
+      "name": "İyileştirme",
+      "type": "Aktif",
+      "unlock_display": 0,
+      "max_rank": 5,
+      "effect_display": "İyileştirme",
+      "source": "tr~heroes/priest/"
+    },
+    {
+      "hero": "Rahip",
+      "id": 401013,
+      "name": "Cennetin Gazabı",
+      "type": "Aktif",
+      "unlock_display": 10,
+      "max_rank": 5,
+      "effect_display": "Cennetin Gazabı",
+      "source": "tr~heroes/priest/"
+    },
+    {
+      "hero": "Rahip",
+      "id": 401021,
+      "name": "Bekleme Süresi Azaltma",
+      "type": "Pasif",
+      "unlock_display": 20,
+      "max_rank": 10,
+      "effect_display": "Bekleme süresi azaltma +20",
+      "source": "tr~heroes/priest/"
+    },
+    {
+      "hero": "Rahip",
+      "id": 401022,
+      "name": "İyileşme Geliştirme",
+      "type": "Pasif",
+      "unlock_display": 20,
+      "max_rank": 10,
+      "effect_display": "Yetenek iyileştirmesi +70",
+      "source": "tr~heroes/priest/"
+    },
+    {
+      "hero": "Rahip",
+      "id": 401043,
+      "name": "Diriliş",
+      "type": "Aktif",
+      "unlock_display": 40,
+      "max_rank": 5,
+      "effect_display": "Diriliş",
+      "source": "tr~heroes/priest/"
+    },
+    {
+      "hero": "Rahip",
+      "id": 401052,
+      "name": "Tüm Elementel Direnç Geliştirme",
+      "type": "Pasif",
+      "unlock_display": 50,
+      "max_rank": 10,
+      "effect_display": "Tüm element dirençleri +20",
+      "source": "tr~heroes/priest/"
+    },
+    {
+      "hero": "Avcı",
+      "id": 501013,
+      "name": "Hızlı Yükleyici",
+      "type": "Aktif",
+      "unlock_display": 10,
+      "max_rank": 5,
+      "effect_display": "Hızlı Yükleyici",
+      "source": "tr~heroes/hunter/"
+    },
+    {
+      "hero": "Avcı",
+      "id": 501023,
+      "name": "Şarj Tuzağı",
+      "type": "Aktif",
+      "unlock_display": 20,
+      "max_rank": 5,
+      "effect_display": "Şarj Tuzağı",
+      "source": "tr~heroes/hunter/"
+    },
+    {
+      "hero": "Avcı",
+      "id": 501022,
+      "name": "Soğuk Hasarı Geliştirme",
+      "type": "Pasif",
+      "unlock_display": 20,
+      "max_rank": 10,
+      "effect_display": "Soğuk hasar yüzdesi +150",
+      "source": "tr~heroes/hunter/"
+    },
+    {
+      "hero": "Avcı",
+      "id": 501033,
+      "name": "Arbalet Kulesi",
+      "type": "Aktif",
+      "unlock_display": 30,
+      "max_rank": 5,
+      "effect_display": "Arbalet Kulesi",
+      "source": "tr~heroes/hunter/"
+    },
+    {
+      "hero": "Avcı",
+      "id": 501071,
+      "name": "Saldırı Hızı Güçlendirme",
+      "type": "Pasif",
+      "unlock_display": 70,
+      "max_rank": 10,
+      "effect_display": "Saldırı hızı +40",
+      "source": "tr~heroes/hunter/"
+    }
+  ],
+  "enemies": [
+    {
+      "name": "Balçık",
+      "id": 10011,
+      "hp": 50,
+      "attack": 10,
+      "attack_speed": 0.4,
+      "movement": 110,
+      "range": 200,
+      "damage_type": "Fiziksel",
+      "gold": 10,
+      "xp": 10,
+      "source": "tr~monsters/10011-slime/"
+    },
+    {
+      "name": "Goblin Hırsızı",
+      "id": 10022,
+      "hp": 45,
+      "attack": 10,
+      "attack_speed": 1.1,
+      "movement": 280,
+      "range": 170,
+      "damage_type": "Fiziksel",
+      "gold": 15,
+      "xp": 15,
+      "source": "tr~monsters/10022-goblin-thief/"
+    },
+    {
+      "name": "Goblin Şamanı",
+      "id": 10023,
+      "hp": 30,
+      "attack": 18,
+      "attack_speed": 0.7,
+      "movement": 135,
+      "range": 800,
+      "damage_type": "Ateş",
+      "gold": 20,
+      "xp": 20,
+      "source": "tr~monsters/10023-goblin-shaman/"
+    },
+    {
+      "name": "Ork",
+      "id": null,
+      "hp": 65,
+      "attack": 14,
+      "gold": 15,
+      "xp": 15,
+      "lineup_count": 1,
+      "stage": 1103,
+      "source": "tr~stages/1103-wasteland/"
+    },
+    {
+      "name": "Goblin",
+      "id": null,
+      "hp": null,
+      "attack": null,
+      "gold": null,
+      "xp": null,
+      "lineup_count": 9,
+      "stage": 1103,
+      "source": "tr~stages/1103-wasteland/"
+    },
+    {
+      "name": "Yarasa",
+      "id": null,
+      "hp": null,
+      "attack": null,
+      "gold": null,
+      "xp": null,
+      "lineup_count": 9,
+      "stage": 1103,
+      "source": "tr~stages/1103-wasteland/"
+    }
+  ],
+  "bosses": [
+    {
+      "name": "İskelet Kralı",
+      "stage": "1-10",
+      "hp": 1050,
+      "attack": 50,
+      "gold": 500,
+      "xp": 36,
+      "abilities": null,
+      "source": "tr~stages/1110-throne-of-darkness/"
+    },
+    {
+      "name": "Çölün Hükümdarı",
+      "stage": "2-10",
+      "hp": 1850,
+      "attack": 80,
+      "gold": 500,
+      "xp": 12,
+      "abilities": null,
+      "source": "tr~stages/1210-pharaoh-s-underchannel/"
+    },
+    {
+      "name": "Arkhon Morkar",
+      "stage": "3-10",
+      "hp": 2550,
+      "attack": 70,
+      "gold": 500,
+      "xp": 1,
+      "abilities": null,
+      "source": "tr~stages/1310-hell-command-chamber/"
+    }
+  ],
+  "items": [
+    {
+      "name": "Küçük Yakut",
+      "id": 110001,
+      "category": "Süsleme malzemesi",
+      "rarity": "Sıradan",
+      "effect": "Silah için ateş hasarı, zırh için ateş direnci, aksesuar için saldırı değeri örnekleri gösterilir.",
+      "source": "tr~items/materials/110001-minor-ruby/"
+    },
+    {
+      "name": "Obsidyen Kırığı",
+      "id": 111001,
+      "category": "Süsleme malzemesi",
+      "rarity": "Nadir olmayan",
+      "effect": "Silah için saldırı değeri örneği verilir. Kaynak, olası kutuları aşama düzeyinden çıkarır.",
+      "source": "tr~items/materials/111001-obsidian-shard/"
+    },
+    {
+      "name": "Ahşap Zırh",
+      "id": 510001,
+      "category": "Zırh",
+      "rarity": null,
+      "level": 1,
+      "stats": null,
+      "source": "tr~items/gear/armor/"
+    }
+  ],
+  "stages": [
+    {
+      "id": 1101,
+      "name": "Otlak",
+      "difficulty": "Normal",
+      "level": 1,
+      "waves": 10,
+      "gold": 140,
+      "xp": 155,
+      "boss": "Goblin Hırsızı",
+      "source": "tr~stages/1101-pasture/"
+    },
+    {
+      "id": 1103,
+      "name": "Çorak Arazi",
+      "difficulty": "Normal",
+      "level": 3,
+      "waves": 11,
+      "gold": 989,
+      "xp": 788,
+      "boss": "Ork",
+      "boss_hp": 65,
+      "boss_attack": 14,
+      "source": "tr~stages/1103-wasteland/"
+    },
+    {
+      "id": 1110,
+      "name": "Karanlık Tahtı",
+      "difficulty": "Normal",
+      "level": 12,
+      "waves": null,
+      "gold": 3250,
+      "xp": 1332,
+      "boss": "İskelet Kralı",
+      "boss_hp": 1050,
+      "boss_attack": 50,
+      "source": "tr~stages/1110-throne-of-darkness/"
+    },
+    {
+      "id": 1210,
+      "name": "Firavun Bölgesi",
+      "difficulty": "Normal",
+      "level": 22,
+      "waves": null,
+      "gold": 8500,
+      "xp": 2808,
+      "boss": "Çölün Hükümdarı",
+      "boss_hp": 1850,
+      "boss_attack": 80,
+      "source": "tr~stages/1210-pharaoh-s-underchannel/"
+    },
+    {
+      "id": 1310,
+      "name": "Cehennem Komuta Odası",
+      "difficulty": "Normal",
+      "level": 32,
+      "waves": null,
+      "gold": 18750,
+      "xp": 644,
+      "boss": "Arkhon Morkar",
+      "boss_hp": 2550,
+      "boss_attack": 70,
+      "source": "tr~stages/1310-hell-command-chamber/"
+    }
+  ],
+  "runes": [
+    {
+      "name": "Komuta Runu",
+      "branch": "Dizilim",
+      "effect": "İkinci ve üçüncü kahraman yuvalarını açan düğümlerle ilişkilidir.",
+      "id": null,
+      "source": "tr~runes/"
+    },
+    {
+      "name": "Servet Runu",
+      "branch": "Ekonomi",
+      "effect": "Altın üretimi dalında örneklenir.",
+      "id": null,
+      "source": "tr~runes/"
+    },
+    {
+      "name": "Büyüme Runu",
+      "branch": "Deneyim",
+      "effect": "Öldürme başına deneyim dalında örneklenir.",
+      "id": null,
+      "source": "tr~runes/"
+    },
+    {
+      "name": "Genişleme Runu",
+      "branch": "Depolama",
+      "effect": "Envanter kapasitesi dalında örneklenir.",
+      "id": null,
+      "source": "tr~runes/"
+    }
+  ],
+  "rune_nodes": [
+    {
+      "id": 1,
+      "name": "Savaş Runu",
+      "max_rank": 1,
+      "displayed_next": [
+        10,
+        20
+      ],
+      "source": "tr~runes/"
+    },
+    {
+      "id": 10,
+      "name": "Servet Runu",
+      "max_rank": 3,
+      "displayed_next": [
+        11,
+        101,
+        201
+      ],
+      "source": "tr~runes/"
+    },
+    {
+      "id": 20,
+      "name": "Büyüme Runu",
+      "max_rank": 3,
+      "displayed_next": [
+        21,
+        301,
+        401
+      ],
+      "source": "tr~runes/"
+    },
+    {
+      "id": 21,
+      "name": "Komuta Runu",
+      "max_rank": 1,
+      "displayed_next": [
+        22,
+        25
+      ],
+      "source": "tr~runes/"
+    },
+    {
+      "id": 22,
+      "name": "Genişleme Runu",
+      "max_rank": 3,
+      "displayed_next": [
+        23
+      ],
+      "source": "tr~runes/"
+    },
+    {
+      "id": 24,
+      "name": "Komuta Runu",
+      "max_rank": 1,
+      "displayed_next": [],
+      "source": "tr~runes/"
+    }
+  ],
+  "pets": [
+    {
+      "name": "Yarasa",
+      "unlock_target": "Yarasa",
+      "kills": 5000,
+      "online_only": true,
+      "bonus": "Normal sandık ve deneyim bonusları",
+      "displayed_value": "100 ve 150",
+      "source": "tr~pets/"
+    },
+    {
+      "name": "Gözcü",
+      "unlock_target": "Dev Sinek",
+      "kills": 5000,
+      "online_only": true,
+      "bonus": "Altın bonusu",
+      "displayed_value": "150",
+      "source": "tr~pets/"
+    },
+    {
+      "name": "Yanan İskelet",
+      "unlock_target": "Ateş Elementali",
+      "kills": 5000,
+      "online_only": true,
+      "bonus": "Bölüm bossu sandığı bonusu",
+      "displayed_value": "100",
+      "source": "tr~pets/"
+    }
+  ],
+  "shards": [
+    {
+      "name": "Obsidyen Kırığı",
+      "id": 111001,
+      "type": "Süsleme malzemesi",
+      "source": "tr~items/materials/111001-obsidian-shard/"
+    },
+    {
+      "name": "Soul Stone",
+      "id": null,
+      "type": "Act boss giriş kaynağı",
+      "source": "tr~stages/"
+    }
+  ],
+  "rewards": [
+    {
+      "name": "Bölüm 1-1 ilk temizleme başarımı",
+      "condition": "İlk 1-1 temizlemesi",
+      "source": "tr~achievements/"
+    },
+    {
+      "name": "İlk sentez başarımı",
+      "condition": "İlk Nadir olmayan eşya sentezi",
+      "source": "tr~achievements/"
+    },
+    {
+      "name": "Otlak bölüm ödülü",
+      "condition": "Normal 1-1 için 140 altın ve 155 EXP",
+      "source": "tr~stages/1101-pasture/"
+    }
+  ]
+}

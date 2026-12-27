@@ -1,0 +1,19 @@
+{
+  "archive_html_pages": 790,
+  "pages_with_filter_panel": 176,
+  "controls": {
+    "button": 348,
+    "data-farming-planner": 1,
+    "data-filter-count": 347,
+    "data-filter-key": 859,
+    "data-filter-reset": 347,
+    "data-filter-search": 347,
+    "data-filter-sort": 347,
+    "data-reset": 1,
+    "data-table-filter": 347,
+    "details": 790,
+    "input": 1141,
+    "select": 1210,
+    "summary": 790
+  }
+}

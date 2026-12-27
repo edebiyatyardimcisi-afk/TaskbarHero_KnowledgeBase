@@ -1,0 +1,231 @@
+{
+  "model_turu": "Kontrollü matematik senaryosu",
+  "rarity_mapping": "Yalnızca derece sırası karşılaştırılmıştır. İki oyunun eşya değerleri ve sistemleri eşdeğer varsayılmamıştır.",
+  "inputs_per_attempt": {
+    "Noob Ways": 3,
+    "TBH": 9
+  },
+  "failure_consumes_inputs_assumption": true,
+  "base_grade": "Sıradan",
+  "salvage_values": {
+    "Noob Ways": {
+      "Sıradan": 12,
+      "Nadir olmayan": 28,
+      "Nadir": 64,
+      "Efsanevi": 145,
+      "Ölümsüz": 320
+    },
+    "TBH": {
+      "Sıradan": 10,
+      "Nadir olmayan": 30,
+      "Nadir": 90,
+      "Efsanevi": 270,
+      "Ölümsüz": 810
+    }
+  },
+  "guaranteed_success_scenario": {
+    "Noob Ways": [
+      {
+        "hedef_derece": "Sıradan",
+        "gecis_adedi": 0,
+        "taban_esya_sayisi_beklenen": 1,
+        "sentez_islemi_sayisi_beklenen": 0,
+        "taban_esya_simya_karsiligi": 12,
+        "hedef_esyanin_simya_karsiligi": 12,
+        "simya_firsat_farki": 0
+      },
+      {
+        "hedef_derece": "Nadir olmayan",
+        "gecis_adedi": 1,
+        "taban_esya_sayisi_beklenen": 3.0,
+        "sentez_islemi_sayisi_beklenen": 1.0,
+        "taban_esya_simya_karsiligi": 36.0,
+        "hedef_esyanin_simya_karsiligi": 28,
+        "simya_firsat_farki": 8.0
+      },
+      {
+        "hedef_derece": "Nadir",
+        "gecis_adedi": 2,
+        "taban_esya_sayisi_beklenen": 9.0,
+        "sentez_islemi_sayisi_beklenen": 4.0,
+        "taban_esya_simya_karsiligi": 108.0,
+        "hedef_esyanin_simya_karsiligi": 64,
+        "simya_firsat_farki": 44.0
+      },
+      {
+        "hedef_derece": "Efsanevi",
+        "gecis_adedi": 3,
+        "taban_esya_sayisi_beklenen": 27.0,
+        "sentez_islemi_sayisi_beklenen": 13.0,
+        "taban_esya_simya_karsiligi": 324.0,
+        "hedef_esyanin_simya_karsiligi": 145,
+        "simya_firsat_farki": 179.0
+      },
+      {
+        "hedef_derece": "Ölümsüz",
+        "gecis_adedi": 4,
+        "taban_esya_sayisi_beklenen": 81.0,
+        "sentez_islemi_sayisi_beklenen": 40.0,
+        "taban_esya_simya_karsiligi": 972.0,
+        "hedef_esyanin_simya_karsiligi": 320,
+        "simya_firsat_farki": 652.0
+      }
+    ],
+    "TBH": [
+      {
+        "hedef_derece": "Sıradan",
+        "gecis_adedi": 0,
+        "taban_esya_sayisi_beklenen": 1,
+        "sentez_islemi_sayisi_beklenen": 0,
+        "taban_esya_simya_karsiligi": 10,
+        "hedef_esyanin_simya_karsiligi": 10,
+        "simya_firsat_farki": 0
+      },
+      {
+        "hedef_derece": "Nadir olmayan",
+        "gecis_adedi": 1,
+        "taban_esya_sayisi_beklenen": 9.0,
+        "sentez_islemi_sayisi_beklenen": 1.0,
+        "taban_esya_simya_karsiligi": 90.0,
+        "hedef_esyanin_simya_karsiligi": 30,
+        "simya_firsat_farki": 60.0
+      },
+      {
+        "hedef_derece": "Nadir",
+        "gecis_adedi": 2,
+        "taban_esya_sayisi_beklenen": 81.0,
+        "sentez_islemi_sayisi_beklenen": 10.0,
+        "taban_esya_simya_karsiligi": 810.0,
+        "hedef_esyanin_simya_karsiligi": 90,
+        "simya_firsat_farki": 720.0
+      },
+      {
+        "hedef_derece": "Efsanevi",
+        "gecis_adedi": 3,
+        "taban_esya_sayisi_beklenen": 729.0,
+        "sentez_islemi_sayisi_beklenen": 91.0,
+        "taban_esya_simya_karsiligi": 7290.0,
+        "hedef_esyanin_simya_karsiligi": 270,
+        "simya_firsat_farki": 7020.0
+      },
+      {
+        "hedef_derece": "Ölümsüz",
+        "gecis_adedi": 4,
+        "taban_esya_sayisi_beklenen": 6561.0,
+        "sentez_islemi_sayisi_beklenen": 820.0,
+        "taban_esya_simya_karsiligi": 65610.0,
+        "hedef_esyanin_simya_karsiligi": 810,
+        "simya_firsat_farki": 64800.0
+      }
+    ]
+  },
+  "tbh_hypothetical_success_sensitivity": {
+    "0.75": [
+      {
+        "hedef_derece": "Sıradan",
+        "gecis_adedi": 0,
+        "taban_esya_sayisi_beklenen": 1,
+        "sentez_islemi_sayisi_beklenen": 0,
+        "taban_esya_simya_karsiligi": 10,
+        "hedef_esyanin_simya_karsiligi": 10,
+        "simya_firsat_farki": 0
+      },
+      {
+        "hedef_derece": "Nadir olmayan",
+        "gecis_adedi": 1,
+        "taban_esya_sayisi_beklenen": 12.0,
+        "sentez_islemi_sayisi_beklenen": 1.3333333333333333,
+        "taban_esya_simya_karsiligi": 120.0,
+        "hedef_esyanin_simya_karsiligi": 30,
+        "simya_firsat_farki": 90.0
+      },
+      {
+        "hedef_derece": "Nadir",
+        "gecis_adedi": 2,
+        "taban_esya_sayisi_beklenen": 144.0,
+        "sentez_islemi_sayisi_beklenen": 17.333333333333332,
+        "taban_esya_simya_karsiligi": 1440.0,
+        "hedef_esyanin_simya_karsiligi": 90,
+        "simya_firsat_farki": 1350.0
+      },
+      {
+        "hedef_derece": "Efsanevi",
+        "gecis_adedi": 3,
+        "taban_esya_sayisi_beklenen": 1728.0,
+        "sentez_islemi_sayisi_beklenen": 209.33333333333334,
+        "taban_esya_simya_karsiligi": 17280.0,
+        "hedef_esyanin_simya_karsiligi": 270,
+        "simya_firsat_farki": 17010.0
+      },
+      {
+        "hedef_derece": "Ölümsüz",
+        "gecis_adedi": 4,
+        "taban_esya_sayisi_beklenen": 20736.0,
+        "sentez_islemi_sayisi_beklenen": 2513.3333333333335,
+        "taban_esya_simya_karsiligi": 207360.0,
+        "hedef_esyanin_simya_karsiligi": 810,
+        "simya_firsat_farki": 206550.0
+      }
+    ],
+    "0.5": [
+      {
+        "hedef_derece": "Sıradan",
+        "gecis_adedi": 0,
+        "taban_esya_sayisi_beklenen": 1,
+        "sentez_islemi_sayisi_beklenen": 0,
+        "taban_esya_simya_karsiligi": 10,
+        "hedef_esyanin_simya_karsiligi": 10,
+        "simya_firsat_farki": 0
+      },
+      {
+        "hedef_derece": "Nadir olmayan",
+        "gecis_adedi": 1,
+        "taban_esya_sayisi_beklenen": 18.0,
+        "sentez_islemi_sayisi_beklenen": 2.0,
+        "taban_esya_simya_karsiligi": 180.0,
+        "hedef_esyanin_simya_karsiligi": 30,
+        "simya_firsat_farki": 150.0
+      },
+      {
+        "hedef_derece": "Nadir",
+        "gecis_adedi": 2,
+        "taban_esya_sayisi_beklenen": 324.0,
+        "sentez_islemi_sayisi_beklenen": 38.0,
+        "taban_esya_simya_karsiligi": 3240.0,
+        "hedef_esyanin_simya_karsiligi": 90,
+        "simya_firsat_farki": 3150.0
+      },
+      {
+        "hedef_derece": "Efsanevi",
+        "gecis_adedi": 3,
+        "taban_esya_sayisi_beklenen": 5832.0,
+        "sentez_islemi_sayisi_beklenen": 686.0,
+        "taban_esya_simya_karsiligi": 58320.0,
+        "hedef_esyanin_simya_karsiligi": 270,
+        "simya_firsat_farki": 58050.0
+      },
+      {
+        "hedef_derece": "Ölümsüz",
+        "gecis_adedi": 4,
+        "taban_esya_sayisi_beklenen": 104976.0,
+        "sentez_islemi_sayisi_beklenen": 12350.0,
+        "taban_esya_simya_karsiligi": 1049760.0,
+        "hedef_esyanin_simya_karsiligi": 810,
+        "simya_firsat_farki": 1048950.0
+      }
+    ]
+  },
+  "hypothetical_p_values": [
+    1,
+    0.75,
+    0.5
+  ],
+  "probability_formula": "n bağımsız denemede en az bir başarı = 1-(1-p)^n",
+  "cost_formula": "k geçiş, b girdi, p deneme başına başarı ve başarısızlık girdileri tüketiyorsa taban eşya beklentisi (b/p)^k; toplam sentez işlemi beklentisi sum(b^j/p^(j+1), j=0..k-1).",
+  "limits": [
+    "TBH sentez tablosundaki oranlar normalize değil ve başarı türlerinin örtüşmesi açıklanmıyor. Bu oranlar modelde kullanılmadı.",
+    "p=0.75 ve p=0.5 varsayımsal hassasiyet girdileridir, TBH olasılık tahmini değildir.",
+    "Başarısızlığın girdileri tüketmesi TBH için doğrulanmadı, yalnız kontrollü senaryo varsayımıdır.",
+    "Alchemy değeri, oyun içi net ekonomi veya eşyanın gerçek piyasa değeri değildir."
+  ]
+}

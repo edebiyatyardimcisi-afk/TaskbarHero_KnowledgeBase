@@ -1,0 +1,404 @@
+[
+  {
+    "name": "Şövalye",
+    "source": "tr~heroes/knight/",
+    "level": 1,
+    "stats": {
+      "dps": 1.82,
+      "attack": 2,
+      "attack_speed": 0.9,
+      "crit_percent": 2.5,
+      "crit_damage_percent": 140,
+      "hp": 130,
+      "armor": 45,
+      "movement": 950
+    },
+    "selected_active": [
+      {
+        "name": "Delici İtme",
+        "skill_id": 10101,
+        "tree_id": 101003,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Kalkan Hücumu",
+        "skill_id": 10201,
+        "tree_id": 101004,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Aegis Alanı",
+        "skill_id": 10401,
+        "tree_id": 101023,
+        "unlock_display": 20,
+        "max_rank": 5
+      }
+    ],
+    "selected_passive": [
+      {
+        "name": "Blok şansı",
+        "tree_id": 101022,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Blok şansı +30"
+      },
+      {
+        "name": "Element dirençleri",
+        "tree_id": 101062,
+        "unlock_display": 60,
+        "max_rank": 10,
+        "effect_display": "Tüm element dirençleri +30"
+      }
+    ],
+    "active_example_detail": {
+      "name": "Delici İtme",
+      "source": "tr~skills/active/10101-piercing-thrust/",
+      "activation": "Saldırı sayısı",
+      "damage_or_effect": "Fiziksel",
+      "hit_type": "Yakın dövüş ve alan",
+      "range": 200,
+      "scaling_display": {
+        "1": 2500,
+        "5": 3300,
+        "10": 4300
+      }
+    }
+  },
+  {
+    "name": "Korucu",
+    "source": "tr~heroes/ranger/",
+    "level": 1,
+    "stats": {
+      "dps": 1.02,
+      "attack": 1,
+      "attack_speed": 1,
+      "crit_percent": 4,
+      "crit_damage_percent": 150,
+      "hp": 60,
+      "armor": 8,
+      "movement": 850
+    },
+    "selected_active": [
+      {
+        "name": "Hızlı Ateş",
+        "skill_id": 20101,
+        "tree_id": 201003,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Ok Yağmuru",
+        "skill_id": 20301,
+        "tree_id": 201013,
+        "unlock_display": 10,
+        "max_rank": 5
+      },
+      {
+        "name": "Delici Ok",
+        "skill_id": 20501,
+        "tree_id": 201033,
+        "unlock_display": 30,
+        "max_rank": 5
+      }
+    ],
+    "selected_passive": [
+      {
+        "name": "Mermi hasarı",
+        "tree_id": 201022,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Mermi hasarı +150"
+      },
+      {
+        "name": "Can çalma",
+        "tree_id": 201052,
+        "unlock_display": 50,
+        "max_rank": 10,
+        "effect_display": "Can çalma +5"
+      }
+    ],
+    "active_example_detail": {
+      "name": "Ok Yağmuru",
+      "source": "tr~skills/active/20301-arrow-rain/",
+      "activation": "Bekleme süresi",
+      "damage_or_effect": "Fiziksel",
+      "hit_type": "Alan",
+      "range": 1300,
+      "scaling_display": {
+        "1": 2150,
+        "5": 3190,
+        "10": 4490
+      }
+    }
+  },
+  {
+    "name": "Büyücü",
+    "source": "tr~heroes/sorcerer/",
+    "level": 1,
+    "stats": {
+      "dps": 1.14,
+      "attack": 2,
+      "attack_speed": 0.55,
+      "crit_percent": 5,
+      "crit_damage_percent": 165,
+      "hp": 50,
+      "armor": 5,
+      "movement": 770
+    },
+    "selected_active": [
+      {
+        "name": "Ateş Topu",
+        "skill_id": 30101,
+        "tree_id": 301003,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Şimşek",
+        "skill_id": 30301,
+        "tree_id": 301013,
+        "unlock_display": 10,
+        "max_rank": 5
+      },
+      {
+        "name": "Meteor Darbesi",
+        "skill_id": 30601,
+        "tree_id": 301043,
+        "unlock_display": 40,
+        "max_rank": 5
+      }
+    ],
+    "selected_passive": [
+      {
+        "name": "Ateş hasarı",
+        "tree_id": 301021,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Ateş hasarı +100"
+      },
+      {
+        "name": "Azami can",
+        "tree_id": 301032,
+        "unlock_display": 30,
+        "max_rank": 10,
+        "effect_display": "Azami can +10"
+      }
+    ],
+    "active_example_detail": {
+      "name": "Ateş Topu",
+      "source": "tr~skills/active/30101-fireball/",
+      "activation": "Bekleme süresi",
+      "damage_or_effect": "Ateş",
+      "hit_type": "Mermi ve alan",
+      "range": 950,
+      "scaling_display": {
+        "1": 2700,
+        "5": 3700,
+        "10": 4950
+      }
+    }
+  },
+  {
+    "name": "Rahip",
+    "source": "tr~heroes/priest/",
+    "level": 1,
+    "stats": {
+      "dps": 0.91,
+      "attack": 1,
+      "attack_speed": 0.9,
+      "crit_percent": 2,
+      "crit_damage_percent": 140,
+      "hp": 95,
+      "armor": 30,
+      "movement": 700
+    },
+    "selected_active": [
+      {
+        "name": "İyileştirme",
+        "skill_id": 40101,
+        "tree_id": 401003,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Güç Kutsanması",
+        "skill_id": 40201,
+        "tree_id": 401004,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Diriliş",
+        "skill_id": 40601,
+        "tree_id": 401043,
+        "unlock_display": 40,
+        "max_rank": 5
+      }
+    ],
+    "selected_passive": [
+      {
+        "name": "Bekleme süresi azaltma",
+        "tree_id": 401021,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Bekleme süresi azaltma +20"
+      },
+      {
+        "name": "Yetenek iyileştirmesi",
+        "tree_id": 401022,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Yetenek iyileştirmesi +70"
+      }
+    ],
+    "active_example_detail": {
+      "name": "İyileştirme",
+      "source": "tr~skills/active/40101-heal/",
+      "activation": "Bekleme süresi",
+      "damage_or_effect": "İyileştirme",
+      "hit_type": "Belirtilmemiş",
+      "range": 950,
+      "scaling_display": {
+        "1": 100,
+        "5": 180,
+        "10": 280
+      }
+    }
+  },
+  {
+    "name": "Avcı",
+    "source": "tr~heroes/hunter/",
+    "level": 1,
+    "stats": {
+      "dps": 1.43,
+      "attack": 2,
+      "attack_speed": 0.7,
+      "crit_percent": 4.5,
+      "crit_damage_percent": 155,
+      "hp": 70,
+      "armor": 15,
+      "movement": 750
+    },
+    "selected_active": [
+      {
+        "name": "Patlayıcı Bolt",
+        "skill_id": 50101,
+        "tree_id": 501003,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Şarj Tuzağı",
+        "skill_id": 50401,
+        "tree_id": 501023,
+        "unlock_display": 20,
+        "max_rank": 5
+      },
+      {
+        "name": "Arbalet Kulesi",
+        "skill_id": 50501,
+        "tree_id": 501033,
+        "unlock_display": 30,
+        "max_rank": 5
+      }
+    ],
+    "selected_passive": [
+      {
+        "name": "Soğuk hasarı",
+        "tree_id": 501022,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Soğuk hasarı +150"
+      },
+      {
+        "name": "Saldırı hızı",
+        "tree_id": 501071,
+        "unlock_display": 70,
+        "max_rank": 10,
+        "effect_display": "Saldırı hızı +40"
+      }
+    ],
+    "active_example_detail": {
+      "name": "Patlayıcı Bolt",
+      "source": "tr~skills/active/50101-explosive-bolt/",
+      "activation": "Saldırı sayısı",
+      "damage_or_effect": "Ateş",
+      "hit_type": "Mermi",
+      "range": 1100,
+      "scaling_display": {
+        "1": 4840,
+        "5": 6880,
+        "10": 9430
+      }
+    }
+  },
+  {
+    "name": "Katil",
+    "source": "tr~heroes/slayer/",
+    "level": 1,
+    "stats": {
+      "dps": 1.43,
+      "attack": 2,
+      "attack_speed": 0.7,
+      "crit_percent": 2.5,
+      "crit_damage_percent": 180,
+      "hp": 115,
+      "armor": 40,
+      "movement": 850
+    },
+    "selected_active": [
+      {
+        "name": "Çarpmalı Zıplama",
+        "skill_id": 60101,
+        "tree_id": 601003,
+        "unlock_display": 0,
+        "max_rank": 5
+      },
+      {
+        "name": "Komutanın Narası",
+        "skill_id": 60301,
+        "tree_id": 601013,
+        "unlock_display": 10,
+        "max_rank": 5
+      },
+      {
+        "name": "Balta Dönüşü",
+        "skill_id": 60501,
+        "tree_id": 601033,
+        "unlock_display": 30,
+        "max_rank": 5
+      }
+    ],
+    "selected_passive": [
+      {
+        "name": "Can çalma",
+        "tree_id": 601022,
+        "unlock_display": 20,
+        "max_rank": 10,
+        "effect_display": "Can çalma +5"
+      },
+      {
+        "name": "Alan boyutu",
+        "tree_id": 601052,
+        "unlock_display": 50,
+        "max_rank": 10,
+        "effect_display": "Etki alanı +30"
+      }
+    ],
+    "active_example_detail": {
+      "name": "Balta Dönüşü",
+      "source": "tr~skills/active/60501-axe-spin/",
+      "activation": "Bekleme süresi",
+      "damage_or_effect": "Fiziksel",
+      "hit_type": "Yakın dövüş ve alan",
+      "range": 150,
+      "scaling_display": {
+        "1": 1000,
+        "5": 1320,
+        "10": 1720
+      }
+    }
+  }
+]

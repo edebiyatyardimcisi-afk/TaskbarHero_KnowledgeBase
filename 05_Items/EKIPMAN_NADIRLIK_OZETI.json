@@ -1,0 +1,139 @@
+{
+  "kategori_sayisi": 20,
+  "adlandirilmis_seviye_satiri": 396,
+  "varyant_sayimi": 5760,
+  "nadirlik_toplamlari": {
+    "Sıradan": 320,
+    "Nadir olmayan": 760,
+    "Nadir": 760,
+    "Efsanevi": 760,
+    "Ölümsüz": 760,
+    "Arkane": 640,
+    "Ötesi": 560,
+    "Göksel": 480,
+    "İlahi": 400,
+    "Kozmik": 320
+  },
+  "kategoriler": [
+    {
+      "kategori": "Amulet",
+      "varyant_sayimi": 272,
+      "adlandirilmis_seviye_satiri": 19,
+      "source_id": "tr~items/gear/amulet/"
+    },
+    {
+      "kategori": "Armor",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/armor/"
+    },
+    {
+      "kategori": "Arrow",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/arrow/"
+    },
+    {
+      "kategori": "Axe",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/axe/"
+    },
+    {
+      "kategori": "Bolt",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/bolt/"
+    },
+    {
+      "kategori": "Boots",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/boots/"
+    },
+    {
+      "kategori": "Bow",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/bow/"
+    },
+    {
+      "kategori": "Bracer",
+      "varyant_sayimi": 272,
+      "adlandirilmis_seviye_satiri": 19,
+      "source_id": "tr~items/gear/bracer/"
+    },
+    {
+      "kategori": "Crossbow",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/crossbow/"
+    },
+    {
+      "kategori": "Earing",
+      "varyant_sayimi": 272,
+      "adlandirilmis_seviye_satiri": 19,
+      "source_id": "tr~items/gear/earing/"
+    },
+    {
+      "kategori": "Gloves",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/gloves/"
+    },
+    {
+      "kategori": "Hatchet",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/hatchet/"
+    },
+    {
+      "kategori": "Helmet",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/helmet/"
+    },
+    {
+      "kategori": "Orb",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/orb/"
+    },
+    {
+      "kategori": "Ring",
+      "varyant_sayimi": 272,
+      "adlandirilmis_seviye_satiri": 19,
+      "source_id": "tr~items/gear/ring/"
+    },
+    {
+      "kategori": "Scepter",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/scepter/"
+    },
+    {
+      "kategori": "Shield",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/shield/"
+    },
+    {
+      "kategori": "Staff",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/staff/"
+    },
+    {
+      "kategori": "Sword",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/sword/"
+    },
+    {
+      "kategori": "Tome",
+      "varyant_sayimi": 292,
+      "adlandirilmis_seviye_satiri": 20,
+      "source_id": "tr~items/gear/tome/"
+    }
+  ]
+}

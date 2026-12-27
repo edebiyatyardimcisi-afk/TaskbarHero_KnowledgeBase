@@ -1,0 +1,21 @@
+{
+  "safir": {
+    "kaynak_kimligi": "tr~items/materials/110002-minor-sapphire/",
+    "kimlik": 110002,
+    "ad": "Küçük Safir",
+    "nadirlik": "Sıradan",
+    "tur": "Süsleme",
+    "stat_grubu": 1100021,
+    "etkiler": [
+      {"ekipman": "Silah", "etki": "Soğuk hasarı", "alt": 20, "ust": 30, "birim": "yüzde", "kademe": 2},
+      {"ekipman": "Zırh", "etki": "Zırh", "alt": 25, "ust": 50, "birim": null, "kademe": 1},
+      {"ekipman": "Aksesuar", "etki": "Kritik şansı", "alt": 10, "ust": 15, "birim": "yüzde", "kademe": 1}
+    ]
+  },
+  "kilic_kategori_ornekleri": [
+    {"kimlik": 300001, "ad": "Uzun Kılıç", "seviye": 1, "nadirlik": null},
+    {"kimlik": 300003, "ad": "Kılıç", "seviye": 10, "nadirlik": null},
+    {"kimlik": 300020, "ad": "Işıltılı Kılıç", "seviye": 100, "nadirlik": null}
+  ],
+  "kilic_kaynak_kimligi": "tr~items/gear/sword/"
+}
